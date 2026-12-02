@@ -35,7 +35,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## Goed om te weten
 
-Retourneert altijd interior 0 voor NPC's.
+Voor NPC's retourneert dit de interior die is ingesteld met [NPC_SetInterior](NPC_SetInterior).
 
 ## Gerelateerd
 

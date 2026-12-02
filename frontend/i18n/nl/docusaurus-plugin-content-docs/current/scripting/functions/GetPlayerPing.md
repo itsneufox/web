@@ -17,6 +17,8 @@ Haal de [ping](https://en.wikipedia.org/wiki/Ping_(networking_utility)) van een 
 
 De huidige ping van de speler (ms).
 
+**-1** als de speler niet bestaat.
+
 ## Voorbeelden
 
 ```pawn

@@ -18,6 +18,8 @@ Open een bestand om te lezen of te schrijven.
 
 Een file‑handle (te gebruiken met lees/schrijf functies), of **0** bij falen.
 
+Een lege bestandsnaam (`""`) opent de map `scriptfiles` zelf.
+
 ## Voorbeelden
 
 ```pawn

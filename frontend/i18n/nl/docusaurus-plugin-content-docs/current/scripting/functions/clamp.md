@@ -19,6 +19,12 @@ Dwing een waarde binnen een bereik te vallen.
 
 `value` als die tussen `min`–`max` ligt, anders `min` of `max`.
 
+:::warning
+
+`min` hoger dan `max` is een runtime‑fout.
+
+:::
+
 ## Voorbeeld
 
 ```pawn
