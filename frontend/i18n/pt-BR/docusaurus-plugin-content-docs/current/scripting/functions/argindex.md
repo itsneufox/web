@@ -29,4 +29,4 @@ Por exemplo, com `--load test --run` o argumento `--run` é o índice `2`.
 
 - [argcount](argcount): Obter o número de argumentos passados para o script (aqueles após --).
 - [argstr](argstr): Obter o valor string de um argumento por nome.
-- [argvalue](argvalue): Obter o número de argumentos passados para o script (aqueles após --).
+- [argvalue](argvalue): Obter o valor inteiro de um argumento por nome.

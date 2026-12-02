@@ -1,13 +1,13 @@
 ---
 title: argvalue
 sidebar_label: argvalue
-description: Obter o número de argumentos passados para o script (aqueles após --).
+description: Obter o valor inteiro de um argumento por nome.
 tags: ["arguments", "args"]
 ---
 
 ## Descrição
 
-Obter o número de argumentos passados para o script (aqueles após **--**).
+Obter o valor inteiro de um argumento por nome.
 
 | Nome                  | Descrição                                                            |
 | --------------------- | -------------------------------------------------------------------- |

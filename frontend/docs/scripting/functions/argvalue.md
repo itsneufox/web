@@ -1,13 +1,13 @@
 ---
 title: argvalue
 sidebar_label: argvalue
-description: Get the number of arguments passed to the script (those after --).
+description: Get the integer value of an argument by name.
 tags: ["arguments", "args"]
 ---
 
 ## Description
 
-Get the number of arguments passed to the script (those after **--**).
+Get the integer value of an argument by name.
 
 | Name                  | Description                                                       |
 | --------------------- | ----------------------------------------------------------------- |

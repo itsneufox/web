@@ -25,4 +25,4 @@ Obter o valor string de um argumento por nome.
 
 - [argcount](argcount): Obter o número de argumentos passados para o script (aqueles após --).
 - [argindex](argindex): Obter o nome do argumento no índice fornecido após --.
-- [argvalue](argvalue): Obter o número de argumentos passados para o script (aqueles após --).
+- [argvalue](argvalue): Obter o valor inteiro de um argumento por nome.

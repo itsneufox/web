@@ -17,4 +17,4 @@ The number of arguments passed directly to the script.
 
 - [argindex](argindex): Get the name of the argument at the given index after --.
 - [argstr](argstr): Get the string value of an argument by name.
-- [argvalue](argvalue): Get the number of arguments passed to the script (those after --).
+- [argvalue](argvalue): Get the integer value of an argument by name.

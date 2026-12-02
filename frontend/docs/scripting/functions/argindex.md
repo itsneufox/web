@@ -30,4 +30,4 @@ For example with `--load test --run` the argument `--run` is index `2`.
 
 - [argcount](argcount): Get the number of arguments passed to the script (those after --).
 - [argstr](argstr): Get the string value of an argument by name.
-- [argvalue](argvalue): Get the number of arguments passed to the script (those after --).
+- [argvalue](argvalue): Get the integer value of an argument by name.

@@ -25,4 +25,4 @@ Get the string value of an argument by name.
 
 - [argcount](argcount): Get the number of arguments passed to the script (those after --).
 - [argindex](argindex): Get the name of the argument at the given index after --.
-- [argvalue](argvalue): Get the number of arguments passed to the script (those after --).
+- [argvalue](argvalue): Get the integer value of an argument by name.
