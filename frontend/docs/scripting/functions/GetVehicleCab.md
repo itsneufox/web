@@ -17,7 +17,7 @@ Get the ID of the cab attached to a vehicle.
 
 ## Returns
 
-The vehicle ID of the cab or **0** if no cab is attached.
+The vehicle ID of the cab or **INVALID_VEHICLE_ID** if no cab is attached.
 
 ## Examples
 

@@ -17,7 +17,7 @@ Stops an NPC from playing their current node.
 
 ## Returns
 
-Returns `true` if the NPC was stopped successfully, `false` otherwise.
+Returns `true` if the operation was successful (also when the NPC is not playing a node), `false` if the NPC is invalid.
 
 ## Examples
 
@@ -45,7 +45,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Good to know
 
 - The NPC will stop at their current position in the node
-- If the NPC is not playing a node, this function returns `false`
 - The node remains open and can be used by other NPCs
 - Use `NPC_IsPlayingNode` to check if an NPC is playing a node
 

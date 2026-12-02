@@ -17,6 +17,10 @@ Gets the current vehicle [landing gear state](../resources/landinggearstate) fro
 | --------- | ---------------------- |
 | vehicleid | The ID of the vehicle. |
 
+## Returns
+
+The [landing gear state](../resources/landinggearstate) of the vehicle. **LANDING_GEAR_STATE_UP** if the vehicle has never had a driver.
+
 ## Examples
 
 ```pawn

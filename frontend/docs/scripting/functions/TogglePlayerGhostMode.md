@@ -19,7 +19,9 @@ Ghost mode disables the collision between player models.
 
 ## Returns
 
-This function always returns true.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. This means the player specified does not exist.
 
 ## Examples
 

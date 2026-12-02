@@ -18,7 +18,7 @@ Gets the accuracy setting for an NPC's weapon.
 
 ## Returns
 
-Returns the accuracy value (0.0 to 1.0), or -1.0 on error.
+Returns the accuracy value (0.0 to 1.0), or **0.0** on error.
 
 ## Examples
 
@@ -47,7 +47,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Good to know
 
 - Accuracy is a value between 0.0 (0% accurate) and 1.0 (100% accurate)
-- Returns -1.0 if the NPC ID is invalid or weapon doesn't exist
+- Returns 0.0 if the NPC ID is invalid or weapon doesn't exist
 
 ## Related Functions
 

@@ -17,7 +17,7 @@ Gets the custom skin ID of an NPC.
 
 ## Returns
 
-Returns the custom skin ID of the NPC, or -1 if the NPC has no custom skin or is invalid.
+Returns the custom skin ID of the NPC, or **0** if the NPC has no custom skin or is invalid.
 
 ## Examples
 
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-- Returns -1 if the NPC has no custom skin set or if the NPC is invalid.
+- Returns 0 if the NPC has no custom skin set or if the NPC is invalid.
 - Custom skins differ from regular skins in that they typically refer to custom models added to the game.
 
 :::

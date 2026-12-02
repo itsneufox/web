@@ -17,7 +17,7 @@ Gets the type of an NPC node.
 
 ## Returns
 
-Returns the node type ID, or -1 if the node is invalid.
+Returns the node type ID, or **0** if the node is invalid.
 
 ## Examples
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## Good to know
 
-- Returns -1 if the node is invalid or not opened
+- Returns 0 if the node is invalid or not opened
 - Different node types are designed for different movement types
 - Pedestrian nodes are for walking NPCs
 - Vehicle nodes are for driving NPCs

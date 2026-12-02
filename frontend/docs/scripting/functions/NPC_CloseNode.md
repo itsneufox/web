@@ -17,7 +17,7 @@ Closes an NPC node, making it unavailable for use by NPCs.
 
 ## Returns
 
-Returns `true` if the operation was successful, `false` otherwise.
+Returns `true`, even for an invalid node ID.
 
 ## Examples
 

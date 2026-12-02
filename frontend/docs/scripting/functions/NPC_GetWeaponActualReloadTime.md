@@ -18,7 +18,7 @@ Gets the actual (default) reload time for an NPC's weapon from the game data.
 
 ## Returns
 
-Returns the default reload time in milliseconds, or -1 on error.
+Returns the reload time in use in milliseconds, or **0** on error.
 
 ## Examples
 
@@ -46,8 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## Good to know
 
-- Returns the original game reload time for the weapon
-- This is different from custom reload times set with `NPC_SetWeaponReloadTime`
+- Returns the reload time the NPC actually uses: the time set with `NPC_SetWeaponReloadTime` (or the default), plus 700 ms when the NPC holds a weapon in each hand
 
 ## Related Functions
 

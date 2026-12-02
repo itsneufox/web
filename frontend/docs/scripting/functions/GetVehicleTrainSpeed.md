@@ -17,6 +17,10 @@ Gets the speed of the train.
 | --------- | ---------------------- |
 | vehicleid | The ID of the vehicle. |
 
+## Returns
+
+The speed of the train, as a float.
+
 ## Examples
 
 ```pawn

@@ -19,7 +19,7 @@ Sets the weapon skill level for an NPC.
 
 ## Returns
 
-Returns `true` on success, `false` on failure.
+Returns `true` on success, `false` if the NPC is invalid.
 
 ## Examples
 

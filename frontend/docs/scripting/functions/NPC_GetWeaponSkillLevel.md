@@ -18,7 +18,7 @@ Gets the weapon skill level of an NPC.
 
 ## Returns
 
-Returns the weapon skill level (0-999), or `UNKNOWN_WEAPONSKILL` on failure.
+Returns the weapon skill level (0-999), or **0** on failure.
 
 ## Examples
 
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - Weapon skill affects accuracy and shooting behavior
 - Skill level ranges from 0 (poor) to 999 (hitman)
-- Returns `UNKNOWN_WEAPONSKILL` if the NPC is invalid or skill type is invalid
+- Returns 0 if the NPC is invalid or skill type is invalid
 
 ## Related Functions
 

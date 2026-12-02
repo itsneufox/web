@@ -1,7 +1,7 @@
 ---
 title: GetVehicleSeats
 sidebar_label: GetVehicleSeats
-description: Gets the number of seats in the vehicle.
+description: Gets the number of passenger seats in the vehicle.
 tags: ["vehicle"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["vehicle"]
 
 ## Description
 
-Gets the number of seats in the vehicle.
+Gets the number of passenger seats in the vehicle (the driver's seat is not counted).
 
 | Name    | Description              |
 | ------- | ------------------------ |
@@ -17,7 +17,7 @@ Gets the number of seats in the vehicle.
 
 ## Return Values
 
-Returns the number of seats.
+Returns the number of passenger seats (e.g. 1 for the Infernus, 3 for the Landstalker).
 
 **255** if the model is invalid.
 

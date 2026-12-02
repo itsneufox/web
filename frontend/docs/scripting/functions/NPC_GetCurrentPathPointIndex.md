@@ -17,7 +17,7 @@ Gets the current path point index an NPC is moving towards.
 
 ## Returns
 
-Returns the current path point index the NPC is moving towards.
+Returns the current path point index the NPC is moving towards, or **0** if the NPC is not following a path or is invalid.
 
 ## Examples
 
@@ -86,7 +86,7 @@ public CheckPathProgress(playerid)
 
 ## Good to know
 
-- Returns -1 if the NPC is not following a path
+- Returns 0 if the NPC is not following a path, which is also the first point's index
 - This indicates the point the NPC is currently moving towards
 
 ## Related Functions

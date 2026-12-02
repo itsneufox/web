@@ -18,6 +18,10 @@ Convert a car colour index to a HEX colour (RGBA).
 | index        | [Vehicle colour](../resources/vehiclecolorid). |
 | alpha = 0xFF | Alpha channel.                                 |
 
+## Returns
+
+The colour as RGBA, or **0** if the index is invalid.
+
 ## Examples
 
 ```pawn

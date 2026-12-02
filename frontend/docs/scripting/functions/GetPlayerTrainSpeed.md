@@ -17,6 +17,10 @@ Gets the speed of the player's train.
 | -------- | --------------------- |
 | playerid | The ID of the player. |
 
+## Returns
+
+The speed of the train, as a float.
+
 ## Examples
 
 ```pawn

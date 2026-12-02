@@ -19,6 +19,8 @@ Gets the ID of the player that an NPC is currently moving toward.
 
 Returns the ID of the player being moved toward, or `INVALID_PLAYER_ID` if not moving toward anyone.
 
+**0** if the NPC is invalid (0 is also a valid player ID: check [NPC_IsValid](NPC_IsValid) first).
+
 ## Examples
 
 ```pawn

@@ -16,7 +16,7 @@ Adds a 'component' (often referred to as a 'mod' (modification)) to a vehicle. V
 
 ## Returns
 
-**true** - The component was successfully added to the vehicle.
+**true** - The function executed successfully. This is also returned for a component the vehicle model can't have, which is not added (check [VehicleCanHaveComponent](VehicleCanHaveComponent)).
 
 **false** - The component was not added because the vehicle does not exist.
 

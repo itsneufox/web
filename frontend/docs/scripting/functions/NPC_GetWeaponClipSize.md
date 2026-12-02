@@ -18,7 +18,7 @@ Gets the clip size setting for an NPC's weapon.
 
 ## Returns
 
-Returns the weapon's clip size, or -1 on error.
+Returns the weapon's clip size, or **0** on error.
 
 ## Examples
 

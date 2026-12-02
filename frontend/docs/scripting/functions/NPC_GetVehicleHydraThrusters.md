@@ -17,7 +17,7 @@ Gets the thruster direction of an NPC's Hydra vehicle.
 
 ## Returns
 
-Returns the thruster direction (0 = forward, 1 = vertical), or -1 if not in a Hydra.
+Returns the thruster direction (0 = forward, 1 = vertical). **0** if the NPC is not in a vehicle or is invalid, and **5000** in a vehicle that isn't a Hydra.
 
 ## Examples
 
@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Good to know
 
 - Only works with Hydra vehicles (model 520)
-- Returns -1 if the NPC is not in a Hydra or not in a vehicle
+- Returns 0 if the NPC is not in a vehicle, and 5000 if the vehicle isn't a Hydra
 - Direction 0 = forward flight mode (jet mode)
 - Direction 1 = vertical flight mode (hover mode)
 

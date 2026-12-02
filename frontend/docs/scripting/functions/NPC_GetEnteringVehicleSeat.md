@@ -19,6 +19,8 @@ Gets the seat an NPC is entering in a vehicle.
 
 Returns the seat number the NPC is entering, or -1 if not entering.
 
+**0** if the NPC is invalid (0 is also the driver seat: check [NPC_IsValid](NPC_IsValid) first).
+
 ## Examples
 
 ```pawn

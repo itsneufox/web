@@ -17,7 +17,7 @@ Makes an NPC exit its current vehicle.
 
 ## Returns
 
-Returns `true` if the operation was successful, `false` otherwise.
+Returns `true` if the operation was successful (also when the NPC is on foot), `false` if the NPC is invalid.
 
 ## Examples
 

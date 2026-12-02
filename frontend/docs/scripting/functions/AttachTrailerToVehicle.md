@@ -16,7 +16,9 @@ Attach a vehicle to another vehicle as a trailer.
 
 ## Returns
 
-This function always returns **true**, even if neither of the vehicle IDs passed are valid.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. One of the vehicles does not exist.
 
 ## Examples
 

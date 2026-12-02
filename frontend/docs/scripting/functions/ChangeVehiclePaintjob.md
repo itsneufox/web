@@ -16,7 +16,9 @@ Change a vehicle's paintjob (for plain colors see [ChangeVehicleColor](ChangeVeh
 
 ## Returns
 
-This function always returns **true** (success), even if the vehicle passed is not created.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The vehicle does not exist.
 
 ## Examples
 

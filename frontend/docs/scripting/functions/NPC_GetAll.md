@@ -18,7 +18,7 @@ Gets all NPC IDs and stores them in an array.
 
 ## Returns
 
-Returns the number of NPCs found.
+Returns the number of NPCs stored in the array.
 
 ## Examples
 
@@ -44,7 +44,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - The array must be large enough to hold all NPC IDs.
 - Only valid NPCs are included in the array.
-- The function returns the actual number of NPCs found.
 
 :::
 

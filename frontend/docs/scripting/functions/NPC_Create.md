@@ -17,7 +17,7 @@ Creates a new NPC.
 
 ## Returns
 
-Returns the ID of the created NPC, or `INVALID_NPC_ID` on failure.
+Returns the ID of the created NPC, or `INVALID_PLAYER_ID` (65535) on failure (for example when the server is full). This is not `INVALID_NPC_ID` (-1): check the result with [NPC_IsValid](NPC_IsValid).
 
 ## Examples
 

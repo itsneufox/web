@@ -26,6 +26,8 @@ Place an icon/marker on a player's map. Can be used to mark locations such as ba
 
 **false** - The function failed to execute. Player is not connected.
 
+An icon ID outside 0-99 still returns **true**.
+
 ## Examples
 
 ```pawn

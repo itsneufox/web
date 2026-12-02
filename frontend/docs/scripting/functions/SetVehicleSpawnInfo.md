@@ -26,6 +26,12 @@ Adjusts vehicle model, spawn location, colours, respawn delay and interior.
 | respawnDelay = -2 | The vehicle respawn delay to set.                           |
 | interior = -2     | The interior id to set.                                     |
 
+## Returns
+
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The vehicle does not exist.
+
 ## Examples
 
 ```pawn

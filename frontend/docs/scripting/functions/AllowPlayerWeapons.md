@@ -18,7 +18,9 @@ Enable/Disable weapons for a player.
 
 ## Returns
 
-This function always returns true.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. This means the player specified does not exist.
 
 ## Examples
 

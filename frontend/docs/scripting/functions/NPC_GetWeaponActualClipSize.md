@@ -18,7 +18,7 @@ Gets the actual (default) clip size for an NPC's weapon from the game data.
 
 ## Returns
 
-Returns the default clip size, or -1 on error.
+Returns the clip size in use, or **0** on error.
 
 ## Examples
 
@@ -46,8 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## Good to know
 
-- Returns the original game clip size for the weapon
-- This is different from custom clip sizes set with `NPC_SetWeaponClipSize`
+- Returns the clip size the NPC actually uses: the size set with `NPC_SetWeaponClipSize` (or the default), doubled when the NPC holds a weapon in each hand, and capped by the NPC's ammo
 
 ## Related Functions
 

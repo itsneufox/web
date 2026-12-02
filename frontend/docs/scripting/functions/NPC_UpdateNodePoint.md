@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Good to know
 
 - The NPC must be currently playing a node
-- Point ID must exist in the current node
+- Point ID must exist in the current node (the function returns `true` even when it doesn't)
 - Use this to skip to specific waypoints in navigation
 - Useful for teleporting NPCs within their current path
 

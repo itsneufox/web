@@ -17,7 +17,7 @@ Gets the skin/model ID of an NPC.
 
 ## Returns
 
-Returns the skin/model ID of the NPC, or -1 if invalid.
+Returns the skin/model ID of the NPC, or **0** if the NPC is invalid (0 is also a valid skin: check [NPC_IsValid](NPC_IsValid) first).
 
 ## Examples
 

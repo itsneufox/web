@@ -17,7 +17,7 @@ Removes an NPC from their current vehicle.
 
 ## Returns
 
-Returns `true` if the NPC was removed from the vehicle, `false` otherwise.
+Returns `true` if the operation was successful (also when the NPC is on foot), `false` if the NPC is invalid.
 
 ## Examples
 
@@ -46,7 +46,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - NPC will instantly appear outside the vehicle without exit animation
 - Use NPC_ExitVehicle for animated exit
-- Returns false if NPC is not in a vehicle
 - NPC position will be set near the vehicle
 
 ## Related Functions

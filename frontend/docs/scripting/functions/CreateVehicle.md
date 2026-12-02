@@ -25,9 +25,7 @@ Creates a vehicle in the world. Can be used in place of [AddStaticVehicleEx](Add
 
 The vehicle ID of the vehicle created (1 to MAX_VEHICLES).
 
-**INVALID_VEHICLE_ID (65535)** if vehicle was not created (vehicle limit reached or invalid vehicle model ID passed).
-
-**0** if vehicle was not created (IDs 538 or 537 passed, which is trains).
+**INVALID_VEHICLE_ID (65535)** if vehicle was not created (vehicle limit reached, invalid vehicle model ID passed, or IDs 538 or 537 passed, which are trains).
 
 ## Examples
 

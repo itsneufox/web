@@ -16,7 +16,9 @@ Clears all animations for the given player (it also cancels all current tasks su
 
 ## Returns
 
-This function always returns **true**, even when the player specified is not connected.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. This means the player specified is not connected.
 
 ## Examples
 

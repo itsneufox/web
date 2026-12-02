@@ -20,7 +20,9 @@ Creates an explosion that is only visible to a single player. This can be used t
 
 ## Returns
 
-This function always returns **true**, even if the function failed to excute (player doesn't exist, invalid radius, or invalid explosion type).
+**true** - The function executed successfully, even if the radius or explosion type is invalid.
+
+**false** - The function failed to execute. This means the player specified does not exist.
 
 ## Examples
 

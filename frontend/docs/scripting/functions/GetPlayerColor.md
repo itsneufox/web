@@ -15,7 +15,7 @@ Gets the color of the player's name and radar marker. Only works after [SetPlaye
 
 ## Returns
 
-The player's color. 0 if no color set or player not connected.
+The player's color. If no color was set, the player's default color ([GetDefaultPlayerColour](GetDefaultPlayerColour)). 0 if the player is not connected.
 
 ## Examples
 
@@ -27,14 +27,6 @@ format(output, sizeof(output), "You can also use the player's color for {%06x}co
 SendClientMessage(playerid, -1, output);
 // will output the message in white, with ''color embedding'' in the player's color
 ```
-
-## Good to know
-
-:::warning
-
-GetPlayerColor will return nothing (0) unless [SetPlayerColor](SetPlayerColor) has been used first. Click [HERE](../../tutorials/colorfix) for a fix.
-
-:::
 
 ## Related Functions
 

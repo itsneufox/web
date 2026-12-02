@@ -24,7 +24,9 @@ Apply an animation to a player.
 
 ## Returns
 
-This function always returns **true**, even if the player specified does not exist, or any of the parameters are invalid (e.g. invalid library).
+**true** - The function executed successfully, even if any of the parameters are invalid (e.g. invalid library).
+
+**false** - The function failed to execute. This means the player specified does not exist.
 
 ## Examples
 
