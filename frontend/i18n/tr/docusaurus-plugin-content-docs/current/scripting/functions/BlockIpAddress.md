@@ -16,7 +16,9 @@ IP adresini sunucudan bloklar. Belirtilen oyuncu girmeye çalıştığında sunu
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon herhangi bir değer döndürmez.
+**1**: Fonksiyon başarıyla çalıştı.
+
+**0**: Fonksiyon çalışmadı. IP adresi boş.
 
 ## Örnekler
 
@@ -36,6 +38,12 @@ public OnRconLoginAttempt(ip[], password[], success)
 :::tip
 
 Joker karakterler bu fonksiyonla kullanılabilir, örneğin `6.9.*.*` IP'sinin engellenmesi, ilk iki sekizlinin sırasıyla **6** ve **9** olduğu tüm IP'leri engeller. Yıldız işareti yerine herhangi bir sayı olabilir.
+
+:::
+
+:::note
+
+Bloklanan bir IP adresi yasak listesine eklenmez: [IsBanned](IsBanned) bu IP için **false** döndürmeye devam eder.
 
 :::
 

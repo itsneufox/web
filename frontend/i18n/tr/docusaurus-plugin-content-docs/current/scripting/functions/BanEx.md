@@ -16,7 +16,9 @@ Oyuncuyu özel bir nedenle yasaklama.
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon özel bir değer döndürmez.
+**1**: Fonksiyon başarıyla çalıştı.
+
+**0**: Fonksiyon çalışmadı. Belirtilen oyuncu mevcut değil.
 
 ## Örnekler
 

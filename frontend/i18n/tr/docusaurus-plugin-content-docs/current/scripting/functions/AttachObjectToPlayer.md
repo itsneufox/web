@@ -22,7 +22,9 @@ Bir objeyi oyuncuya bağlar.
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon her zaman **0** döndürür.
+**1**: Fonksiyon başarıyla çalıştı.
+
+**0**: Fonksiyon çalışmadı. Belirtilen obje mevcut değil.
 
 ## Örnekler
 

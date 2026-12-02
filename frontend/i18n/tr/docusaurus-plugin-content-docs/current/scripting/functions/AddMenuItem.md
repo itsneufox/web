@@ -19,6 +19,10 @@ Belirli bir menüye öğe ekler.
 
 Bu öğenin eklendiği satırın dizini.
 
+Sütunda zaten 12 öğe varsa **-1**.
+
+Menü mevcut değilse **0**. 0 aynı zamanda geçerli bir satır dizinidir: önce [IsValidMenu](IsValidMenu) ile kontrol edin.
+
 ## Örnekler
 
 ```pawn
@@ -43,7 +47,7 @@ Geçersiz bir menü kimliği geçtiğinde çöker.
 
 :::note
 
-- Menü başına yalnızca 12 öğe olabilir (13. Sütun adı üstbilgisinin sağ tarafına gider (renkli), 14. Ve üstü hiç görüntülenmez).
+- Menü başına yalnızca 12 öğe olabilir (SA-MP'de 13. Sütun adı üstbilgisinin sağ tarafına gider (renkli), 14. Ve üstü hiç görüntülenmez). open.mp 13. öğeyi reddeder ve -1 döndürür.
 - Yalnızca 2 sütun (0 ve 1) kullanabilirsiniz.
 - Bir öğe başına yalnızca 8 renk kodu ekleyebilirsiniz (`~r~`, `~g~` vb.).
 - Menü öğesinin maksimum uzunluğu 31 simgedir.

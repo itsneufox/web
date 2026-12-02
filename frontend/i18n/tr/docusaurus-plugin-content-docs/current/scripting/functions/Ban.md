@@ -15,7 +15,9 @@ Sunucuda aktif olan birisini yasaklayın. Yasaklanan kişi bir daha sunucuya gir
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon herhangi bir değer döndürmez.
+**1**: Fonksiyon başarıyla çalıştı.
+
+**0**: Fonksiyon çalışmadı. Belirtilen oyuncu mevcut değil.
 
 ## Örnekler
 

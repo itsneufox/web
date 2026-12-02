@@ -19,7 +19,9 @@ Bu fonksiyon bir araca 3D text label bağlamanızı sağlar.
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon dönüt vermez.
+**1**: Fonksiyon başarıyla çalıştı.
+
+**0**: Fonksiyon çalışmadı. 3D text label veya araç mevcut değil.
 
 ## Örnekler
 

@@ -16,7 +16,7 @@ Girilen araç ID'sine uygun şekilde modifikasyon yapmanızı sağlar.
 
 ## Çalışınca Vereceği Sonuçlar
 
-**1**: Modifikasyon başarıyla araca yüklendi.
+**1**: Fonksiyon başarıyla çalıştı. Araç modelinin alamayacağı bir modifikasyon için de bu değer döndürülür, ancak modifikasyon eklenmez ([VehicleCanHaveComponent](VehicleCanHaveComponent) ile kontrol edin).
 
 **0**: Modifikasyon yapılamadı çünkü böyle bir araç yok.
 

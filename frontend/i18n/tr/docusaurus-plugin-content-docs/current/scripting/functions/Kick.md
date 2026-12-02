@@ -15,7 +15,9 @@ Oyuncuyu sunucudan atma. Oynamaya devam etmek istiyorsa oyundan çıkıp tekrar 
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon, fonksiyonun yürütülmesi başarısız olsa bile her zaman **1** döndürür. (belirtilen ID oyunda olmasa bile).
+**1**: Fonksiyon başarıyla çalıştı.
+
+**0**: Fonksiyon çalışmadı. Belirtilen oyuncu mevcut değil.
 
 ## Bilmekte fayda var
 

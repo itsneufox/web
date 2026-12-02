@@ -5,6 +5,12 @@ description: Closes a SQLite database connection that was opened with `db_open`.
 tags: ["sqlite"]
 ---
 
+:::warning
+
+Bu fonksiyon kullanımdan kaldırılmıştır. Lütfen [DB_Close](DB_Close_Modern) fonksiyonuna bakın.
+
+:::
+
 ## Açıklama
 
 Daha önceden [db_open](db_open) fonksiyonu ile açılmış olan veritabanı bağlantısını kapatır.
@@ -69,7 +75,7 @@ public OnGameModeExit()
 
 :::warning
 
-Sıfırdan başka bir **geçersiz işlem** kullanmak sunucunuzu çökertir! [db_open](db_open) kullanarak geçerli bir veritabanı bağlantı işleyicisi alın.
+Sıfırdan başka bir **geçersiz işlem** kullanmak sunucunuzu çökertir! (open.mp'de düzeltildi) [db_open](db_open) kullanarak geçerli bir veritabanı bağlantı işleyicisi alın.
 
 :::
 

@@ -5,6 +5,12 @@ description: The function is used to open a connection to a SQLite database file
 tags: ["sqlite"]
 ---
 
+:::warning
+
+Bu fonksiyon kullanımdan kaldırılmıştır. Lütfen [DB_Open](DB_Open_Modern) fonksiyonuna bakın.
+
+:::
+
 ## Açıklama
 
 Bu fonksiyon, /scriptfiles klasörü içerisinde bir SQLite veritabanı açmak için kullanılır.
@@ -16,6 +22,8 @@ Bu fonksiyon, /scriptfiles klasörü içerisinde bir SQLite veritabanı açmak i
 ## Çalışınca Vereceği Sonuçlar
 
 Veritabanı dosyasının dizinini döndürür. (**1'den başlar**.)
+
+Veritabanı açılamazsa **0** (örneğin var olmayan bir dosyada `SQLITE_OPEN_READONLY` kullanıldığında).
 
 ## Örnekler
 

@@ -20,7 +20,9 @@ Tek bir oyuncunun gördüğü patlama oluşturma. Bu, patlamaları diğer oyuncu
 
 ## Çalışınca Vereceği Sonuçlar
 
-Fonksiyon, oyuncu ID'si, patlama türü veya patlamanın yarıçapı geçersiz olsa bile her zaman **1** olarak döndürülür.
+**1**: Fonksiyon başarıyla çalıştı, patlama türü veya patlamanın yarıçapı geçersiz olsa bile.
+
+**0**: Fonksiyon çalışmadı. Bu, belirtilen oyuncunun mevcut olmadığı anlamına gelir.
 
 ## Örnekler
 

@@ -16,7 +16,9 @@ Oyuncunun uyguladığı bütün animasyonları ipta eder. (Aynı zamanda jetpack
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon her zaman belirtilen ID oyunda olmasa bile her zaman **1** döner.
+**1**: Fonksiyon başarıyla çalıştı.
+
+**0**: Fonksiyon çalışmadı. Bu, belirtilen oyuncunun bağlı olmadığı anlamına gelir.
 
 ## Örnekler
 

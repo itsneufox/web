@@ -16,7 +16,9 @@ Bir aracı bir başka araca römork olarak bağlama.
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon römork işlevi görecek olan araç yaratılmamış/geçersiz olsa bile her zaman **1** olarak döner.
+**1**: Fonksiyon başarıyla çalıştı.
+
+**0**: Fonksiyon çalışmadı. Araçlardan biri mevcut değil.
 
 ## Örnekler
 

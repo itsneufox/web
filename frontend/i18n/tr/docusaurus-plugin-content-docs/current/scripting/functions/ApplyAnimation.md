@@ -24,7 +24,9 @@ Bu fonksiyon oyuncuya bir animasyon uygulatmak için kullanılır.
 
 ## Çalışınca Vereceği Sonuçlar
 
-Fonksiyon parametre hatalarından bağımsız sürekli **1** sonucunu döndürür. (hatalı oyuncu, hatalı kütüphane vb.)
+**1**: Fonksiyon başarıyla çalıştı, parametreler hatalı olsa bile (hatalı kütüphane vb.).
+
+**0**: Fonksiyon çalışmadı. Bu, belirtilen oyuncunun mevcut olmadığı anlamına gelir.
 
 ## Örnekler
 

@@ -20,7 +20,7 @@ Menü oluşturma.
 
 ## Çalışınca Vereceği Sonuçlar
 
-Oluşturulan menünün ID'si veya oluşturulamama durumunda -1.
+Oluşturulan menünün ID'si veya oluşturulamama durumunda -1 (menü limitine ulaşıldıysa veya `columns` 2'den fazlaysa).
 
 ## Örnekler
 
@@ -46,7 +46,7 @@ public OnGameModeInit()
 
 :::warning
 
-There is a limit of 12 items per menu, and a limit of 128 menus in total.
+There is a limit of 12 items per menu, and a limit of 128 menus in total. In open.mp the limit is 127 menus (IDs 1-127, menu ID 0 is never used).
 
 :::
 

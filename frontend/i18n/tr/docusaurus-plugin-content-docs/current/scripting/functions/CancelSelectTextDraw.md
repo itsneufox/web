@@ -15,7 +15,9 @@ Fare seçim modunu iptal edin. Fareniz ekrandan gider.
 
 ## Çalışınca Vereceği Sonuçlar
 
-Bu fonksiyon herhangi bir değer döndürmez.
+**1**: Fonksiyon başarıyla çalıştı.
+
+**0**: Fonksiyon çalışmadı. Oyuncu bağlı değil.
 
 ## Örnekler
 
