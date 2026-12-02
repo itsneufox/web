@@ -5,7 +5,6 @@ description: "Obtém o ID do jogador para o qual um NPC está se movendo no mome
 tags: ["npc", "player", "movement"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
@@ -51,6 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - Retorna o jogador ID se o NPC estiver se movendo usando [NPC_MoveToPlayer](NPC_MoveToPlayer)

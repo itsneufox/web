@@ -5,7 +5,6 @@ description: "Envia um comando RCON (console remoto)."
 tags: ["administration"]
 ---
 
-
 ## Descrição
 
 Envia um comando RCON (console remoto).
@@ -37,6 +36,7 @@ SendRconCommand(szCmd);
 // DICA PROFISSIONAL: Você não precisa de `format` em open.mp
 SendRconCommand("game.map %s", szMapName);
 ```
+
 ## Bom saber
 
 :::note

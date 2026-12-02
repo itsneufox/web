@@ -5,7 +5,6 @@ description: "Obtém a cor do nome do jogador e do marcador de radar."
 tags: ["player"]
 ---
 
-
 ## Descrição
 
 Obtém a cor do nome do jogador e do marcador de radar. Só funciona após [SetPlayerColor](SetPlayerColor).
@@ -28,6 +27,7 @@ format(output, sizeof(output), "You can also use the player's color for {%06x}co
 SendClientMessage(playerid, -1, output);
 // irá exibir uma mensagem em branco, com incorporação de cores na cor do jogador
 ```
+
 ## Funções Relacionadas
 
 - [SetPlayerColor](SetPlayerColor): Defina a cor de um jogador.

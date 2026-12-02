@@ -5,17 +5,16 @@ description: "Obtém todos os NPC IDs e os armazena em uma matriz."
 tags: ["npc"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
 
 Obtém todos os NPC IDs e os armazena em uma matriz.
 
-| Nome | Descrição |
-| ------ | ------------------------------------------------ |
+| Nome   | Descrição                                               |
+| ------ | ------------------------------------------------------- |
 | npcs[] | Array para armazenar o NPC IDs, passado por referência. |
-| size | Tamanho da matriz.                               |
+| size   | Tamanho da matriz.                                      |
 
 ## Retornos
 
@@ -38,6 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
    return 0;
 }
 ```
+
 ## Bom saber
 
 :::note

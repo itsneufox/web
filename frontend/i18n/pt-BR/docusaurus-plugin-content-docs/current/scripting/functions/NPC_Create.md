@@ -5,14 +5,13 @@ description: "Cria um novo NPC."
 tags: ["npc"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
 
 Cria um novo NPC.
 
-| Nome | Descrição |
+| Nome         | Descrição                                |
 | ------------ | ---------------------------------------- |
 | const name[] | O nome do NPC (máximo de 24 caracteres). |
 
@@ -53,6 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 :::note

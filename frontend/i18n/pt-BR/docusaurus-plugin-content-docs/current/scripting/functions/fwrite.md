@@ -5,7 +5,6 @@ description: "Escreva texto em um arquivo."
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Escreva texto em um arquivo.
@@ -42,6 +41,7 @@ else
     print("Failed to open file \"file.txt\".");
 }
 ```
+
 <br />
 
 ```pawn
@@ -77,6 +77,7 @@ else
     print("The file \"file.txt\" does not exists, or can't be opened.");
 }
 ```
+
 <br />
 
 ```pawn
@@ -100,6 +101,7 @@ else
     print("Failed to open file \"file.txt\".");
 }
 ```
+
 ## Bom saber
 
 :::note

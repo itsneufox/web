@@ -5,7 +5,6 @@ description: "Mata (para) um cronômetro em execução."
 tags: ["timer"]
 ---
 
-
 ## Descrição
 
 Mata (para) um cronômetro em execução.
@@ -45,6 +44,7 @@ public WelcomeTimer(playerid)
     SendClientMessage(playerid, -1, "Welcome!");
 }
 ```
+
 ## Funções Relacionadas
 
 - [SetTimer](SetTimer): Defina um cronômetro.

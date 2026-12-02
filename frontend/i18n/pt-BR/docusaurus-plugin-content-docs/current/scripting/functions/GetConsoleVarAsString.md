@@ -5,15 +5,14 @@ description: "Obtenha o valor da string de uma variável de console."
 tags: ["server", "console variable"]
 ---
 
-
 ## Descrição
 
 Obtenha o valor da string de uma variável de console.
 
-| Nome | Descrição |
-| --------------------- | ------------------------------------------------------------ |
-| const cvar[] | O nome da variável de string da qual obter o valor.         |
-| buffer[] | Uma matriz na qual armazenar o valor, passado por referência. |
+| Nome                  | Descrição                                                     |
+| --------------------- | ------------------------------------------------------------- |
+| const cvar[]          | O nome da variável de string da qual obter o valor.           |
+| buffer[]              | Uma matriz na qual armazenar o valor, passado por referência. |
 | len = sizeof (buffer) | O comprimento da string que deve ser armazenada.              |
 
 ## Retornos
@@ -32,6 +31,7 @@ public OnGameModeInit()
     printf("Hostname: %s", hostname);
 }
 ```
+
 ## Bom saber
 
 :::note

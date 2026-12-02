@@ -5,7 +5,6 @@ description: "Esta função permite ler dados de um arquivo, sem codificação e
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Esta função permite ler dados de um arquivo, sem codificação e terminadores de linha
@@ -73,6 +72,7 @@ else
     print("Failed to open \"file.bin\".");
 }
 ```
+
 ## Bom saber
 
 :::warning

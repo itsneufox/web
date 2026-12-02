@@ -5,7 +5,6 @@ description: "Defina o valor de uma variável flutuante do jogador."
 tags: ["player variable", "pvar"]
 ---
 
-
 ## Descrição
 
 Defina o valor de uma variável flutuante do jogador.
@@ -36,6 +35,7 @@ SavePlayerPos(playerid)
     return 1;
 }
 ```
+
 ## Bom saber
 
 :::note

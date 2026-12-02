@@ -5,7 +5,6 @@ description: "Obtém o alinhamento do texto de um player-textdraw."
 tags: ["player", "textdraw", "playertextdraw"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
@@ -38,6 +37,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePlayerTextDraw](CreatePlayerTextDraw): Crie um player-textdraw.

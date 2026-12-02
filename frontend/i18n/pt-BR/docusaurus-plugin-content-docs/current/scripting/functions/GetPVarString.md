@@ -5,17 +5,16 @@ description: "Obtém uma variável de jogador como uma string."
 tags: ["player variable", "pvar"]
 ---
 
-
 ## Descrição
 
 Obtém uma variável de jogador como uma string.
 
-| Nome | Descrição |
-| --------------------- | ----------------------------------------------------------------------- |
-| playerid | O ID do jogador cuja variável de jogador será obtida.                      |
-| const pvar[] | O nome da variável do jogador, definido por [SetPVarString](SetPVarString). |
-| output[] | A matriz na qual armazenar o valor da string, passada por referência.   |
-| len = sizeof (output) | O comprimento máximo da string retornada.                              |
+| Nome                  | Descrição                                                                   |
+| --------------------- | --------------------------------------------------------------------------- |
+| playerid              | O ID do jogador cuja variável de jogador será obtida.                       |
+| const pvar[]          | O nome da variável do jogador, definido por [SetPVarString](SetPVarString). |
+| output[]              | A matriz na qual armazenar o valor da string, passada por referência.       |
+| len = sizeof (output) | O comprimento máximo da string retornada.                                   |
 
 ## Retornos
 
@@ -40,6 +39,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     printf("%s died.", playerName);
 }
 ```
+
 ## Bom saber
 
 :::note

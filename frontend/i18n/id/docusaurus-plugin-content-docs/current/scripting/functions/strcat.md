@@ -9,10 +9,10 @@ tags: ["string"]
 
 Fungsi ini [menggabungkan](https://en.wikipedia.org/wiki/Concatenation) dua buah string menjadi sebuah string.
 
-| Nama                  | Deskripsi                                 |
-| --------------------- | ----------------------------------------- |
-| dest[]                | Hasil dari string yang akan digabungkan.  |
-| const source[]        | String awal.                              |
+| Nama                    | Deskripsi                                 |
+| ----------------------- | ----------------------------------------- |
+| dest[]                  | Hasil dari string yang akan digabungkan.  |
+| const source[]          | String awal.                              |
 | maxlength = sizeof dest | Panjang maksimum dari hasil penggabungan. |
 
 ## Returns

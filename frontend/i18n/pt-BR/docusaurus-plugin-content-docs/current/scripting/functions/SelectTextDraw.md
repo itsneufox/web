@@ -5,7 +5,6 @@ description: "Exiba o cursor e permita que o jogador selecione um desenho de tex
 tags: ["textdraw"]
 ---
 
-
 ## Descrição
 
 Exibe o cursor e permite que o jogador selecione um textdraw
@@ -35,6 +34,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 :::note

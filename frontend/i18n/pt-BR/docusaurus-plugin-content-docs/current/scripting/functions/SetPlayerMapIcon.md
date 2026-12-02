@@ -5,7 +5,6 @@ description: "Coloque um ícone/marcador no mapa de um jogador."
 tags: ["player"]
 ---
 
-
 ## Descrição
 
 Coloque um ícone/marcador no mapa de um jogador. Pode ser usado para marcar locais como bancos e hospitais para os jogadores.
@@ -39,6 +38,7 @@ public OnPlayerConnect(playerid)
     SetPlayerMapIcon(playerid, 12, 2204.9468, 1986.2877, 16.7380, 52, 0, MAPICON_LOCAL);
 }
 ```
+
 ## Bom saber
 
 :::note

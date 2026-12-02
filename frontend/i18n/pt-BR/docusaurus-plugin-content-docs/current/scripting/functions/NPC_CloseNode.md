@@ -5,7 +5,6 @@ description: "Fecha um nó NPC, tornando-o indisponível para uso."
 tags: ["npc", "node", "navigation"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
@@ -40,6 +39,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - Fechar um nó impede que o novo NPCs o utilize

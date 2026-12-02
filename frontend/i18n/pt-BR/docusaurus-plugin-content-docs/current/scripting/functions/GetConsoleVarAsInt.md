@@ -5,7 +5,6 @@ description: "Obtenha o valor inteiro de uma variável de console."
 tags: ["server", "console variable"]
 ---
 
-
 ## Descrição
 
 Obtenha o valor inteiro de uma variável de console.
@@ -24,6 +23,7 @@ O valor da variável de console especificada. Uma variável booleana retorna **1
 new serverPort = GetConsoleVarAsInt("network.port");
 printf("Server Port: %i", serverPort);
 ```
+
 ## Bom saber
 
 :::tip

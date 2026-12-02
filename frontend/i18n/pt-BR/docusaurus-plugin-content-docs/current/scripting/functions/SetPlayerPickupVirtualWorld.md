@@ -5,17 +5,16 @@ description: "Define o mundo virtual ID de um player-pickup."
 tags: ["player", "pickup", "playerpickup"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Define o mundo virtual ID de um player-pickup.
 
-| Nome | Descrição |
-| ------------ | ---------------------------- |
-| playerid | O ID do jogador.        |
-| pickupid | O ID do captador do jogador. |
+| Nome         | Descrição                        |
+| ------------ | -------------------------------- |
+| playerid     | O ID do jogador.                 |
+| pickupid     | O ID do captador do jogador.     |
 | virtualWorld | O mundo virtual ID para definir. |
 
 ## Retornos
@@ -37,6 +36,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePlayerPickup](CreatePlayerPickup): Cria um pickup que ficará visível para apenas um jogador.

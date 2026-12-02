@@ -5,18 +5,17 @@ description: "Define o tipo de captador."
 tags: ["pickup"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Define o tipo de captador.
 
-| Nome | Descrição |
-| ------------------ | --------------------------------------------------- |
-| pickupid | O ID do captador.                               |
-| type | O [tipo de captação](../resources/pickuptypes) a ser definido. |
-| bool:update = true | Atualização de coleta para todos. (true/false) |
+| Nome               | Descrição                                                      |
+| ------------------ | -------------------------------------------------------------- |
+| pickupid           | O ID do captador.                                              |
+| type               | O [tipo de captação](../resources/pickuptypes) a ser definido. |
+| bool:update = true | Atualização de coleta para todos. (true/false)                 |
 
 ## Retornos
 
@@ -37,6 +36,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePickup](CreatePickup): Crie um pickup.

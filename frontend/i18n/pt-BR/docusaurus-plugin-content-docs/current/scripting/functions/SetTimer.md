@@ -5,16 +5,15 @@ description: "Define um 'temporizador' para chamar uma função após algum temp
 tags: ["timer"]
 ---
 
-
 ## Descrição
 
 Define um 'temporizador' para chamar uma função após algum tempo. Pode ser configurado para repetir.
 
-| Nome | Descrição |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| Nome                 | Descrição                                                                                                                             |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | const functionName[] | Nome da função a ser chamada como string. Esta deve ser uma função pública (encaminhada). Uma string nula aqui irá travar o servidor. |
-| interval | Intervalo em milissegundos.                                                                                                       |
-| bool:repeating | Booleano (true/false) sobre se o cronômetro deve repetir ou não.                                                                 |
+| interval             | Intervalo em milissegundos.                                                                                                           |
+| bool:repeating       | Booleano (true/false) sobre se o cronômetro deve repetir ou não.                                                                      |
 
 ## Retornos
 
@@ -37,6 +36,7 @@ public OneSecondTimer()
     print("1 second has passed.");
 }
 ```
+
 ## Bom saber
 
 :::warning
@@ -55,9 +55,9 @@ public OneSecondTimer()
 
 ## Definições
 
-| Definition | Valor |
+| Definition    | Valor |
 | ------------- | ----- |
-| INVALID_TIMER | 0 |
+| INVALID_TIMER | 0     |
 
 ## Funções Relacionadas
 

@@ -5,18 +5,17 @@ description: "Obtém o valor de uma variável de servidor de string."
 tags: ["server variable", "svar"]
 ---
 
-
 <VersionWarn version='SA-MP 0.3.7 R2' />
 
 ## Descrição
 
 Obtém o valor de uma variável de servidor de string.
 
-| Nome | Descrição |
-| --------------------- | ---------------------------------------------------------------------------------------------------- |
-| const svar[] | O nome da variável do servidor (sem distinção entre maiúsculas e minúsculas).<br />Definida em [SetSVarString](SetSVarString). |
-| output[] | A matriz na qual armazenar o valor da string, passada por referência.                                |
-| len = sizeof (output) | O comprimento máximo da string retornada.                                                           |
+| Nome                  | Descrição                                                                                                                      |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| const svar[]          | O nome da variável do servidor (sem distinção entre maiúsculas e minúsculas).<br />Definida em [SetSVarString](SetSVarString). |
+| output[]              | A matriz na qual armazenar o valor da string, passada por referência.                                                          |
+| len = sizeof (output) | O comprimento máximo da string retornada.                                                                                      |
 
 ## Retornos
 
@@ -33,6 +32,7 @@ new string[5 + 1];
 GetSVarString("Version", string, sizeof(string));
 printf("Version: %s", string);
 ```
+
 ## Funções Relacionadas
 
 - [SetSVarInt](SetSVarInt): Defina um número inteiro para uma variável do servidor.

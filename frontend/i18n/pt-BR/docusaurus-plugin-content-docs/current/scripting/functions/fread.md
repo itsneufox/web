@@ -5,7 +5,6 @@ description: "Leia uma única linha de um arquivo."
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Leia uma única linha de um arquivo.
@@ -50,6 +49,7 @@ else
     print("The file \"file.txt\" does not exists, or can't be opened.");
 }
 ```
+
 <br />
 
 ```pawn
@@ -85,6 +85,7 @@ else
     print("The file \"file.txt\" does not exists, or can't be opened.");
 }
 ```
+
 ## Bom saber
 
 :::warning

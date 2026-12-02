@@ -5,7 +5,6 @@ description: "Extraia um intervalo de caracteres de uma string."
 tags: ["string"]
 ---
 
-
 ## Descrição
 
 Extraia um intervalo de caracteres de uma string.
@@ -28,6 +27,7 @@ O número de caracteres armazenados em `dest[]`
 new string[6];
 strmid(string, "Extract 'HELLO' without the !!!!: HELLO!!!!", 34, 39); // string contém "HELLO"
 ```
+
 ## Funções Relacionadas
 
 - [strcmp](strcmp): Compare duas strings para verificar se são iguais.

@@ -5,19 +5,18 @@ description: "Define a posição de um captador."
 tags: ["pickup"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Define a posição de um captador.
 
-| Nome | Descrição |
-| ------------------ | ---------------------------------------- |
-| pickupid | O ID do captador.                    |
-| Float:x | A coordenada x para definir o pickup.   |
-| Float:y | A coordenada y para definir a captação.   |
-| Float:z | A coordenada z para definir o pickup.   |
+| Nome               | Descrição                                      |
+| ------------------ | ---------------------------------------------- |
+| pickupid           | O ID do captador.                              |
+| Float:x            | A coordenada x para definir o pickup.          |
+| Float:y            | A coordenada y para definir a captação.        |
+| Float:z            | A coordenada z para definir o pickup.          |
 | bool:update = true | Atualização de coleta para todos. (true/false) |
 
 ## Retornos
@@ -39,6 +38,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePickup](CreatePickup): Crie um pickup.

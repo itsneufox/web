@@ -5,15 +5,14 @@ description: "Remova um objeto anexado de um jogador."
 tags: ["player", "object", "attachment"]
 ---
 
-
 ## Descrição
 
 Remova um objeto anexado de um jogador.
 
-| Nome | Descrição |
-| -------- | ------------------------------------------------------------------------------------------------ |
-| playerid | O ID do jogador do qual remover o objeto.                                                  |
-| index | O índice do objeto a ser removido (definido com [SetPlayerAttachedObject](SetPlayerAttachedObject)). |
+| Nome     | Descrição                                                                                            |
+| -------- | ---------------------------------------------------------------------------------------------------- |
+| playerid | O ID do jogador do qual remover o objeto.                                                            |
+| index    | O índice do objeto a ser removido (definido com [SetPlayerAttachedObject](SetPlayerAttachedObject)). |
 
 ## Retornos
 
@@ -40,6 +39,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Funções Relacionadas
 
 - [SetPlayerAttachedObject](SetPlayerAttachedObject): Anexa um objeto a um jogador

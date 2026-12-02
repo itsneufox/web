@@ -5,7 +5,6 @@ description: "Substitua a textura de um objeto pela textura de outro modelo do j
 tags: ["object"]
 ---
 
-
 ## Descrição
 
 Substitua a textura de um objeto pela textura de outro modelo do jogo.
@@ -45,6 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 :::note

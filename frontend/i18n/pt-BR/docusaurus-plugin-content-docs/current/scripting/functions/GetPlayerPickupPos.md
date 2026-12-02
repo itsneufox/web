@@ -5,17 +5,16 @@ description: "Obtém as coordenadas de uma coleta de jogador."
 tags: ["player", "pickup", "playerpickup"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Obtém as coordenadas de uma coleta de jogador.
 
-| Nome | Descrição |
-| -------- | ------------------------------------------------------------------------- |
-| playerid | O ID do jogador.                                                     |
-| pickupid | O ID do player-pickup para obter a posição.                       |
+| Nome     | Descrição                                                                        |
+| -------- | -------------------------------------------------------------------------------- |
+| playerid | O ID do jogador.                                                                 |
+| pickupid | O ID do player-pickup para obter a posição.                                      |
 | &Float:x | Uma variável flutuante na qual armazenar a coordenada x, passada por referência. |
 | &Float:y | Uma variável flutuante na qual armazenar a coordenada y, passada por referência. |
 | &Float:z | Uma variável flutuante na qual armazenar a coordenada z, passada por referência. |
@@ -47,6 +46,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePlayerPickup](CreatePlayerPickup): Cria um pickup que ficará visível para apenas um jogador.

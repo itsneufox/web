@@ -5,7 +5,6 @@ description: "Alternar o modo fantasma do jogador."
 tags: ["player"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
@@ -13,10 +12,10 @@ tags: ["player"]
 Alternar o modo fantasma do jogador.
 O modo fantasma desativa a colisão entre modelos de jogadores.
 
-| Nome | Descrição |
+| Nome        | Descrição                                      |
 | ----------- | ---------------------------------------------- |
-| playerid | O ID do jogador para alternar o modo fantasma. |
-| bool:toggle | true para ativar e false para desativar.         |
+| playerid    | O ID do jogador para alternar o modo fantasma. |
+| bool:toggle | true para ativar e false para desativar.       |
 
 ## Retornos
 
@@ -38,6 +37,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Funções Relacionadas
 
 - [GetPlayerGhostMode](GetPlayerGhostMode): Obtenha o modo fantasma do jogador.

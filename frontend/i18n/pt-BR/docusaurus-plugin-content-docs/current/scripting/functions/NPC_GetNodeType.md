@@ -5,7 +5,6 @@ description: "Obtém o tipo de um nó NPC."
 tags: ["npc", "node", "navigation"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
@@ -40,6 +39,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - Retorna 0 se o nó for inválido ou não estiver aberto

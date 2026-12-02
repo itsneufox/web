@@ -5,7 +5,6 @@ description: "Defina uma variável de servidor flutuante."
 tags: ["server variable", "svar"]
 ---
 
-
 <VersionWarn version='SA-MP 0.3.7 R2' />
 
 ## Descrição
@@ -32,6 +31,7 @@ SetSVarFloat("Version", 0.37);
 // imprimirá a versão que o servidor possui
 printf("Version: %.2f", GetSVarFloat("Version"));
 ```
+
 ## Funções Relacionadas
 
 - [SetSVarInt](SetSVarInt): Defina um número inteiro para uma variável do servidor.

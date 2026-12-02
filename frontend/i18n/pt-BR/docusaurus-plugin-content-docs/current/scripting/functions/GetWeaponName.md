@@ -5,7 +5,6 @@ description: "Obtenha o nome de uma arma."
 tags: ["weapon"]
 ---
 
-
 ## Descrição
 
 Obtenha o nome de uma arma.
@@ -53,6 +52,7 @@ public OnPlayerDeath(playerid, killerid, WEAPON:reason)
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [GetPlayerWeapon](GetPlayerWeapon): Verifique qual arma o jogador está segurando no momento.

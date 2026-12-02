@@ -5,7 +5,6 @@ description: "Alterar a posição de um objeto."
 tags: ["object"]
 ---
 
-
 ## Descrição
 
 Alterar a posição de um [objeto](CreateObject).
@@ -28,6 +27,7 @@ Alterar a posição de um [objeto](CreateObject).
 ```pawn
 SetObjectPos(objectid, 2001.195679, 1547.113892, 14.283400);
 ```
+
 ## Funções Relacionadas
 
 - [CreateObject](CreateObject): Crie um objeto.

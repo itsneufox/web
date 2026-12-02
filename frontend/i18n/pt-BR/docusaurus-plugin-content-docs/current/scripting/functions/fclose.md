@@ -5,13 +5,12 @@ description: "Fecha um arquivo."
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Fecha um arquivo. Os arquivos devem sempre ser fechados quando o script não precisar mais deles (após leitura/escrita).
 
-| Nome | Descrição |
-| ----------- | ----------------------------------------------------- |
+| Nome        | Descrição                                                               |
+| ----------- | ----------------------------------------------------------------------- |
 | File:handle | O identificador de arquivo a ser fechado. Retornado por [fopen](fopen). |
 
 ## Retornos
@@ -43,6 +42,7 @@ else
     print("Failed to open file \"file.txt\".");
 }
 ```
+
 ## Bom saber
 
 :::warning

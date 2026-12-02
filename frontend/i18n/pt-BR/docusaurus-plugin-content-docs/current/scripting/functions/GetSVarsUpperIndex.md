@@ -5,7 +5,6 @@ description: "Obtém o número de SVars (variáveis de servidor) que estão defi
 tags: ["server variable", "svar"]
 ---
 
-
 ## Descrição
 
 Obtém o número de SVars (variáveis de servidor) que estão definidas. Os índices válidos para [GetSVarNameAtIndex](GetSVarNameAtIndex) são de 0 até este número - 1.
@@ -28,6 +27,7 @@ for (new i = 0; i < sVarUpperIndex; i++) // Os índices válidos são de 0 a sVa
 
 printf("There are %i server-variables set.", sVarUpperIndex);
 ```
+
 ## Funções Relacionadas
 
 - [GetSVarNameAtIndex](GetSVarNameAtIndex): Obtenha o nome da variável do servidor a partir de seu índice.

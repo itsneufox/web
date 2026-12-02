@@ -5,17 +5,16 @@ description: "Cria um desenho de texto."
 tags: ["textdraw"]
 ---
 
-
 ## Descrição
 
 Cria um desenho de texto. Textdraws são, como o nome indica, texto (principalmente - pode haver caixas, sprites e visualizações de modelos (skins/veículos/armas/objetos também) que é desenhado nas telas de um jogador. Consulte [esta página](../resources/textdraws) para obter informações abrangentes sobre textdraws.
 
-| Nome | Descrição |
-| ---------------- | -------------------------------------------------------- |
-| Float:x | A coordenada X (esquerda/direita) na qual criar o textdraw. |
-| Float:y | A coordenada Y (para cima/para baixo) na qual criar o textdraw.    |
-| const format[] | O texto que aparecerá no textdraw.               |
-| OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag.               |
+| Nome             | Descrição                                                       |
+| ---------------- | --------------------------------------------------------------- |
+| Float:x          | A coordenada X (esquerda/direita) na qual criar o textdraw.     |
+| Float:y          | A coordenada Y (para cima/para baixo) na qual criar o textdraw. |
+| const format[]   | O texto que aparecerá no textdraw.                              |
+| OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag.                |
 
 ## Retornos
 
@@ -47,6 +46,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
+
 ## Bom saber
 
 :::note

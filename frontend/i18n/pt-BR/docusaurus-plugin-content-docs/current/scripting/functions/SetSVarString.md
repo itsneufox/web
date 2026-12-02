@@ -5,17 +5,16 @@ description: "Defina uma variável de servidor de string."
 tags: ["server variable", "svar"]
 ---
 
-
 <VersionWarn version='SA-MP 0.3.7 R2' />
 
 ## Descrição
 
 Defina uma variável de servidor de string.
 
-| Nome | Descrição |
-| ---------------- | ------------------------------------------ |
-| const svar[] | O nome da variável do servidor.           |
-| const value[] | A string a ser definida.                      |
+| Nome             | Descrição                                        |
+| ---------------- | ------------------------------------------------ |
+| const svar[]     | O nome da variável do servidor.                  |
+| const value[]    | A string a ser definida.                         |
 | OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag. |
 
 ## Retornos
@@ -35,6 +34,7 @@ new string[5 + 1];
 GetSVarString("Version", string, sizeof(string));
 printf("Version: %s", string);
 ```
+
 ## Funções Relacionadas
 
 - [SetSVarInt](SetSVarInt): Defina um número inteiro para uma variável do servidor.

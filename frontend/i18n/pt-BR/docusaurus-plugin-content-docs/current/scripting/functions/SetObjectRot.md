@@ -5,7 +5,6 @@ description: "Defina a rotação de um objeto nos três eixos (X, Y e Z)."
 tags: ["object"]
 ---
 
-
 ## Descrição
 
 Defina a rotação de um objeto nos três eixos (X, Y e Z).
@@ -34,6 +33,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreateObject](CreateObject): Crie um objeto.

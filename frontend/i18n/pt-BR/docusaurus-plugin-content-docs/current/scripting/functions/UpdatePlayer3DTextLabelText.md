@@ -5,18 +5,17 @@ description: "Atualiza o texto e a cor do rótulo de texto 3D do jogador."
 tags: ["player", "3dtextlabel"]
 ---
 
-
 ## Descrição
 
 Atualiza o texto e a cor do rótulo de texto 3D do jogador
 
-| Nome | Descrição |
-| ------------------- | ------------------------------------------------------------- |
-| playerid | O ID do jogador para o qual o rótulo de texto 3D foi criado. |
-| PlayerText3D:textid | O rótulo de texto 3D que você deseja atualizar.                         |
-| colour | A cor que o rótulo de texto 3D deverá ter a partir de agora.          |
-| const text[] | O novo texto que o rótulo de texto 3D deverá ter a partir de agora. |
-| OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag.                    |
+| Nome                | Descrição                                                           |
+| ------------------- | ------------------------------------------------------------------- |
+| playerid            | O ID do jogador para o qual o rótulo de texto 3D foi criado.        |
+| PlayerText3D:textid | O rótulo de texto 3D que você deseja atualizar.                     |
+| colour              | A cor que o rótulo de texto 3D deverá ter a partir de agora.        |
+| const text[]        | O novo texto que o rótulo de texto 3D deverá ter a partir de agora. |
+| OPEN_MP_TAGS:...    | Número indefinido de argumentos de qualquer tag.                    |
 
 ## Retornos
 

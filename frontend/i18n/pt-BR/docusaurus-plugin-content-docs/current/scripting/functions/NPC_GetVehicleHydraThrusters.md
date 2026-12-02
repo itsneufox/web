@@ -5,7 +5,6 @@ description: "Obtém a direção do propulsor de um veículo Hydra de NPC."
 tags: ["npc", "vehicle", "hydra"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
@@ -49,6 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - Funciona apenas com veículos Hydra (modelo 520)

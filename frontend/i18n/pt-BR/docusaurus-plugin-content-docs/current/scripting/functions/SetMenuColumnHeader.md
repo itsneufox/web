@@ -5,16 +5,15 @@ description: "Define a legenda de uma coluna em um menu."
 tags: ["menu"]
 ---
 
-
 ## Descrição
 
 Define a legenda de uma coluna em um menu.
 
-| Nome | Descrição |
-| ---------------- | ------------------------------------------ |
-| Menu:menuid | ID do menu a ser alterado.                  |
-| column | A coluna (0 ou 1) para definir o cabeçalho.  |
-| const text[] | O texto da legenda da coluna.           |
+| Nome             | Descrição                                        |
+| ---------------- | ------------------------------------------------ |
+| Menu:menuid      | ID do menu a ser alterado.                       |
+| column           | A coluna (0 ou 1) para definir o cabeçalho.      |
+| const text[]     | O texto da legenda da coluna.                    |
 | OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag. |
 
 ## Retornos
@@ -37,6 +36,7 @@ SetMenuColumnHeader(gTestMenu, 1, "Row 2");
 AddMenuItem(gTestMenu, 0, "Row1 Item1");
 AddMenuItem(gTestMenu, 1, "Row2 Item1");
 ```
+
 ## Bom saber
 
 :::warning

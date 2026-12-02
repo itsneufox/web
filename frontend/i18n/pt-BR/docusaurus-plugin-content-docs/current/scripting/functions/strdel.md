@@ -5,16 +5,15 @@ description: "Exclua parte de uma string."
 tags: ["string"]
 ---
 
-
 ## Descrição
 
 Exclua parte de uma string.
 
-| Nome | Descrição |
-| -------- | ---------------------------------------------- |
-| string[] | A string da qual excluir parte.                  |
-| start | A posição do primeiro caractere a ser excluído. |
-| end | A posição após o último caractere a ser excluído.  |
+| Nome     | Descrição                                         |
+| -------- | ------------------------------------------------- |
+| string[] | A string da qual excluir parte.                   |
+| start    | A posição do primeiro caractere a ser excluído.   |
+| end      | A posição após o último caractere a ser excluído. |
 
 ## Retornos
 
@@ -28,6 +27,7 @@ Exclua parte de uma string.
 new string[42] = "We will delete everything apart from this";
 strdel(string, 0, 37); // a string agora é "isto"
 ```
+
 ## Funções Relacionadas
 
 - [strcmp](strcmp): Compare duas strings para verificar se são iguais.

@@ -5,7 +5,6 @@ description: "Verifica se um slot de material do objeto é usado."
 tags: ["object"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
@@ -32,6 +31,7 @@ SetObjectMaterial(objectid, 0, 19341, "egg_texts", "easter_egg01", 0xFFFFFFFF);
 new type = IsObjectMaterialSlotUsed(objectid, 0);
 // tipo = 1
 ```
+
 Outro exemplo:
 
 ```pawn
@@ -41,6 +41,7 @@ SetObjectMaterialText(objectid, "OPEN.MP", 0, OBJECT_MATERIAL_SIZE_256x128, "Ari
 new type = IsObjectMaterialSlotUsed(objectid, 0);
 // tipo = 1 (um slot de texto de material também retorna 1)
 ```
+
 ## Funções Relacionadas
 
 - [SetObjectMaterial](SetObjectMaterial): Substitua a textura de um objeto pela textura de outro modelo do jogo.

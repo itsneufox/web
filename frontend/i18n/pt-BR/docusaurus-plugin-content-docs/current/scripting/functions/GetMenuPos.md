@@ -5,7 +5,6 @@ description: "Obtenha a posição x/y da tela do menu."
 tags: ["menu"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
@@ -30,6 +29,7 @@ Obtenha a posição x/y da tela do menu.
 new Float:x, Float:y;
 GetMenuPos(menuid, x, y);
 ```
+
 ## Funções Relacionadas
 
 - [GetMenuColumnWidth](GetMenuColumnWidth): Obtenha a largura das colunas.

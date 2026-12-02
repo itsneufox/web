@@ -5,7 +5,6 @@ description: "Obtém o ID do jogador que um NPC está visando atualmente."
 tags: ["npc", "player", "aiming", "weapon"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
@@ -51,6 +50,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - Retorna o jogador ID se o NPC estiver mirando usando [NPC_AimAtPlayer](NPC_AimAtPlayer)

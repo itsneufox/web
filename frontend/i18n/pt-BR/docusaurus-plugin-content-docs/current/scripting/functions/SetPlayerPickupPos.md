@@ -5,20 +5,19 @@ description: "Define a posição de um player-pickup."
 tags: ["player", "pickup", "playerpickup"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Define a posição de um player-pickup.
 
-| Nome | Descrição |
-| ------------------ | -------------------------------------- |
-| playerid | O ID do jogador.                  |
-| pickupid | O ID do captador do jogador.           |
-| Float:x | A coordenada x para definir o pickup. |
-| Float:y | A coordenada y para definir a captação. |
-| Float:z | A coordenada z para definir o pickup. |
+| Nome               | Descrição                                   |
+| ------------------ | ------------------------------------------- |
+| playerid           | O ID do jogador.                            |
+| pickupid           | O ID do captador do jogador.                |
+| Float:x            | A coordenada x para definir o pickup.       |
+| Float:y            | A coordenada y para definir a captação.     |
+| Float:z            | A coordenada z para definir o pickup.       |
 | bool:update = true | Atualizar coleta para jogador. (true/false) |
 
 ## Retornos
@@ -40,6 +39,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePlayerPickup](CreatePlayerPickup): Cria um pickup que ficará visível para apenas um jogador.

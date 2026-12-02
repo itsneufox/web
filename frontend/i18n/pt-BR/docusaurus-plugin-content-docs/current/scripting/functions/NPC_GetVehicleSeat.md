@@ -5,7 +5,6 @@ description: "Obtém o assento ID de um NPC em um veículo."
 tags: ["npc", "vehicle"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
@@ -47,15 +46,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Assento IDs
 
-| ID | Assento |
-| --- | ---------------------------- |
-| 0 | Motorista |
-| 1 | Passageiro dianteiro |
-| 2 | Passageiro traseiro esquerdo |
-| 3 | Passageiro traseiro direito |
-| 4+ | Assentos de passageiros (autocarro, etc.) |
+| ID  | Assento                                   |
+| --- | ----------------------------------------- |
+| 0   | Motorista                                 |
+| 1   | Passageiro dianteiro                      |
+| 2   | Passageiro traseiro esquerdo              |
+| 3   | Passageiro traseiro direito               |
+| 4+  | Assentos de passageiros (autocarro, etc.) |
 
 ## Bom saber
 

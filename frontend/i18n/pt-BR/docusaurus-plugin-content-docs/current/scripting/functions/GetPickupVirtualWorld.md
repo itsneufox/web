@@ -5,7 +5,6 @@ description: "Obtém o mundo virtual ID de uma picape."
 tags: ["pickup"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
@@ -36,6 +35,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePickup](CreatePickup): Crie um pickup.

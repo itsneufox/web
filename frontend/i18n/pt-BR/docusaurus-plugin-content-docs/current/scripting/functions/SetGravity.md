@@ -5,7 +5,6 @@ description: "Defina a gravidade para todos os jogadores."
 tags: ["world", "gravity"]
 ---
 
-
 ## Descrição
 
 Defina a gravidade para todos os jogadores.
@@ -29,6 +28,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Bom saber
 
 :::note

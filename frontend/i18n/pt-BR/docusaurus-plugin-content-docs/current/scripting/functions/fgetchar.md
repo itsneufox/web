@@ -5,7 +5,6 @@ description: "Lê um único caractere de um arquivo."
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Lê um único caractere de um arquivo.
@@ -47,6 +46,7 @@ else
     print("Failed to open \"file.txt\".");
 }
 ```
+
 ## Bom saber
 
 :::warning

@@ -5,7 +5,6 @@ description: "Obtenha o endereço Raw IP do jogador especificado (v4)."
 tags: ["player", "ip address"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
@@ -32,6 +31,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
+
 ## Bom saber
 
 :::note

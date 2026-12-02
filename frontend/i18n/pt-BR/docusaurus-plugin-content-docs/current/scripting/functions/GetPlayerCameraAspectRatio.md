@@ -5,7 +5,6 @@ description: "Recupera a proporção da câmera de um jogador."
 tags: ["player", "camera"]
 ---
 
-
 ## Descrição
 
 Recupera a [proporção](<https://en.wikipedia.org/wiki/Aspect_ratio_(image)>) da câmera de um jogador.
@@ -27,6 +26,7 @@ new string[128];
 format(string, sizeof(string), "Your aspect ratio: %f", GetPlayerCameraAspectRatio(playerid));
 SendClientMessage(playerid, -1, string);
 ```
+
 ## Bom saber
 
 :::note

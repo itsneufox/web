@@ -5,16 +5,15 @@ description: "Obtém a configuração de tamanho do clipe para uma arma NPC."
 tags: ["npc", "weapon"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
 
 Obtém a configuração de tamanho do clipe para uma arma NPC.
 
-| Nome | Descrição |
-| -------- | ---------------------- |
-| npcid | O ID do NPC |
+| Nome     | Descrição                |
+| -------- | ------------------------ |
+| npcid    | O ID do NPC              |
 | weaponid | A arma ID para verificar |
 
 ## Retornos
@@ -44,6 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - Retorna a configuração atual de tamanho de clipe personalizado

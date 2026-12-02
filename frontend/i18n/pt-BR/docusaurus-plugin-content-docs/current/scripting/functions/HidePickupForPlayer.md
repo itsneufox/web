@@ -5,16 +5,15 @@ description: "Oculta um pickup para um jogador específico."
 tags: ["player", "pickup"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Oculta um pickup para um jogador específico.
 
-| Nome | Descrição |
+| Nome     | Descrição                                    |
 | -------- | -------------------------------------------- |
-| playerid | O ID do jogador.                        |
+| playerid | O ID do jogador.                             |
 | pickupid | O ID da picape para esconder para o jogador. |
 
 ## Retornos
@@ -40,6 +39,7 @@ public OnPlayerSpawn(playerid)
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePickup](CreatePickup): Crie um pickup.

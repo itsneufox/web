@@ -5,16 +5,15 @@ description: "Obtém o nível de habilidade com arma de um NPC."
 tags: ["npc", "weapon", "skill"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
 
 Obtém o nível de habilidade com arma de um NPC.
 
-| Nome | Descrição |
-| ----- | ----------------------------------- |
-| npcid | O ID do NPC |
+| Nome  | Descrição                                   |
+| ----- | ------------------------------------------- |
+| npcid | O ID do NPC                                 |
 | skill | O tipo de habilidade com arma (WEAPONSKILL) |
 
 ## Retornos
@@ -53,6 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - A habilidade com a arma afeta a precisão e o comportamento de tiro

@@ -5,20 +5,19 @@ description: "Obtenha a localização do ponto de verificação atual."
 tags: ["player", "checkpoint"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Obtenha a localização do ponto de verificação atual.
 
-| Nome | Descrição |
-| -------------- | ---------------------------------------------------------------------------------- |
-| playerid | O ID do jogador do qual obter a posição do ponto de verificação.                            |
+| Nome           | Descrição                                                                              |
+| -------------- | -------------------------------------------------------------------------------------- |
+| playerid       | O ID do jogador do qual obter a posição do ponto de verificação.                       |
 | &Float:centreX | Uma variável flutuante na qual armazenar a coordenada centerX, passada por referência. |
 | &Float:centreY | Uma variável flutuante na qual armazenar a coordenada centerY, passada por referência. |
 | &Float:centreZ | Uma variável flutuante na qual armazenar a coordenada centerZ, passada por referência. |
-| &Float:radius | Uma variável flutuante na qual armazenar o raio, passada por referência.             |
+| &Float:radius  | Uma variável flutuante na qual armazenar o raio, passada por referência.               |
 
 ## Retornos
 

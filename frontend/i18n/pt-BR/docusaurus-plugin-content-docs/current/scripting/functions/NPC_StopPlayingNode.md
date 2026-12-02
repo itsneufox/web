@@ -5,7 +5,6 @@ description: "Impede que um NPC reproduza um nó."
 tags: ["npc", "node"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
@@ -42,6 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - O NPC irá parar em sua posição atual no nó

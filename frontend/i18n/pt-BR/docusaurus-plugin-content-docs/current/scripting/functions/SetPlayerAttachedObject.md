@@ -5,7 +5,6 @@ description: "Anexe um objeto a um osso específico de um jogador."
 tags: ["player", "object", "attachment"]
 ---
 
-
 ## Descrição
 
 Anexe um objeto a um osso específico de um jogador.
@@ -45,6 +44,7 @@ public OnPlayerSpawn(playerid)
     return 1;
 }
 ```
+
 ## Bom saber
 
 :::note

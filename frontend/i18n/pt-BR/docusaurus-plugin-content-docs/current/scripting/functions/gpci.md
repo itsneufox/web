@@ -5,7 +5,6 @@ description: "Obtenha o CI (identificação do computador/cliente) de um usuári
 tags: ["player", "administration"]
 ---
 
-
 ## Descrição
 
 Obtenha o CI de um usuário, ele está vinculado ao SAMP/GTA em seu computador.
@@ -54,6 +53,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
+
 **servidor open.mp:**
 
 ```pawn
@@ -67,6 +67,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
+
 ## Bom saber
 
 :::warning

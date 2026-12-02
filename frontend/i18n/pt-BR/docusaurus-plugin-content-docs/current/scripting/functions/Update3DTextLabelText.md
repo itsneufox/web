@@ -5,16 +5,15 @@ description: "Atualiza o texto e a cor do rótulo de texto 3D."
 tags: ["3dtextlabel"]
 ---
 
-
 ## Descrição
 
 Atualiza o texto e a cor do rótulo de texto 3D.
 
-| Nome | Descrição |
-| ---------------- | ------------------------------------------------------------- |
-| Text3D:textid | O rótulo de texto 3D que você deseja atualizar.                         |
-| colour | A cor que o rótulo de texto 3D deverá ter a partir de agora.          |
-| const text[] | O novo texto que o rótulo de texto 3D deverá ter a partir de agora. |
+| Nome             | Descrição                                                           |
+| ---------------- | ------------------------------------------------------------------- |
+| Text3D:textid    | O rótulo de texto 3D que você deseja atualizar.                     |
+| colour           | A cor que o rótulo de texto 3D deverá ter a partir de agora.        |
+| const text[]     | O novo texto que o rótulo de texto 3D deverá ter a partir de agora. |
 | OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag.                    |
 
 ## Retornos
@@ -36,6 +35,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Bom saber
 
 :::warning

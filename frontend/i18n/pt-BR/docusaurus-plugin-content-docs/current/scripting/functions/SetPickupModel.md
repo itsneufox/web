@@ -5,18 +5,17 @@ description: "Define o modelo de um captador."
 tags: ["pickup"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Define o modelo de um captador.
 
-| Nome | Descrição |
-| ------------------ | ------------------------------------------- |
-| pickupid | O ID da picape.                       |
-| model | O [modelo](../resources/pickupids) a ser definido. |
-| bool:update = true | Atualização de coleta para todos. (true/false) |
+| Nome               | Descrição                                          |
+| ------------------ | -------------------------------------------------- |
+| pickupid           | O ID da picape.                                    |
+| model              | O [modelo](../resources/pickupids) a ser definido. |
+| bool:update = true | Atualização de coleta para todos. (true/false)     |
 
 ## Retornos
 
@@ -37,6 +36,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePickup](CreatePickup): Crie um pickup.

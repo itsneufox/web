@@ -5,7 +5,6 @@ description: "Retorna o comprimento de um arquivo."
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Retorna o comprimento de um arquivo.
@@ -41,6 +40,7 @@ else
     print("Failed to open \"file.txt\".");
 }
 ```
+
 ## Bom saber
 
 :::warning

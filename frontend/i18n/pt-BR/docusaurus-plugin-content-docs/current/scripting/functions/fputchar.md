@@ -5,7 +5,6 @@ description: "Escreva um caractere em um arquivo."
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Escreva um caractere em um arquivo.
@@ -42,6 +41,7 @@ else
     print("Failed to open \"file.txt\".");
 }
 ```
+
 ## Bom saber
 
 :::warning

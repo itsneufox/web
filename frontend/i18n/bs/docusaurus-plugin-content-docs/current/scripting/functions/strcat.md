@@ -9,10 +9,10 @@ tags: ["string"]
 
 Ova funkcija [spaja](https://en.wikipedia.org/wiki/Concatenation) dva stringa u odredišni string.
 
-| Ime                   | Deskripcija                              |
-| --------------------- | ---------------------------------------- |
-| dest[]                | String za pohraniti dva spojena stringa. |
-| const source[]        | Izvorni string.                          |
+| Ime                     | Deskripcija                              |
+| ----------------------- | ---------------------------------------- |
+| dest[]                  | String za pohraniti dva spojena stringa. |
+| const source[]          | Izvorni string.                          |
 | maxlength = sizeof dest | Maksimalna dužina odredišta.             |
 
 ## Returns

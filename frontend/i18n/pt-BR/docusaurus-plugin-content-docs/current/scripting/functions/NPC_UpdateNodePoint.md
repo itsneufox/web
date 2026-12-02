@@ -5,16 +5,15 @@ description: "Atualiza um NPC para um ponto específico no nó atualmente em exe
 tags: ["npc", "node"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
 
 Atualiza um NPC para um ponto específico no nó atualmente em execução.
 
-| Nome | Descrição |
-| ------- | ------------------------------------- |
-| npcid | O ID do NPC |
+| Nome    | Descrição                              |
+| ------- | -------------------------------------- |
+| npcid   | O ID do NPC                            |
 | pointid | O ponto ID no nó para o qual atualizar |
 
 ## Retornos
@@ -45,6 +44,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - O NPC deve estar atualmente reproduzindo um nó

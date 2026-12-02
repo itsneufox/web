@@ -5,17 +5,16 @@ description: "Salva uma string em uma variável do jogador."
 tags: ["player variable", "pvar"]
 ---
 
-
 ## Descrição
 
 Salva uma string em uma variável do jogador.
 
-| Nome | Descrição |
+| Nome             | Descrição                                               |
 | ---------------- | ------------------------------------------------------- |
-| playerid | O ID do jogador cuja variável de jogador será definida. |
-| const pvar[] | O nome da variável do jogador.                        |
-| const value[] | A string que você deseja salvar na variável player.     |
-| OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag.              |
+| playerid         | O ID do jogador cuja variável de jogador será definida. |
+| const pvar[]     | O nome da variável do jogador.                          |
+| const value[]    | A string que você deseja salvar na variável player.     |
+| OPEN_MP_TAGS:... | Número indefinido de argumentos de qualquer tag.        |
 
 ## Retornos
 
@@ -43,6 +42,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
+
 ## Bom saber
 
 :::note

@@ -5,13 +5,12 @@ description: "Desbloqueie um endereço IP que foi bloqueado anteriormente usando
 tags: ["administration", "ip address"]
 ---
 
-
 ## Descrição
 
 Desbloqueie um endereço IP que foi bloqueado anteriormente usando [BlockIpAddress](BlockIpAddress).
 
-| Nome | Descrição |
-| ----------------- | -------------------------- |
+| Nome              | Descrição                         |
+| ----------------- | --------------------------------- |
 | const ipAddress[] | O endereço IP a ser desbloqueado. |
 
 ## Retornos
@@ -29,6 +28,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [BlockIpAddress](BlockIpAddress): Bloqueia a conexão de um endereço IP ao servidor por um determinado período de tempo.

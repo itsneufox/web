@@ -5,21 +5,20 @@ description: "Obtenha a posição de uma gangzone, representada pelas coordenada
 tags: ["player", "gangzone", "playergangzone"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Obtenha a posição de uma gangzone, representada pelas coordenadas minX, minY, maxX, maxY.
 
-| Nome | Descrição |
-| ----------- | ----------------------------------------------------------- |
-| playerid | O ID do jogador ao qual a zona de gangue do jogador está vinculada.      |
-| zoneid | O ID da zona cujas coordenadas deseja obter. |
-| &Float:minX | A coordenada X para o lado oeste da gangzone do jogador.  |
-| &Float:minY | A coordenada Y para o lado sul da gangzone do jogador. |
-| &Float:maxX | A coordenada X para o lado leste da gangzone do jogador.  |
-| &Float:maxY | A coordenada Y para o lado norte da gangzone do jogador. |
+| Nome        | Descrição                                                           |
+| ----------- | ------------------------------------------------------------------- |
+| playerid    | O ID do jogador ao qual a zona de gangue do jogador está vinculada. |
+| zoneid      | O ID da zona cujas coordenadas deseja obter.                        |
+| &Float:minX | A coordenada X para o lado oeste da gangzone do jogador.            |
+| &Float:minY | A coordenada Y para o lado sul da gangzone do jogador.              |
+| &Float:maxX | A coordenada X para o lado leste da gangzone do jogador.            |
+| &Float:maxY | A coordenada Y para o lado norte da gangzone do jogador.            |
 
 ## Retornos
 
@@ -47,6 +46,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePlayerGangZone](CreatePlayerGangZone): Criar gangzone de jogador.

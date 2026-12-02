@@ -5,7 +5,6 @@ description: "Faz um NPC sair de seu veículo atual."
 tags: ["npc", "vehicle"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
@@ -41,6 +40,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - O NPC deve estar em um veículo para que esta função funcione, caso contrário esta função não terá efeito

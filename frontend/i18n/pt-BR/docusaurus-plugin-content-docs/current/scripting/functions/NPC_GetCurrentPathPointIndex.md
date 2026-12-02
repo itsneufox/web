@@ -5,7 +5,6 @@ description: "Obtém o índice do ponto do caminho atual para o qual um NPC est�
 tags: ["npc", "path"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
@@ -84,6 +83,7 @@ public CheckPathProgress(playerid)
 }
 
 ```
+
 ## Bom saber
 
 - Retorna 0 se NPC não estiver seguindo um caminho, que também é o índice do primeiro ponto

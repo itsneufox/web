@@ -5,7 +5,6 @@ description: "Obtém o número de PVars (variáveis do jogador) definidas para u
 tags: ["player variable", "pvar"]
 ---
 
-
 ## Descrição
 
 Obtém o número de PVars (variáveis do jogador) definidas para um jogador. Os índices válidos para [GetPVarNameAtIndex](GetPVarNameAtIndex) são de 0 até este número - 1.
@@ -32,6 +31,7 @@ for (new i = 0; i < PVarUpperIndex; i++) // Os índices válidos são de 0 a PVa
 
 SendClientMessage(playerid, -1, "You have %i player-variables set.", PVarUpperIndex);
 ```
+
 ## Funções Relacionadas
 
 - [GetPVarNameAtIndex](GetPVarNameAtIndex): Obtenha o nome da variável do jogador em seu índice.

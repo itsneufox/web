@@ -5,34 +5,33 @@ description: "Uma lista de todas as limitações impostas pelo jogo/servidor."
 tags: ["limits"]
 ---
 
-
 ## Entidades no jogo
 
-| Tipo | Limite (0.3.7) |
-| ------------------------------------------------------------------------------------------------------------------------------------------------ | --------------- |
-| Players | 1000 |
-| [Vehicles](../functions/CreateVehicle)<sup>(4)(6)</sup> | 2000 |
-| [Vehicle Models](../functions/CreateVehicle)<sup>(1)</sup> | Ilimitado |
-| [Objects](../functions/CreateObject)<sup>(4)(6)</sup> | 1000 |
-| [Virtual Worlds](../functions/SetPlayerVirtualWorld) | 2.147.483.647 |
-| [Interiors](../functions/SetPlayerInterior) | 256 |
-| [Classes](../functions/AddPlayerClass) | 320 |
-| [Map Icons](../functions/SetPlayerMapIcon)<sup>(4)</sup> | 100 |
-| [Race Checkpoints](../functions/SetPlayerRaceCheckpoint)<sup>(4)</sup> | 1 |
-| [Checkpoints](../functions/SetPlayerCheckpoint)<sup>(4)</sup> | 1 |
-| [Pickups](../functions/CreatePickup)<sup>(4)</sup> | 4096 |
-| [Global 3D Labels](../functions/Create3DTextLabel)<sup>(4)</sup> | 1024 |
-| [Per-player 3D Text Labels](../functions/CreatePlayer3DTextLabel)<sup>(4)</sup> | 1024 |
-| [Chat Bubble String](../functions/SetPlayerChatBubble) | 144 caracteres |
+| Tipo                                                                                                                                             | Limite (0.3.7)   |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------- |
+| Players                                                                                                                                          | 1000             |
+| [Vehicles](../functions/CreateVehicle)<sup>(4)(6)</sup>                                                                                          | 2000             |
+| [Vehicle Models](../functions/CreateVehicle)<sup>(1)</sup>                                                                                       | Ilimitado        |
+| [Objects](../functions/CreateObject)<sup>(4)(6)</sup>                                                                                            | 1000             |
+| [Virtual Worlds](../functions/SetPlayerVirtualWorld)                                                                                             | 2.147.483.647    |
+| [Interiors](../functions/SetPlayerInterior)                                                                                                      | 256              |
+| [Classes](../functions/AddPlayerClass)                                                                                                           | 320              |
+| [Map Icons](../functions/SetPlayerMapIcon)<sup>(4)</sup>                                                                                         | 100              |
+| [Race Checkpoints](../functions/SetPlayerRaceCheckpoint)<sup>(4)</sup>                                                                           | 1                |
+| [Checkpoints](../functions/SetPlayerCheckpoint)<sup>(4)</sup>                                                                                    | 1                |
+| [Pickups](../functions/CreatePickup)<sup>(4)</sup>                                                                                               | 4096             |
+| [Global 3D Labels](../functions/Create3DTextLabel)<sup>(4)</sup>                                                                                 | 1024             |
+| [Per-player 3D Text Labels](../functions/CreatePlayer3DTextLabel)<sup>(4)</sup>                                                                  | 1024             |
+| [Chat Bubble String](../functions/SetPlayerChatBubble)                                                                                           | 144 caracteres   |
 | [SetObjectMaterialText](../functions/SetObjectMaterialText), [SetPlayerObjectMaterialText](../functions/SetPlayerObjectMaterialText) Text length | 2.048 caracteres |
-| [Gangzones](../functions/GangZoneCreate) | 1024 |
-| [Per-player Gangzones](../functions/CreatePlayerGangZone) | 1024 |
-| [Menus](../functions/CreateMenu) | 128 |
-| [Attached player objects](../functions/SetPlayerAttachedObject) | 10 |
-| [Player Variables](../functions/SetPVarInt) | 800 |
-| [Server Variables (0.3.7 R2/omp)](../functions/SetSVarInt) | Ilimitado |
-| [Actors](../functions/CreateActor) (since 0.3.7)<sup>(4)(5)</sup> | 1000 |
-| [Explosions](../functions/CreateExplosion) | 10 |
+| [Gangzones](../functions/GangZoneCreate)                                                                                                         | 1024             |
+| [Per-player Gangzones](../functions/CreatePlayerGangZone)                                                                                        | 1024             |
+| [Menus](../functions/CreateMenu)                                                                                                                 | 128              |
+| [Attached player objects](../functions/SetPlayerAttachedObject)                                                                                  | 10               |
+| [Player Variables](../functions/SetPVarInt)                                                                                                      | 800              |
+| [Server Variables (0.3.7 R2/omp)](../functions/SetSVarInt)                                                                                       | Ilimitado        |
+| [Actors](../functions/CreateActor) (since 0.3.7)<sup>(4)(5)</sup>                                                                                | 1000             |
+| [Explosions](../functions/CreateExplosion)                                                                                                       | 10               |
 
 ## Propriedades do servidor - SA-MP / omp
 

@@ -5,16 +5,15 @@ description: "Obtém o ID do mundo virtual do rótulo de texto 3D do jogador."
 tags: ["player", "3dtextlabel"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Obtém o ID do mundo virtual do rótulo de texto 3D do jogador.
 
-| Nome | Descrição |
-| ------------------- | -------------------------------------------------------------------- |
-| playerid | O ID do jogador.                                                |
+| Nome                | Descrição                                                                          |
+| ------------------- | ---------------------------------------------------------------------------------- |
+| playerid            | O ID do jogador.                                                                   |
 | PlayerText3D:textid | O ID do rótulo de texto 3D do jogador para obter a identificação do mundo virtual. |
 
 ## Retornos
@@ -35,6 +34,7 @@ playerTextId = CreatePlayer3DTextLabel(playerid, "Hello\nI'm at your position", 
 
 worldid = GetPlayer3DTextLabelVirtualWorld(playerid, playerTextId);
 ```
+
 ## Bom saber
 
 :::warning

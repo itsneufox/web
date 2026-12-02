@@ -5,7 +5,6 @@ description: "Defina uma variável de jogador inteira."
 tags: ["player variable", "pvar"]
 ---
 
-
 ## Descrição
 
 Defina uma variável de jogador inteira.
@@ -31,6 +30,7 @@ SetPVarInt(playerid, "Money", GetPlayerMoney(playerid));
 // imprimirá o dinheiro que o jogador possui
 printf("money: %d", GetPVarInt(playerid, "Money"));
 ```
+
 ## Bom saber
 
 :::note

@@ -5,7 +5,6 @@ description: "Altere a posição atual no arquivo."
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Altere a posição atual no arquivo. Você pode avançar ou retroceder no arquivo.
@@ -49,6 +48,7 @@ else
     print("Failed to open \"file.txt\".");
 }
 ```
+
 ## Bom saber
 
 :::warning

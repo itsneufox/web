@@ -5,7 +5,6 @@ description: "Divida um carro alegórico por outro."
 tags: ["math", "floating-point"]
 ---
 
-
 ## Descrição
 
 Divida um carro alegórico por outro. Redundante, pois o operador de divisão (/) faz a mesma coisa.
@@ -32,6 +31,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [floatadd](floatadd): Adiciona dois carros alegóricos.

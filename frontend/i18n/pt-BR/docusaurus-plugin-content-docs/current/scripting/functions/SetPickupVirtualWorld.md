@@ -5,16 +5,15 @@ description: "Define o mundo virtual ID de um captador."
 tags: ["pickup"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Define o mundo virtual ID de um captador.
 
-| Nome | Descrição |
-| ------------ | ---------------------------- |
-| pickupid | O ID do captador.        |
+| Nome         | Descrição                        |
+| ------------ | -------------------------------- |
+| pickupid     | O ID do captador.                |
 | virtualWorld | O mundo virtual ID para definir. |
 
 ## Retornos
@@ -36,6 +35,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePickup](CreatePickup): Crie um pickup.

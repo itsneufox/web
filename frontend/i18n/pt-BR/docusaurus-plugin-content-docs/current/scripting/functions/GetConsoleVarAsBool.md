@@ -5,7 +5,6 @@ description: "Obtenha o valor booleano de uma variável de console."
 tags: ["server", "console variable"]
 ---
 
-
 ## Descrição
 
 Obtenha o valor booleano de uma variável de console.
@@ -31,6 +30,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Bom saber
 
 :::tip

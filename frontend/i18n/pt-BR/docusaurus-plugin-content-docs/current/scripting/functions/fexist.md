@@ -5,7 +5,6 @@ description: "Verifica se existe um arquivo específico no diretório scriptfile
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Verifica se existe um arquivo específico no diretório scriptfiles.
@@ -35,6 +34,7 @@ else
     print("\"file.txt\" does not exist.");
 }
 ```
+
 ## Funções Relacionadas
 
 - [fopen](fopen): Abra um arquivo.

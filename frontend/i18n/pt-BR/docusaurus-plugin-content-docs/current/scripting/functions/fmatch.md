@@ -5,7 +5,6 @@ description: "Encontre um nome de arquivo que corresponda a um padrão."
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Encontre um nome de arquivo que corresponda a um padrão.
@@ -35,6 +34,7 @@ else
     print("The file \"file.txt\" does not exists, or pattern does not match.");
 }
 ```
+
 ## Bom saber
 
 :::warning

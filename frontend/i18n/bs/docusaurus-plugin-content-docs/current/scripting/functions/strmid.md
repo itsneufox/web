@@ -9,12 +9,12 @@ tags: ["string"]
 
 Izvuci niz znakova iz stringa.
 
-| Ime                   | Deskripcija                                                    |
-| --------------------- | -------------------------------------------------------------- |
-| dest[]                | String za pohraniti izdvojene karaktere.                       |
-| const source[]        | String iz kojeg se izdvajaju karakteri.                        |
-| start                 | Pozicija prvog karaktera.                                      |
-| end                   | Pozicija nakon posljednjeg karaktera.                          |
+| Ime                     | Deskripcija                                                    |
+| ----------------------- | -------------------------------------------------------------- |
+| dest[]                  | String za pohraniti izdvojene karaktere.                       |
+| const source[]          | String iz kojeg se izdvajaju karakteri.                        |
+| start                   | Pozicija prvog karaktera.                                      |
+| end                     | Pozicija nakon posljednjeg karaktera.                          |
 | maxlength = sizeof dest | Dužina odredišta. (Biće veličina dest-a po zadanim postavkama) |
 
 ## Returns

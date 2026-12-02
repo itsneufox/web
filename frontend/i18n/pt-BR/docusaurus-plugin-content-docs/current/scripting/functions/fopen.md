@@ -5,15 +5,14 @@ description: "Abra um arquivo (para ler ou gravar)."
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Abra um arquivo (para ler ou gravar).
 
-| Nome | Descrição |
-| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| const filename[] | O caminho para o arquivo a ser aberto (se apenas um nome de arquivo for especificado, ele abrirá o arquivo com o nome especificado na pasta 'scriptfiles'). |
-| [filemode:mode](../resources/file-modes) | O modo para abrir o arquivo (padrão: io_readwrite).                                                                                    |
+| Nome                                     | Descrição                                                                                                                                                   |
+| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| const filename[]                         | O caminho para o arquivo a ser aberto (se apenas um nome de arquivo for especificado, ele abrirá o arquivo com o nome especificado na pasta 'scriptfiles'). |
+| [filemode:mode](../resources/file-modes) | O modo para abrir o arquivo (padrão: io_readwrite).                                                                                                         |
 
 ## Retornos
 
@@ -52,6 +51,7 @@ else
     print("The file \"file.txt\" does not exists, or can't be opened.");
 }
 ```
+
 <br />
 
 **modo io_write:**
@@ -78,6 +78,7 @@ else
 }
 
 ```
+
 <br />
 
 **modo io_readwrite:**
@@ -116,6 +117,7 @@ else
     print("The file \"file.txt\" does not exists, or can't be opened.");
 }
 ```
+
 <br />
 
 **modo io_append:**
@@ -141,6 +143,7 @@ else
     print("Failed to open file \"file.txt\".");
 }
 ```
+
 ## Bom saber
 
 :::warning

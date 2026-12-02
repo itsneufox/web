@@ -5,17 +5,16 @@ description: "Verifique se o jogador está na gangzone"
 tags: ["player", "gangzone"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Verifique se o jogador está na gangzone.
 
-| Nome | Descrição |
-| -------- | ----------------------------------------------------- |
+| Nome     | Descrição                                                   |
+| -------- | ----------------------------------------------------------- |
 | playerid | O ID do jogador para verificar se ele está em uma gangzone. |
-| zoneid | O ID da gangzone.                               |
+| zoneid   | O ID da gangzone.                                           |
 
 ## Retornos
 

@@ -5,7 +5,6 @@ description: "Obtém o skin/modelo ID de um NPC."
 tags: ["npc", "skin", "model"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
@@ -42,6 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - Retorna o skin/modelo atual que o NPC está usando

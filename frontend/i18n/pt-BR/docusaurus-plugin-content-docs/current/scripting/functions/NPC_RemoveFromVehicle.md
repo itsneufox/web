@@ -5,7 +5,6 @@ description: "Remove um NPC do veículo atual."
 tags: ["npc", "vehicle"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
@@ -42,6 +41,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - NPC aparecerá instantaneamente fora do veículo sem animação de saída

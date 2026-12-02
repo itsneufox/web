@@ -5,7 +5,6 @@ description: "Obtenha a posição de uma gangzone, representada pelas coordenada
 tags: ["player", "gangzone"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
@@ -45,6 +44,7 @@ public OnGameModeInit()
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [GangZoneDestroy](GangZoneDestroy): Destrua uma zona de gangue.

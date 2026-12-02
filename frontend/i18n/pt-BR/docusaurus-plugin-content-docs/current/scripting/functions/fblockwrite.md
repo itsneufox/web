@@ -5,7 +5,6 @@ description: "Grave dados em um arquivo em formato binário, ignorando freios de
 tags: ["file management"]
 ---
 
-
 ## Descrição
 
 Grave dados em um arquivo em formato binário, ignorando freios de linha e codificação.
@@ -56,6 +55,7 @@ else
     print("Failed to open \"file.bin\".");
 }
 ```
+
 ## Bom saber
 
 :::warning

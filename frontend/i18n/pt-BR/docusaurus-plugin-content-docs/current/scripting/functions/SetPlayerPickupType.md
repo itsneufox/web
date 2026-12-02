@@ -5,19 +5,18 @@ description: "Define o tipo de captação do jogador."
 tags: ["player", "pickup", "playerpickup"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
 
 Define o tipo de captação do jogador.
 
-| Nome | Descrição |
-| ------------------ | --------------------------------------------------- |
-| playerid | O ID do jogador.                               |
-| pickupid | O ID do captador do jogador.                        |
-| type | O [tipo de captação](../resources/pickuptypes) a ser definido. |
-| bool:update = true | Atualizar coleta para jogador. (true/false) |
+| Nome               | Descrição                                                      |
+| ------------------ | -------------------------------------------------------------- |
+| playerid           | O ID do jogador.                                               |
+| pickupid           | O ID do captador do jogador.                                   |
+| type               | O [tipo de captação](../resources/pickuptypes) a ser definido. |
+| bool:update = true | Atualizar coleta para jogador. (true/false)                    |
 
 ## Retornos
 
@@ -38,6 +37,7 @@ public OnPlayerConnect(playerid)
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePlayerPickup](CreatePlayerPickup): Cria um pickup que ficará visível para apenas um jogador.

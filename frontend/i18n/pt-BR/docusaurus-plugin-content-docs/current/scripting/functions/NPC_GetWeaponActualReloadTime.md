@@ -5,16 +5,15 @@ description: "Obtém o tempo de recarga real (padrão) da arma de um NPC."
 tags: ["npc", "weapon"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
 
 Obtém o tempo de recarga real (padrão) da arma NPC a partir dos dados do jogo.
 
-| Nome | Descrição |
-| -------- | ---------------------- |
-| npcid | O ID do NPC |
+| Nome     | Descrição                |
+| -------- | ------------------------ |
+| npcid    | O ID do NPC              |
 | weaponid | A arma ID para verificar |
 
 ## Retornos
@@ -44,6 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - Retorna o tempo de recarga que o NPC realmente usa: o tempo definido com `NPC_SetWeaponReloadTime` (ou o padrão), mais 700 ms quando o NPC segura uma arma em cada mão

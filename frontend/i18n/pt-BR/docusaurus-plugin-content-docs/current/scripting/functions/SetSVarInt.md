@@ -5,17 +5,16 @@ description: "Defina uma variável de servidor inteira."
 tags: ["server variable", "svar"]
 ---
 
-
 <VersionWarn version='SA-MP 0.3.7 R2' />
 
 ## Descrição
 
 Defina uma variável de servidor inteira.
 
-| Nome | Descrição |
+| Nome         | Descrição                        |
 | ------------ | -------------------------------- |
-| const svar[] | O nome da variável do servidor. |
-| value | O número inteiro a ser definido.           |
+| const svar[] | O nome da variável do servidor.  |
+| value        | O número inteiro a ser definido. |
 
 ## Retornos
 
@@ -32,6 +31,7 @@ SetSVarInt("Version", 37);
 // imprimirá a versão que o servidor possui
 printf("Version: %d", GetSVarInt("Version"));
 ```
+
 ## Funções Relacionadas
 
 - [GetSVarInt](GetSVarInt): Obtenha um servidor de jogador como um número inteiro.

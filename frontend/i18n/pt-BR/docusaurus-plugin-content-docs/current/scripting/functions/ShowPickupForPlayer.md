@@ -5,7 +5,6 @@ description: "Mostra uma pickup para um jogador específico."
 tags: ["player", "pickup"]
 ---
 
-
 <VersionWarn version='omp v1.1.0.2612' />
 
 ## Descrição
@@ -40,6 +39,7 @@ public OnPlayerSpawn(playerid)
     return 1;
 }
 ```
+
 ## Funções Relacionadas
 
 - [CreatePickup](CreatePickup): Crie um pickup.

@@ -5,22 +5,21 @@ description: "Cria um ponto de verificação de corrida."
 tags: ["player", "checkpoint", "racecheckpoint"]
 ---
 
-
 ## Descrição
 
 Cria um ponto de verificação de corrida. Quando o jogador entra, o callback [OnPlayerEnterRaceCheckpoint](../callbacks/OnPlayerEnterRaceCheckpoint) é chamado.
 
-| Nome | Descrição |
-| ------------- | -------------------------------------------------------------- |
-| playerid | O ID do jogador para o qual definir o ponto de verificação |
-| CP_TYPE:type | [Tipo de posto de controle de corrida](../resources/race-checkpoint-types) |
-| Float:centreX | Coordenada X |
-| Float:centreY | Coordenada Y |
-| Float:centreZ | Coordenada Z |
-| Float:nextX | Coordenada X do próximo ponto, para a direção da seta |
-| Float:nextY | Coordenada Y do próximo ponto, para a direção da seta |
-| Float:nextZ | Coordenada Z do próximo ponto, para a direção da seta |
-| Float:radius | Dimensão (diâmetro) do posto de controlo |
+| Nome          | Descrição                                                                  |
+| ------------- | -------------------------------------------------------------------------- |
+| playerid      | O ID do jogador para o qual definir o ponto de verificação                 |
+| CP_TYPE:type  | [Tipo de posto de controle de corrida](../resources/race-checkpoint-types) |
+| Float:centreX | Coordenada X                                                               |
+| Float:centreY | Coordenada Y                                                               |
+| Float:centreZ | Coordenada Z                                                               |
+| Float:nextX   | Coordenada X do próximo ponto, para a direção da seta                      |
+| Float:nextY   | Coordenada Y do próximo ponto, para a direção da seta                      |
+| Float:nextZ   | Coordenada Z do próximo ponto, para a direção da seta                      |
+| Float:radius  | Dimensão (diâmetro) do posto de controlo                                   |
 
 ## Retornos
 
@@ -33,6 +32,7 @@ Cria um ponto de verificação de corrida. Quando o jogador entra, o callback [O
 ```pawn
 SetPlayerRaceCheckpoint(playerid, CP_TYPE_GROUND_NORMAL, 644.3091, 1767.0223, 4.9970, 650.6734, 1812.0367, 4.9970, 3.0);
 ```
+
 Outro exemplo:
 
 ```pawn
@@ -57,6 +57,7 @@ public SetRaceCheckpoint(playerid, Airrace, target, next)
     }
 }
 ```
+
 ## Bom saber
 
 :::warning

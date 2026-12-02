@@ -5,16 +5,15 @@ description: "Obtém o tamanho real (padrão) do clipe para uma arma NPC."
 tags: ["npc", "weapon"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
 
 Obtém o tamanho real (padrão) do clipe para uma arma NPC a partir dos dados do jogo.
 
-| Nome | Descrição |
-| -------- | ---------------------- |
-| npcid | O ID do NPC |
+| Nome     | Descrição                |
+| -------- | ------------------------ |
+| npcid    | O ID do NPC              |
 | weaponid | A arma ID para verificar |
 
 ## Retornos
@@ -44,6 +43,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - Retorna o tamanho do clipe que o NPC realmente usa: o tamanho definido com `NPC_SetWeaponClipSize` (ou o padrão), dobrado quando o NPC segura uma arma em cada mão, e limitado pela munição do NPC

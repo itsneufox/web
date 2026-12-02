@@ -5,10 +5,9 @@ description: "Obtenha o ping de um jogador."
 tags: ["player"]
 ---
 
-
 ## Descrição
 
-Obtenha o [ping](https://en.wikipedia.org/wiki/Ping_(networking_utility)) de um jogador. O ping mede a quantidade de tempo que leva para o servidor fazer 'ping' no cliente e para o cliente enviar a mensagem de volta.
+Obtenha o [ping](<https://en.wikipedia.org/wiki/Ping_(networking_utility)>) de um jogador. O ping mede a quantidade de tempo que leva para o servidor fazer 'ping' no cliente e para o cliente enviar a mensagem de volta.
 
 | Nome     | Descrição                             |
 | -------- | ------------------------------------- |
@@ -27,6 +26,7 @@ new string[24];
 format(string, sizeof(string), "Your ping: %d", GetPlayerPing(playerid));
 SendClientMessage(playerid, -1, string);
 ```
+
 <br />
 
 **Exemplo para expulsar jogadores com ping alto:**
@@ -69,6 +69,7 @@ public Ping_Timer(playerid)
     return 1;
 }
 ```
+
 ## Bom saber
 
 :::warning

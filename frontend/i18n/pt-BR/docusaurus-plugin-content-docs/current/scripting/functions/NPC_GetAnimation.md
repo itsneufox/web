@@ -5,23 +5,22 @@ description: "Obtém os dados de animação atuais de um NPC."
 tags: ["npc", "animation"]
 ---
 
-
 <VersionWarn version='omp v1.5.8.3079' />
 
 ## Descrição
 
 Obtém os dados de animação atuais de um NPC.
 
-| Nome | Descrição |
-| ------------ | ----------------------------------------- |
-| npcid | O ID do NPC |
-| &animationId | Variável para armazenar a animação ID |
-| &delta | Variável para armazenar a velocidade da animação |
-| &loop | Variável para armazenar se a animação faz loop |
-| &lockX | Variável para armazenar o estado de bloqueio do eixo X |
-| &lockY | Variável para armazenar o estado de bloqueio do eixo Y |
-| &freeze | Variável para armazenar o estado de congelamento no final |
-| &time | Variável para armazenar o tempo de animação |
+| Nome         | Descrição                                                 |
+| ------------ | --------------------------------------------------------- |
+| npcid        | O ID do NPC                                               |
+| &animationId | Variável para armazenar a animação ID                     |
+| &delta       | Variável para armazenar a velocidade da animação          |
+| &loop        | Variável para armazenar se a animação faz loop            |
+| &lockX       | Variável para armazenar o estado de bloqueio do eixo X    |
+| &lockY       | Variável para armazenar o estado de bloqueio do eixo Y    |
+| &freeze      | Variável para armazenar o estado de congelamento no final |
+| &time        | Variável para armazenar o tempo de animação               |
 
 ## Retornos
 
@@ -53,6 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
 ## Bom saber
 
 - Isso retorna apenas a animação definida com [NPC_SetAnimation](NPC_SetAnimation), não uma aplicada com [NPC_ApplyAnimation](NPC_ApplyAnimation)

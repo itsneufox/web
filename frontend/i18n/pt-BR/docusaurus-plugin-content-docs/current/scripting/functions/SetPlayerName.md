@@ -5,14 +5,13 @@ description: "Define o nome de um jogador."
 tags: ["player"]
 ---
 
-
 ## Descrição
 
 Define o nome de um jogador.
 
-| Nome | Descrição |
-| ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| playerid | O ID do jogador cujo nome será definido.                                                                                       |
+| Nome         | Descrição                                                                                                                               |
+| ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| playerid     | O ID do jogador cujo nome será definido.                                                                                                |
 | const name[] | O nome a ser definido. Deve ter de 1 a 24 caracteres e conter apenas caracteres válidos (0-9, a-z, A-Z, [], (), \$ @ . \_ e = somente). |
 
 ## Retornos
@@ -55,6 +54,7 @@ if (strcmp(cmdtext, "/superman", true) == 0)
     return 1;
 }
 ```
+
 ## Bom saber
 
 :::warning
