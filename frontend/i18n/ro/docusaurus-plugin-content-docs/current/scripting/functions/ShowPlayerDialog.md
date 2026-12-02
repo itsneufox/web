@@ -70,7 +70,7 @@ ShowPlayerDialog(playerid, DIALOG_WEAPONS, DIALOG_STYLE_TABLIST_HEADERS, "Buy We
 
 - Este recomandat să se folosească enumerații (vezi mai sus) sau definiții (#define) pentru a determina care ID-uri sunt ale căror dialoguri, pentru ca pe viitor să se evite confuzia.
 - Folosește [color embedding](../resources/colorslist#incorporarea-culorii) pentru mai multe culori în text.
-- Folosind **-1** ca și `dialogid` închide toate dialog-urile deschise pe ecranul clientului.
+- Folosind **-1** ca și `dialogid` închide toate dialog-urile deschise pe ecranul clientului, dar open.mp afișează un avertisment în log pentru asta. Folosește în schimb [HidePlayerDialog](HidePlayerDialog).
 
 :::
 

@@ -19,6 +19,10 @@ Adaugă un element la un meniu specificat.
 
 Indexul rândului la care a fost adăugat acest element.
 
+**-1** dacă coloana are deja 12 elemente.
+
+**0** dacă meniul nu există. 0 este și un index de rând valid: verificați mai întâi cu [IsValidMenu](IsValidMenu).
+
 ## Exemple
 
 ```pawn
@@ -43,7 +47,7 @@ Se blochează la trecerea unui ID de meniu nevalid.
 
 :::note
 
-- Puteți avea doar 12 elemente pe meniu (al 13-lea merge în partea dreaptă a antetului numelui coloanei (colorat), al 14-lea și superior nu este afișat deloc).
+- Puteți avea doar 12 elemente pe meniu (în SA-MP, al 13-lea merge în partea dreaptă a antetului numelui coloanei (colorat), al 14-lea și superior nu este afișat deloc). open.mp refuză al 13-lea element și returnează -1.
 - Puteți utiliza doar 2 coloane (0 și 1).
 - Puteți adăuga doar 8 coduri de culoare pentru un singur articol (`~r~`, `~g~` etc.).
 - Lungimea maximă a elementului de meniu este de 31 de simboluri.

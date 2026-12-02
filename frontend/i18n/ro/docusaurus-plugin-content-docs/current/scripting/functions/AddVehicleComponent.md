@@ -18,7 +18,7 @@ Adaugă o 'componentă' (adesea denumită 'mod' (modificare)) unui vehicul. Comp
 
 **0** - Componenta nu a fost adăugată deoarece vehiculul nu există.
 
-**1** - Componenta a fost adăugată cu succes la vehicul.
+**1** - Funcția a fost executată cu succes. Aceasta este returnată și pentru o componentă pe care modelul vehiculului nu o poate avea, care nu este adăugată (verificați cu [VehicleCanHaveComponent](VehicleCanHaveComponent)).
 
 ## Exemple
 
