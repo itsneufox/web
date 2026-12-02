@@ -18,6 +18,10 @@ Ajoute un élément à un menu spécifié.
 
 L'index de la ligne à laquelle cet élément a été ajouté.
 
+**-1** si la colonne contient déjà 12 éléments.
+
+**0** si le menu n'existe pas. 0 est aussi un index de ligne valide : vérifiez d'abord avec [IsValidMenu](IsValidMenu).
+
 ## Exemples
 
 ```pawn
@@ -42,7 +46,7 @@ Crash lors de la transmission d'un ID de menu non valide.
 
 :::note
 
-- Vous ne pouvez avoir que 12 éléments par menu (le 13e va à droite de l'en-tête du nom de la colonne (en couleur), le 14e et les suivants ne s'affichent pas du tout).
+- Vous ne pouvez avoir que 12 éléments par menu (dans SA-MP, le 13e va à droite de l'en-tête du nom de la colonne (en couleur), le 14e et les suivants ne s'affichent pas du tout). open.mp refuse le 13e élément et renvoie -1.
 - Vous ne pouvez utiliser que 2 colonnes (0 et 1).
 - Vous ne pouvez ajouter que 8 codes de couleur par article (`~r~`, `~g~` etc.).
 - La longueur maximale de l'élément de menu est de 31 symboles.
