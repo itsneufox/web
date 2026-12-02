@@ -16,7 +16,9 @@ Blocks an IP address from further communication with the server for a set amount
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The IP address is empty.
 
 ## Examples
 
@@ -36,6 +38,12 @@ public OnRconLoginAttempt(ip[], password[], success)
 :::tip
 
 Wildcards can be used with this function, for example blocking the IP `6.9.*.*` will block all IPs where the first two octets are **6** and **9** respectively. Any number can be in place of an asterisk.
+
+:::
+
+:::note
+
+A blocked IP address isn't added to the ban list: [IsBanned](IsBanned) stays **false** for it.
 
 :::
 

@@ -16,7 +16,9 @@ Ban a player with a reason.
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The player specified doesn't exist.
 
 ## Good to know
 

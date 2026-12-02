@@ -18,6 +18,8 @@ The function is used to open a connection to a SQLite database, which is inside 
 
 Returns index (**starting at 1**) of the database connection.
 
+**0** if the database couldn't be opened (for example with `SQLITE_OPEN_READONLY` on a file that doesn't exist).
+
 ## Examples
 
 ```pawn

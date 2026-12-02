@@ -20,9 +20,11 @@ tags: ["string"]
 
 **0** if strings match each other on given length.
 
-**1** or **-1** if some character do not match: `string1[i] - string2[i]` ('`i`' represents character index starting from 0)
+**-1** if `string1` comes before `string2`: the first character that differs is lower in `string1`, or `string1` is the start of `string2`.
 
-**difference in number of characters** if one string matches only part of another string.
+**1** if `string1` comes after `string2`.
+
+Only **-1**, **0** and **1** are returned, not the difference between the characters or lengths.
 
 ## Examples
 
@@ -52,6 +54,12 @@ if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
 :::warning
 
 If you compare strings from a text file, you should take in to account the 'carriage return' and 'new line' special characters (`\r` `\n`), as they are included, when using [fread](fread).
+
+:::
+
+:::note
+
+In open.mp an empty string only matches another empty string: `strcmp("", "abc")` is **-1**. In SA-MP, strcmp returns **0** if either string is empty.
 
 :::
 

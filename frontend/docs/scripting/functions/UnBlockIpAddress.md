@@ -15,7 +15,9 @@ Unblock an IP address that was previously blocked using [BlockIpAddress](BlockIp
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The IP address is empty.
 
 ## Examples
 

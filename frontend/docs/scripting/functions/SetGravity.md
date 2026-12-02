@@ -9,13 +9,13 @@ tags: ["world", "gravity"]
 
 Set the gravity for all players.
 
-| Name          | Description                                                           |
-| ------------- | --------------------------------------------------------------------- |
-| Float:gravity | The value that the gravity should be set to (between -50.0 and 50.0). |
+| Name          | Description                                  |
+| ------------- | -------------------------------------------- |
+| Float:gravity | The value that the gravity should be set to. |
 
 ## Returns
 
-This function always returns **1**, even when it fails to execute if the gravity is out of the limits (lower than -50.0 or high than +50.0).
+This function always returns **1**. Values outside -50.0 to 50.0 are set too.
 
 ## Examples
 

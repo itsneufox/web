@@ -17,7 +17,9 @@ Get the specified player's Raw IP address (v4).
 
 ## Returns
 
-Returns the player's Raw IP address as integer.
+Returns the player's Raw IP address as integer, in network byte order: `127.0.0.1` is `0x0100007F`.
+
+**0** if the player doesn't exist.
 
 ## Examples
 

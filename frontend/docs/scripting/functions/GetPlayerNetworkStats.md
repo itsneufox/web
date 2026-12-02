@@ -17,7 +17,9 @@ Gets a player's network stats and saves them into a string.
 
 ## Returns
 
-This function always returns **1**.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The player specified doesn't exist.
 
 ## Examples
 

@@ -17,7 +17,7 @@ This function [concatenates](https://en.wikipedia.org/wiki/Concatenation) (joins
 
 ## Returns
 
-The length of the new destination string.
+The number of characters appended to `dest[]`.
 
 ## Examples
 

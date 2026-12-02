@@ -9,6 +9,8 @@ tags: ["player", "administration"]
 
 Fetch the CI of a user, this is linked to their SAMP/GTA on their computer.
 
+`GPCI` is the same function under another name.
+
 :::warning
 
 A player's CI is NOT UNIQUE, some players may have similar or the same CI, don't ban solely due to a CI match.
@@ -25,7 +27,9 @@ A player's CI is NOT UNIQUE, some players may have similar or the same CI, don't
 
 ## Return Values
 
-This function will return the string value of a user's CI.
+The length of the CI, which is stored in `serial[]`.
+
+**0** if the player doesn't exist.
 
 ## Example Usage
 

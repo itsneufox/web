@@ -17,7 +17,7 @@ Change the current position in the file. You can either seek forward or backward
 
 ## Returns
 
-The new position; relative to the start of the file.
+**0** on success, **-1** on failure (the position doesn't change). Use [ftell](ftell) to get the new position.
 
 ## Examples
 
@@ -53,7 +53,7 @@ else
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
+Using an **invalid handle** will crash your server! (Fixed in open.mp) Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
 
 :::
 

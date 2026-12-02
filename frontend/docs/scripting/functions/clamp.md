@@ -19,6 +19,12 @@ Force a value to be inside a range.
 
 **value**, if it is in the range min–max, **min**, if value is lower than min or **max**, if value is higher than max.
 
+:::warning
+
+`min` higher than `max` is a runtime error.
+
+:::
+
 ## Examples
 
 ```pawn

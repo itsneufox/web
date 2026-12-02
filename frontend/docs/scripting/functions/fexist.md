@@ -15,7 +15,7 @@ Checks if a specific file exists in the scriptfiles directory.
 
 ## Returns
 
-The number of files that match the pattern.
+**1** if the file (or folder) exists, **0** if it doesn't. Wildcards aren't matched: use [fmatch](fmatch) to find files by pattern.
 
 ## Examples
 

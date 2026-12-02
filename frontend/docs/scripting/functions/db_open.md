@@ -5,6 +5,12 @@ description: The function is used to open a connection to a SQLite database file
 tags: ["sqlite"]
 ---
 
+:::warning
+
+This function is deprecated. Please see [DB_Open](DB_Open_Modern).
+
+:::
+
 ## Description
 
 The function is used to open a connection to a SQLite database, which is inside the "/scriptfiles" folder.
@@ -17,6 +23,8 @@ The function is used to open a connection to a SQLite database, which is inside 
 ## Returns
 
 Returns index (**starting at 1**) of the database connection.
+
+**0** if the database couldn't be opened (for example with `SQLITE_OPEN_READONLY` on a file that doesn't exist).
 
 ## Examples
 

@@ -16,7 +16,9 @@ Sends an RCON (Remote Console) command.
 
 ## Returns
 
-This function always returns **1**.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The command is empty.
 
 ## Examples
 

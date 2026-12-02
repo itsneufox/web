@@ -43,6 +43,13 @@ This function works on open.mp server but not on SA:MP server.
 
 :::
 
+:::note
+
+- The name is returned without the folder.
+- A pattern like `*` also matches the `.` and `..` folder entries.
+
+:::
+
 ## Related Functions
 
 - [fopen](fopen): Open a file.

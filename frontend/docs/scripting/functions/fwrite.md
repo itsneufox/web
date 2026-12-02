@@ -112,7 +112,7 @@ This functions writes to the file in [UTF-8](https://en.wikipedia.org/wiki/UTF-8
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
+Using an **invalid handle** will crash your server! (Fixed in open.mp) Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
 
 :::
 

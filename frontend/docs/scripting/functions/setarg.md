@@ -19,6 +19,12 @@ Set an argument that was passed to a function.
 
 **1** on success and **0** if the argument or the index are invalid.
 
+:::warning
+
+The argument number isn't checked against [numargs](numargs): `arg` past the last argument writes wherever that stack slot points. Only an address outside the script's data is refused.
+
+:::
+
 ## Related Functions
 
 - [getarg](getarg): Retrieve an argument from a variable argument list.

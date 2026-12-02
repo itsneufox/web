@@ -15,7 +15,9 @@ Kicks a player from the server. They will have to quit the game and re-connect i
 
 ## Returns
 
-This function always returns **1**, even if the function failed to execute (player specified doesn't exist).
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The player specified doesn't exist.
 
 ## Good to know
 

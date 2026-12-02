@@ -12,12 +12,11 @@ Reads a single character from a file.
 | Name        | Description                                                                          |
 | ----------- | ------------------------------------------------------------------------------------ |
 | File:handle | The file handle to use; returned by [fopen](fopen).                                  |
-| value       | This parameter has no use, just keep it "0".                                         |
 | bool:utf8   | If `true`, read a character as UTF-8, otherwise as extended ASCII. (default: `true`) |
 
 ## Returns
 
-If succeed, it returns the extended ASCII or UTF-8 value of the character at the current position in the file, otherwise EOF (end of file).
+If succeed, it returns the extended ASCII or UTF-8 value of the character at the current position in the file, otherwise EOF (end of file). For an invalid handle it returns **0**.
 
 ## Examples
 
@@ -32,7 +31,7 @@ new g_char;
 if (handle)
 {
     // Read all characters, while ignoring UTF-8.
-    while ((g_char = fgetchar(handle, 0, false)) != EOF)
+    while ((g_char = fgetchar(handle, false)) != EOF)
     {
         // Print the character
         printf("[ \"file.txt\" ] 0x%x", g_char);
@@ -52,7 +51,7 @@ else
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
+Using an **invalid handle** will crash your server! (Fixed in open.mp) Get a **valid handle** by using [fopen](fopen) or [ftemp](ftemp).
 
 :::
 

@@ -18,6 +18,8 @@ Divide one float by another one. Redundant as the division operator (/) does the
 
 The quotient of the two given floats.
 
+Dividing by 0.0 gives infinity, which [format](format) prints as `0.000000`.
+
 ## Examples
 
 ```pawn

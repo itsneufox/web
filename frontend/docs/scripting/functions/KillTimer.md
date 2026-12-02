@@ -15,7 +15,9 @@ Kills (stops) a running timer.
 
 ## Returns
 
-This function always returns **0**.
+**true** - The timer was killed.
+
+**false** - The timer doesn't exist (it was already killed, or never existed).
 
 ## Examples
 

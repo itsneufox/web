@@ -17,7 +17,7 @@ Get the string value of a console variable.
 
 ## Returns
 
-The length of the returned string.
+The length of the value, even if `buffer` is too small for all of it.
 
 0 if the specified console variable is not a string or doesn't exist.
 
