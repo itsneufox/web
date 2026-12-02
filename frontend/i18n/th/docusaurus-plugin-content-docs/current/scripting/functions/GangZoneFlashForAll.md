@@ -16,7 +16,9 @@ GangZoneFlashForAll flashes a gangzone for all players.
 
 ## ส่งคืน
 
-This function does not return any specific values.
+**1** - The function was executed successfully.
+
+**0** - The function failed to execute. The gangzone specified does not exist.
 
 ## ตัวอย่าง
 

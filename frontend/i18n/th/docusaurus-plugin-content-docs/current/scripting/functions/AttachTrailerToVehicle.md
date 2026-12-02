@@ -16,7 +16,9 @@ Attach a vehicle to another vehicle as a trailer.
 
 ## ส่งคืน
 
-This function always returns **1**, even if neither of the vehicle IDs passed are valid.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. One of the vehicles does not exist.
 
 ## ตัวอย่าง
 

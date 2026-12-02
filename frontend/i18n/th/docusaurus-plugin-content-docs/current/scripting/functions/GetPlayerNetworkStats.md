@@ -17,7 +17,9 @@ Gets a player's network stats and saves them into a string.
 
 ## ส่งคืน
 
-This function always returns **1**.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. The player specified doesn't exist.
 
 ## ตัวอย่าง
 

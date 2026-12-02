@@ -20,7 +20,9 @@ Creates an explosion that is only visible to a single player. This can be used t
 
 ## ส่งคืน
 
-This function always returns **1**, even if the function failed to excute (player doesn't exist, invalid radius, or invalid explosion type).
+**1** - The function executed successfully, even if the radius or explosion type is invalid.
+
+**0** - The function failed to execute. This means the player specified does not exist.
 
 ## ตัวอย่าง
 

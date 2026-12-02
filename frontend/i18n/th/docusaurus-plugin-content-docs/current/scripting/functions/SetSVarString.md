@@ -24,7 +24,7 @@ Set a string server variable.
 
 1: The function executed successfully.
 
-0: The function failed to execute. The variable name is null or over 40 characters.
+0: The function failed to execute. The variable name is empty.
 
 ## ตัวอย่าง
 

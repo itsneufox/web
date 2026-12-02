@@ -15,7 +15,9 @@ Disable any initialized race checkpoints for a specific player, since you can on
 
 ## ส่งคืน
 
-This function does not return any specific values.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. The player isn't connected.
 
 ## ตัวอย่าง
 

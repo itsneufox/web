@@ -5,6 +5,12 @@ description: Closes an SQLite database that was opened with db_open.
 tags: ["sqlite"]
 ---
 
+:::warning
+
+This function is deprecated. Please see [DB_Close](DB_Close_Modern).
+
+:::
+
 ## คำอธิบาย
 
 Closes an SQLite database that was opened with db_open.
@@ -55,7 +61,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using db_open. But it's protected against _NULL_ references.
+Using an **invalid handle** will crash your server! (Fixed in open.mp) Get a **valid handle** by using db_open. But it's protected against _NULL_ references.
 
 :::
 

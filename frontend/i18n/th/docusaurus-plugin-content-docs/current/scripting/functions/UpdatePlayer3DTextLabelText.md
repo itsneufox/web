@@ -18,7 +18,9 @@ Updates a player 3D Text Label's text and color
 
 ## ส่งคืน
 
-This function does not return any specific values.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. The player or the player's 3D text label doesn't exist.
 
 ## ควรรู้
 

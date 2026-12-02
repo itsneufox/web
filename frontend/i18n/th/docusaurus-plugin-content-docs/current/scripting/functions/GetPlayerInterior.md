@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, text[])
 
 :::note
 
-Always returns 0 for NPCs.
+For NPCs, this returns the interior set with [NPC_SetInterior](NPC_SetInterior).
 
 :::
 

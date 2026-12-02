@@ -1,44 +1,34 @@
 ---
 title: GetSVarsUpperIndex
 sidebar_label: GetSVarsUpperIndex
-description: Each SVar (server-variable) has its own unique identification number for lookup, this function returns the highest ID.
+description: Gets the number of SVars (server-variables) that are set.
 tags: ["server variable", "svar"]
 ---
 
 ## คำอธิบาย
 
-Each SVar (server-variable) has its own unique identification number for lookup, this function returns the highest ID.
+Gets the number of SVars (server-variables) that are set. Valid indexes for [GetSVarNameAtIndex](GetSVarNameAtIndex) are 0 to this number - 1.
 
 | Name | Description |
 | ---- | ----------- |
 
 ## ส่งคืน
 
-The highest set SVar ID.
+The number of SVars that are set.
 
 ## ตัวอย่าง
 
 ```pawn
-// Store the upper index in the variable 'SVarUpperIndex' + 1
-new sVarUpperIndex = GetSVarsUpperIndex() + 1;
+new sVarUpperIndex = GetSVarsUpperIndex();
+new sVarName[128];
 
-// This sVarCount variable will store how many sVars are set as we count them.
-new sVarCount;
-
-for (new i = 0; i != sVarUpperIndex; i++) // Loop through all sVar IDs under the upper index
+for (new i = 0; i < sVarUpperIndex; i++) // Valid indexes are 0 to sVarUpperIndex - 1
 {
-    // At first, we need to get SVar name
-    new sVarName[128];
     GetSVarNameAtIndex(i, sVarName, sizeof(sVarName));
-    // If the var is set (type not 0), increment sVarCount.
-    if (GetSVarType(sVarName) != 0)
-    {
-        sVarCount ++;
-    }
+    printf("%i: %s", i, sVarName);
 }
 
-new szString[66];
-printf("There are %i server-variables set. Upper index (highest ID): %i.", sVarCount, SVarUpperIndex - 1);
+printf("There are %i server-variables set.", sVarUpperIndex);
 ```
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน

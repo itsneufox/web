@@ -51,7 +51,7 @@ This function merely CREATES the gangzone, you must use GangZoneShowForPlayer or
 :::warning
 
 - There is a limit of 1024 gangzones.
-- Putting the parameters in the wrong order results in glitchy behavior.
+- Putting the parameters in the wrong order results in glitchy behavior in SA-MP. open.mp sorts the corners, so `minX`/`maxX` and `minY`/`maxY` can be swapped.
 
 :::
 

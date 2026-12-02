@@ -16,7 +16,9 @@ Disable a specific row in a menu **for all players**. It will be greyed-out and 
 
 ## ส่งคืน
 
-This function always returns 1, even if the function fails. If an invalid row is specified, nothing will happen.
+**1** - The function was executed successfully. It also returns **1** for an invalid row, but nothing will happen.
+
+**0** - The function failed to execute. The menu does not exist.
 
 ## ตัวอย่าง
 

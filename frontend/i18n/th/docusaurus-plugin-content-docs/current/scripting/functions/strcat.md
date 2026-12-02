@@ -17,7 +17,7 @@ This function [concatenates](https://en.wikipedia.org/wiki/Concatenation) (joins
 
 ## ส่งคืน
 
-The length of the new destination string.
+The number of characters appended to `dest[]`.
 
 ## ตัวอย่าง
 

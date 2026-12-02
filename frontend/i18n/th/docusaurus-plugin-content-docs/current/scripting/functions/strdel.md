@@ -9,15 +9,17 @@ tags: ["string"]
 
 Delete part of a string.
 
-| Name     | Description                                    |
-| -------- | ---------------------------------------------- |
-| string[] | The string to delete part of.                  |
-| start    | The position of the first character to delete. |
-| end      | The position of the last character to delete.  |
+| Name     | Description                                      |
+| -------- | ------------------------------------------------ |
+| string[] | The string to delete part of.                    |
+| start    | The position of the first character to delete.   |
+| end      | The position after the last character to delete. |
 
 ## ส่งคืน
 
-This function does not return any specific values.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. `start` is past the end of the string; nothing is deleted.
 
 ## ตัวอย่าง
 

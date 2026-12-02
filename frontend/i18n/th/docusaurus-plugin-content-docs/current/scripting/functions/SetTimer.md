@@ -48,7 +48,7 @@ public message()
 :::note
 
 - Timer IDs are never used twice. You can use KillTimer on a timer ID and it won't matter if it's running or not.
-- The function that should be called, must be public, meaning it has to be forwarded.
+- The function that should be called, must be public, meaning it has to be forwarded. A timer is still created (and a timer ID returned) if the public doesn't exist.
 
 :::
 

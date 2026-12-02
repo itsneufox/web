@@ -18,7 +18,7 @@ Retrieve the name of a player's pVar via the index.
 
 ## ส่งคืน
 
-This function does not return any specific values.
+The length of the pVar's name.
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน
 

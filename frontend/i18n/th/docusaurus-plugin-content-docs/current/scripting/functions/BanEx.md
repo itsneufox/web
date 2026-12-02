@@ -16,7 +16,9 @@ Ban a player with a reason.
 
 ## ส่งคืน
 
-This function does not return any specific values.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. The player specified doesn't exist.
 
 ## ตัวอย่าง
 

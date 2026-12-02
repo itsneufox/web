@@ -19,6 +19,8 @@ Creates a textdraw. Textdraws are, as the name implies, text (mainly - there can
 
 The ID of the created textdraw. Textdraw IDs start at 0.
 
+`INVALID_TEXT_DRAW` if the textdraw could not be created (the pool is full).
+
 ## ตัวอย่าง
 
 ```pawn

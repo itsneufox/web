@@ -24,6 +24,8 @@ Move an object to a new position with a set speed. Players/vehicles will 'surf' 
 
 The time it will take for the object to move in milliseconds.
 
+**0** if the object does not exist.
+
 ## ตัวอย่าง
 
 ```pawn

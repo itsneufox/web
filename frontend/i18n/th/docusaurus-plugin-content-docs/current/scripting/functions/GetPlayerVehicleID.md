@@ -15,7 +15,9 @@ This function gets the ID of the vehicle the player is currently in. **Note:** *
 
 ## ส่งคืน
 
-ID of the vehicle or **0** if not in a vehicle
+ID of the vehicle or **0** if not in a vehicle.
+
+**INVALID_VEHICLE_ID** if the player is not connected.
 
 ## ตัวอย่าง
 

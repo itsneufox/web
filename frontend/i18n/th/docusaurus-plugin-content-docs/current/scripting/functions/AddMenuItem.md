@@ -19,6 +19,10 @@ Adds an item to a specified menu.
 
 The index of the row this item was added to.
 
+**-1** if the column already has 12 items.
+
+**0** if the menu does not exist. 0 is also a valid row index: check [IsValidMenu](IsValidMenu) first.
+
 ## ตัวอย่าง
 
 ```pawn
@@ -43,7 +47,7 @@ Crashes when passed an invalid menu ID. (Fixed in open.mp)
 
 :::note
 
-- You can only have 12 items per menu (13th goes to the right side of the header of column name (colored), 14th and higher not display at all).
+- You can only have 12 items per menu (in SA-MP, the 13th goes to the right side of the header of column name (colored), 14th and higher not display at all). open.mp refuses the 13th item and returns -1.
 - You can only use 2 columns (0 and 1).
 - You can only add 8 color codes per one item (`~r~`, `~g~` etc.).
 - Maximum length of menu item is 31 symbols.

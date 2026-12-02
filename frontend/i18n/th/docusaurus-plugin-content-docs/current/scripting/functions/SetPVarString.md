@@ -17,7 +17,9 @@ Saves a string into a player variable.
 
 ## ส่งคืน
 
-This function does not return any specific values.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. The player specified is not connected.
 
 ## ตัวอย่าง
 

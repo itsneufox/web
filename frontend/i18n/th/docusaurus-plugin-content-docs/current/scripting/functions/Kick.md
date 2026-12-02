@@ -15,7 +15,9 @@ Kicks a player from the server. They will have to quit the game and re-connect i
 
 ## ส่งคืน
 
-This function always returns **1**, even if the function failed to execute (player specified doesn't exist).
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. The player specified doesn't exist.
 
 ## ควรรู้
 

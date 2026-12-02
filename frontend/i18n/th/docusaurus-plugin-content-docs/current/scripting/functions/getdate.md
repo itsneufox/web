@@ -17,7 +17,7 @@ Get the current server date, which will be stored in the variables &year, &month
 
 ## ส่งคืน
 
-The number of days since the start of the year.
+The day of the year: 1 January is day **1**.
 
 ## ตัวอย่าง
 

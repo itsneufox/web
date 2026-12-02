@@ -24,7 +24,9 @@ Apply an animation to a player.
 
 ## ส่งคืน
 
-This function always returns **1**, even if the player specified does not exist, or any of the parameters are invalid (e.g. invalid library).
+**1** - The function executed successfully, even if any of the parameters are invalid (e.g. invalid library).
+
+**0** - The function failed to execute. This means the player specified does not exist.
 
 ## ตัวอย่าง
 

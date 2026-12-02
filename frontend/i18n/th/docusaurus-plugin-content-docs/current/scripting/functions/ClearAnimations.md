@@ -16,7 +16,9 @@ Clears all animations for the given player (it also cancels all current tasks su
 
 ## ส่งคืน
 
-This function always returns **1**, even when the player specified is not connected.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. This means the player specified is not connected.
 
 ## ตัวอย่าง
 

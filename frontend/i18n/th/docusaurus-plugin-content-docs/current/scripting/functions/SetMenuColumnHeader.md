@@ -17,7 +17,9 @@ Sets the caption of a column in a menu.
 
 ## ส่งคืน
 
-This function does not return any specific values.
+**1** - The function was executed successfully.
+
+**0** - The function failed to execute. The menu does not exist.
 
 ## ตัวอย่าง
 
@@ -39,7 +41,7 @@ AddMenuItem(TestMenu, 1, "Row2 Item1");
 :::warning
 
 - Crashes when passed an invalid menu ID. (Fixed in open.mp)
-- Note that you can add only 12 items with AddMenuItem. The 13th object of a menu would replace the header of the column which is correctly set with this function.
+- Note that you can add only 12 items with AddMenuItem. In SA-MP, the 13th object of a menu would replace the header of the column which is correctly set with this function (open.mp refuses a 13th item).
 
 :::
 

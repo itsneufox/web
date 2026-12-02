@@ -23,7 +23,7 @@ Gets a string server variable's value.
 
 ## ส่งคืน
 
-The length of the string.
+The length of the string. This is the full length, even when `output` is too small and the text was cut to fit.
 
 ## ตัวอย่าง
 

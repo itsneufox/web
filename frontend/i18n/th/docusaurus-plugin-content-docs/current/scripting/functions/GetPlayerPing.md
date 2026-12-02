@@ -17,6 +17,8 @@ Get the [ping](https://en.wikipedia.org/wiki/Ping_(networking_utility)) of a pla
 
 The current ping of the player (expressed in milliseconds).
 
+**-1** if the player doesn't exist.
+
 ## ตัวอย่าง
 
 ```pawn

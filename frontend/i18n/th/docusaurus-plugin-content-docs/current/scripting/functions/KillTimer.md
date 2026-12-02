@@ -15,7 +15,9 @@ Kills (stops) a running timer.
 
 ## ส่งคืน
 
-This function always returns **0**.
+**1** - The timer was killed.
+
+**0** - The timer doesn't exist (it was already killed, or never existed).
 
 ## ตัวอย่าง
 

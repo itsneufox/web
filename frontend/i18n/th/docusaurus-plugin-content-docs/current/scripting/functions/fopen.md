@@ -133,6 +133,8 @@ io_append    Appends (adds) to file, write-only. If the file does not exist, it 
 
 If you use io_read and the file doesn't exist, it will return a _NULL_ reference. Using **invalid references** on file functions will **crash** your server!
 
+An empty file name (`""`) opens the `scriptfiles` folder itself.
+
 :::
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน

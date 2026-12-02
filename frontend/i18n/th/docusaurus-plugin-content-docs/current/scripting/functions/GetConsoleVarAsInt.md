@@ -15,7 +15,7 @@ Get the integer value of a console variable.
 
 ## ส่งคืน
 
-The value of the specified console variable. 0 if the specified console variable is not an integer or doesn't exist.
+The value of the specified console variable. A boolean variable gives **1** or **0**. 0 if the specified console variable is not an integer or a boolean, or doesn't exist.
 
 ## ตัวอย่าง
 

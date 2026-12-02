@@ -19,6 +19,12 @@ Set an argument that was passed to a function.
 
 [edit]
 
+:::warning
+
+The argument number isn't checked against [numargs](numargs): `arg` past the last argument writes wherever that stack slot points. Only an address outside the script's data is refused.
+
+:::
+
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน
 
 - getarg: Retrieve an argument from a variable argument list.

@@ -16,7 +16,9 @@ Display the cursor and allow the player to select a textdraw
 
 ## ส่งคืน
 
-This function does not return any specific values.
+**1** - The function was executed successfully.
+
+**0** - The function failed to execute. The player is not connected.
 
 ## ตัวอย่าง
 

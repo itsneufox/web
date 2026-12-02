@@ -19,7 +19,9 @@ Attaches a 3D Text Label to a specific vehicle.
 
 ## ส่งคืน
 
-This function does not return any specific values.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. The 3D text label or the vehicle doesn't exist.
 
 ## ตัวอย่าง
 

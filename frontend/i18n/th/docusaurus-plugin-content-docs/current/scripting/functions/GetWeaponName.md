@@ -17,11 +17,9 @@ Get the name of a weapon.
 
 ## ส่งคืน
 
-**1**: The function was executed successfully.
+The length of the weapon's name, which is stored in the specified array.
 
-**0**: The function failed to execute. The weapon specified does not exist.
-
-The weapon's name is stored in the specified array.
+For a weapon that doesn't exist the name is `Invalid` (and the function returns **7**).
 
 ## ตัวอย่าง
 

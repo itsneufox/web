@@ -150,7 +150,7 @@ public OnGameModeExit()
 
 :::warning
 
-Using an **invalid handle** will crash your server! Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
+Using an **invalid handle** will crash your server! (Fixed in open.mp) Get a **valid handle** by using db_query. But it's protected against _NULL_ references.
 
 :::
 

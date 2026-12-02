@@ -18,7 +18,7 @@ Adds a 'component' (often referred to as a 'mod' (modification)) to a vehicle. V
 
 **0** - The component was not added because the vehicle does not exist.
 
-**1** - The component was successfully added to the vehicle.
+**1** - The function executed successfully. This is also returned for a component the vehicle model can't have, which is not added (check [VehicleCanHaveComponent](VehicleCanHaveComponent)).
 
 ## ตัวอย่าง
 

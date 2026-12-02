@@ -22,7 +22,9 @@ Attach an object to a player.
 
 ## ส่งคืน
 
-This function always returns **0**.
+**1** - The function was executed successfully.
+
+**0** - The function failed to execute. The object specified does not exist.
 
 ## ตัวอย่าง
 

@@ -20,7 +20,7 @@ Set the skin of a player. A player's skin is their character model.
 
 **0**: The function failed to execute. This means the player specified does not exist.
 
-Note that 'success' is reported even when skin ID is invalid (not 0-311, or 74), but the skin will be set to ID 0 (CJ).
+Success is reported even when the skin ID is invalid (not 0-311). The ID is stored as given: [GetPlayerSkin](GetPlayerSkin) returns it.
 
 ## ตัวอย่าง
 

@@ -28,6 +28,13 @@ This function does not work in the current SA:MP version!
 
 :::
 
+:::note
+
+- The name is returned without the folder.
+- A pattern like `*` also matches the `.` and `..` folder entries.
+
+:::
+
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน
 
 - [fopen](fopen): Open a file.

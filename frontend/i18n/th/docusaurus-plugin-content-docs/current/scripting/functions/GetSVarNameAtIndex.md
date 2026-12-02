@@ -17,7 +17,7 @@ Retrieve the name of a sVar via the index.
 
 ## ส่งคืน
 
-This function does not return any specific values.
+The length of the sVar's name.
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน
 

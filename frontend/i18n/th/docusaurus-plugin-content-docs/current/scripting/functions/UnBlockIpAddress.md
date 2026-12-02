@@ -15,7 +15,9 @@ Unblock an IP address that was previously blocked using BlockIpAddress.
 
 ## ส่งคืน
 
-This function does not return any specific values.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. The IP address is empty.
 
 ## ตัวอย่าง
 

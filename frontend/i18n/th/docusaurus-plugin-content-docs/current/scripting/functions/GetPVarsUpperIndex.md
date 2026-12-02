@@ -1,13 +1,13 @@
 ---
 title: GetPVarsUpperIndex
 sidebar_label: GetPVarsUpperIndex
-description: Each PVar (player-variable) has its own unique identification number for lookup, this function returns the highest ID set for a player.
+description: Gets the number of PVars (player-variables) set for a player.
 tags: ["player variable", "pvar"]
 ---
 
 ## คำอธิบาย
 
-Each PVar (player-variable) has its own unique identification number for lookup, this function returns the highest ID set for a player.
+Gets the number of PVars (player-variables) set for a player. Valid indexes for [GetPVarNameAtIndex](GetPVarNameAtIndex) are 0 to this number - 1.
 
 | Name     | Description                                          |
 | -------- | ---------------------------------------------------- |
@@ -15,32 +15,21 @@ Each PVar (player-variable) has its own unique identification number for lookup,
 
 ## ส่งคืน
 
-The highest set PVar ID.
+The number of PVars set for the player.
 
 ## ตัวอย่าง
 
 ```pawn
-// Store the upper index in the variable 'PVarUpperIndex' + 1
-new PVarUpperIndex = GetPVarsUpperIndex(playerid) + 1;
+new PVarUpperIndex = GetPVarsUpperIndex(playerid);
+new pVarName[128];
 
-// This pVarCount variable will store how many pVars a player has set as we count them.
-new pVarCount;
-
-for (new i = 0; i != PVarUpperIndex; i++) // Loop through all pVar IDs under the upper index
+for (new i = 0; i < PVarUpperIndex; i++) // Valid indexes are 0 to PVarUpperIndex - 1
 {
-    // At first, we need to get PVar name
-    new pVarName[128];
     GetPVarNameAtIndex(playerid, i, pVarName, sizeof(pVarName));
-    // If the var is set (type not 0), increment pVarCount.
-    if (GetPVarType(playerid, pVarName) != 0)
-    {
-        pVarCount++;
-    }
+    SendClientMessage(playerid, -1, pVarName);
 }
 
-new szString[66];
-format(szString, sizeof(szString), "You have %i player-variables set. Upper index (highest ID): %i.", pVarCount, PVarUpperIndex - 1);
-SendClientMessage(playerid, -1, szString);
+SendClientMessage(playerid, -1, "You have %i player-variables set.", PVarUpperIndex);
 ```
 
 ## ฟังก์ชั่นที่เกี่ยวข้องกัน

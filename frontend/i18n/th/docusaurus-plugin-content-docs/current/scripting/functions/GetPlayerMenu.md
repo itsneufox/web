@@ -15,7 +15,7 @@ Gets the ID of the menu the player is currently viewing (shown by ShowMenuForPla
 
 ## ส่งคืน
 
-The ID of the player's currently shown menu, or INVALID_MENU (255) if no menu shown. Value returned is tagged with **Menu**:.
+The ID of the player's currently shown menu, or **255** if no menu shown. Value returned is tagged with **Menu**:.
 
 ## ตัวอย่าง
 
@@ -27,7 +27,8 @@ new Menu:CurrentMenu = GetPlayerMenu(playerid); // Store the player's current me
 
 :::note
 
-Returns previous menu when none is displayed.
+- Returns previous menu when none is displayed.
+- After [DestroyMenu](DestroyMenu) on a menu the player is viewing, it still returns that menu's ID.
 
 :::
 

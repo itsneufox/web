@@ -15,7 +15,9 @@ Sends an RCON (Remote Console) command.
 
 ## ส่งคืน
 
-This function always returns **1**.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. The command is empty.
 
 ## ควรรู้
 

@@ -19,7 +19,7 @@ Set an integer player variable.
 
 **1**: The function was executed successfully.
 
-**0**: The function failed to execute. Either the player specified is not connected, or the variable name is null or over 40 characters.
+**0**: The function failed to execute. Either the player specified is not connected, or the variable name is empty.
 
 ## ตัวอย่าง
 

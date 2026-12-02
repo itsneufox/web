@@ -15,7 +15,9 @@ Ban a player who is currently in the server. They will be unable to join the ser
 
 ## ส่งคืน
 
-This function does not return any specific values.
+**1** - The function executed successfully.
+
+**0** - The function failed to execute. The player specified doesn't exist.
 
 ## ตัวอย่าง
 

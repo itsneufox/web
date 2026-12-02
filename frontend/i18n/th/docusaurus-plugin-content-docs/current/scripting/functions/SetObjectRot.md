@@ -18,7 +18,9 @@ Set the rotation of an object on the three axes (X, Y and Z).
 
 ## ส่งคืน
 
-This function always returns **1**, even if the object doesn't exist.
+**1** - The function was executed successfully.
+
+**0** - The function failed to execute. The object specified does not exist.
 
 ## ตัวอย่าง
 
