@@ -22,7 +22,9 @@ Define a posição de um captador.
 
 ## Retornos
 
-Esta função sempre retorna **true**.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O pickup não existe.
 
 ## Exemplos
 

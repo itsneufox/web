@@ -19,7 +19,9 @@ Alterar a posição de um [objeto](CreateObject).
 
 ## Retornos
 
-Esta função sempre retorna **true**, mesmo que o objeto especificado não exista.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O objeto especificado não existe.
 
 ## Exemplos
 

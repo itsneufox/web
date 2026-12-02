@@ -18,7 +18,7 @@ Cria um novo NPC.
 
 ## Retornos
 
-Retorna o ID do NPC criado ou `INVALID_NPC_ID` em caso de falha.
+Retorna o ID do NPC criado ou `INVALID_PLAYER_ID` (65535) em caso de falha (por exemplo, quando o servidor está cheio). Isso não é `INVALID_NPC_ID` (-1): verifique o resultado com [NPC_IsValid](NPC_IsValid).
 
 ## Exemplos
 

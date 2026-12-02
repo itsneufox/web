@@ -16,7 +16,9 @@ Mata (para) um cronômetro em execução.
 
 ## Retornos
 
-Esta função sempre retorna **0**.
+**true** - O temporizador foi morto.
+
+**false** - O temporizador não existe (já foi morto, ou nunca existiu).
 
 ## Exemplos
 

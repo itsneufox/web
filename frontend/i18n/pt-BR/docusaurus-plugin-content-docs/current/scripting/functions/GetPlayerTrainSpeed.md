@@ -17,6 +17,10 @@ Obtém a velocidade do trem do jogador.
 | -------- | ---------------- |
 | playerid | O ID do jogador. |
 
+## Retornos
+
+A velocidade do trem, como um float.
+
 ## Exemplos
 
 ```pawn

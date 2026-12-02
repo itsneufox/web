@@ -22,7 +22,9 @@ Obtém as coordenadas de uma coleta de jogador.
 
 ## Retornos
 
-Esta função não retorna um valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador ou o player-pickup não existe.
 
 ## Exemplos
 

@@ -18,7 +18,7 @@ Obtém a direção do propulsor de um veículo Hydra de NPC.
 
 ## Retornos
 
-Retorna a direção do propulsor (0 = para frente, 1 = vertical) ou -1 se não estiver em uma Hydra.
+Retorna a direção do propulsor (0 = para frente, 1 = vertical). **0** se o NPC não estiver em um veículo ou for inválido, e **5000** em um veículo que não seja uma Hydra.
 
 ## Exemplos
 
@@ -52,7 +52,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Bom saber
 
 - Funciona apenas com veículos Hydra (modelo 520)
-- Retorna -1 se NPC não estiver em uma Hydra ou em um veículo
+- Retorna 0 se NPC não estiver em um veículo, e 5000 se o veículo não for uma Hydra
 - Direção 0 = modo de voo direto (modo jato)
 - Direção 1 = modo de vôo vertical (modo pairar)
 

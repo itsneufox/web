@@ -16,7 +16,7 @@ Obtenha o valor booleano de uma variável de console.
 
 ## Retornos
 
-O valor da variável de console especificada. 0 se a variável de console especificada não for booleana ou não existir.
+O valor da variável de console especificada. Uma variável inteira retorna **true** se não for 0. 0 se a variável de console especificada não for booleana nem inteira, ou não existir.
 
 ## Exemplos
 

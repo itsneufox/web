@@ -26,7 +26,7 @@ Cria um ponto de verificação de corrida. Quando o jogador entra, o callback [O
 
 **true** – A função foi executada com sucesso.
 
-**false** - Falha na execução da função. Isso significa que o jogador especificado não existe.
+**false** - Falha na execução da função. O jogador especificado não existe, ou o tipo não é um [tipo de checkpoint de corrida](../resources/race-checkpoint-types) válido (0-8).
 
 ## Exemplos
 

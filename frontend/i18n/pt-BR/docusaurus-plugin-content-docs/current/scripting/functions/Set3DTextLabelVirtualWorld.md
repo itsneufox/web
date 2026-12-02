@@ -17,6 +17,12 @@ Define o ID do mundo virtual do rótulo de texto 3D.
 | Text3D:textid | O ID do rótulo de texto 3D para definir o ID do mundo virtual.   |
 | virtualWorld | O mundo virtual no qual você pode ver o Texto 3D |
 
+## Retornos
+
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O rótulo de texto 3D não existe.
+
 ## Exemplos
 
 ```pawn

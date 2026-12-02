@@ -18,7 +18,7 @@ Obtém a aparência personalizada ID de um NPC.
 
 ## Retornos
 
-Retorna a capa personalizada ID do NPC ou -1 se o NPC não tiver capa personalizada ou for inválido.
+Retorna a capa personalizada ID do NPC ou **0** se o NPC não tiver capa personalizada ou for inválido.
 
 ## Exemplos
 
@@ -53,7 +53,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-- Retorna -1 se NPC não tiver nenhum conjunto de skin personalizado ou se NPC for inválido.
+- Retorna 0 se NPC não tiver nenhum conjunto de skin personalizado ou se NPC for inválido.
 - As skins personalizadas diferem das skins normais porque normalmente se referem a modelos personalizados adicionados ao jogo.
 
 :::

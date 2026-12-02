@@ -23,7 +23,7 @@ Substitua a textura de um objeto pela textura de outro modelo do jogo.
 
 **true** – A função foi executada com sucesso.
 
-**false** - Falha na execução da função.
+**false** - Falha na execução da função. O objeto especificado não existe.
 
 ## Exemplos
 

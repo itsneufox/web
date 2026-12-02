@@ -17,7 +17,9 @@ Envia um comando RCON (console remoto).
 
 ## Retornos
 
-Esta função sempre retorna **1**.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O comando está vazio.
 
 ## Exemplos
 

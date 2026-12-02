@@ -21,6 +21,8 @@ Obtém o mundo virtual ID de um player-pickup.
 
 Retorna o mundo virtual ID do player-pickup.
 
+**0** se o jogador ou o player-pickup não existir. 0 também é um mundo virtual válido: verifique [IsValidPlayerPickup](IsValidPlayerPickup) primeiro.
+
 ## Exemplos
 
 ```pawn

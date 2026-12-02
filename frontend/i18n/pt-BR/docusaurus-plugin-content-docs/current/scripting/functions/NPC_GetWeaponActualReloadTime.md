@@ -19,7 +19,7 @@ Obtém o tempo de recarga real (padrão) da arma NPC a partir dos dados do jogo.
 
 ## Retornos
 
-Retorna o tempo de recarga padrão em milissegundos ou -1 em caso de erro.
+Retorna o tempo de recarga em uso em milissegundos, ou **0** em caso de erro.
 
 ## Exemplos
 
@@ -46,8 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- Retorna o tempo de recarga original do jogo para a arma
-- Isso é diferente dos tempos de recarga personalizados definidos com `NPC_SetWeaponReloadTime`
+- Retorna o tempo de recarga que o NPC realmente usa: o tempo definido com `NPC_SetWeaponReloadTime` (ou o padrão), mais 700 ms quando o NPC segura uma arma em cada mão
 
 ## Funções Relacionadas
 

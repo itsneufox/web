@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Bom saber
 
 - O NPC deve estar atualmente reproduzindo um nó
-- O ponto ID deve existir no nó atual
+- O ponto ID deve existir no nó atual (a função retorna `true` mesmo quando não existe)
 - Use isto para pular para pontos de referência específicos na navegação
 - Útil para teletransportar NPCs dentro do caminho atual
 

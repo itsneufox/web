@@ -22,7 +22,9 @@ Obtenha a localização do ponto de verificação atual.
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador não está conectado.
 
 ## Exemplos
 
@@ -36,6 +38,15 @@ new Float:centreX,
 
 GetPlayerCheckpoint(playerid, centreX, centreY, centreZ, radius);
 ```
+
+## Bom saber
+
+:::tip
+
+Após [DisablePlayerCheckpoint](DisablePlayerCheckpoint), esta função ainda retorna o último checkpoint que foi definido. Use [IsPlayerCheckpointActive](IsPlayerCheckpointActive) para verificar se um está sendo mostrado.
+
+:::
+
 ## Funções Relacionadas
 
 - [SetPlayerCheckpoint](SetPlayerCheckpoint): Crie um ponto de verificação para um jogador.

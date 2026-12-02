@@ -27,6 +27,12 @@ Ajusta o modelo do veículo, localização de spawn, cores, atraso de reaparecim
 | respawnDelay = -2 | O atraso de reaparecimento do veículo será definido.                           |
 | interior = -2 | O ID interno a ser definido.                                     |
 
+## Retornos
+
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O veículo não existe.
+
 ## Exemplos
 
 ```pawn

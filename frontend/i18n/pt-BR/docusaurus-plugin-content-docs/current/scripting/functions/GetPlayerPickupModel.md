@@ -21,6 +21,8 @@ Obtém o modelo ID de um player-pickup.
 
 Retorna o modelo ID do player-pickup.
 
+**0** se o jogador ou o player-pickup não existir.
+
 ## Exemplos
 
 ```pawn

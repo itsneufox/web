@@ -19,6 +19,10 @@ Esta função adiciona um item a um menu especificado.
 
 O índice da linha onde este item foi adicionado.
 
+**-1** se a coluna já tiver 12 itens.
+
+**0** se o menu não existir. 0 também é um índice de linha válido: verifique [IsValidMenu](IsValidMenu) primeiro.
+
 ## Exemplos
 
 ```pawn
@@ -42,7 +46,7 @@ Gera um crash quando é passado um ID de menu inválido. (Corrigido em open.mp)
 
 :::note
 
-- Cada menu só pode ter até 12 itens (o 13º vai para o lado direito do cabeçalho do nome da coluna (colorido), o 14º e posteriores não são exibidos).
+- Cada menu só pode ter até 12 itens (no SA-MP, o 13º vai para o lado direito do cabeçalho do nome da coluna (colorido), o 14º e posteriores não são exibidos). O open.mp recusa o 13º item e retorna -1.
 - É possível usar apenas 2 colunas (0 e 1).
 - Cada item só pode ter até 8 códigos de cor (`~r~`, `~g~` etc.).
 - O tamanho máximo do título do item de menu é de 31 símbolos.

@@ -30,7 +30,7 @@ Anexe um objeto a um osso específico de um jogador.
 
 ## Retornos
 
-**1** em caso de sucesso, **0** em caso de falha.
+**1** em caso de sucesso, **0** em caso de falha (o jogador não está conectado).
 
 ## Exemplos
 

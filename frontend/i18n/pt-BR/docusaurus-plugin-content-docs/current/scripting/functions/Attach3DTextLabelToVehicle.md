@@ -19,7 +19,9 @@ Anexa uma Text Label 3D a um veículo específico.
 
 ## Retorno
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. A 3D text label ou o veículo não existe.
 
 ## Exemplos
 

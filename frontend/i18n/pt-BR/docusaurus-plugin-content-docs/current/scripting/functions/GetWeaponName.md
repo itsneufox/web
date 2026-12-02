@@ -18,11 +18,9 @@ Obtenha o nome de uma arma.
 
 ## Retornos
 
-**true** – A função foi executada com sucesso.
+O comprimento do nome da arma, que é armazenado no array especificado.
 
-**false** - Falha na execução da função. A arma especificada não existe.
-
-O nome da arma é armazenado no array especificado.
+Para uma arma que não existe, o nome é `Invalid` (e a função retorna **7**).
 
 ## Exemplos
 

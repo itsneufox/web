@@ -19,7 +19,7 @@ Obtém o nível de habilidade com arma de um NPC.
 
 ## Retornos
 
-Retorna o nível de habilidade da arma (0-999) ou `UNKNOWN_WEAPONSKILL` em caso de falha.
+Retorna o nível de habilidade da arma (0-999) ou **0** em caso de falha.
 
 ## Exemplos
 
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - A habilidade com a arma afeta a precisão e o comportamento de tiro
 - O nível de habilidade varia de 0 (ruim) a 999 (assassino)
-- Retorna `UNKNOWN_WEAPONSKILL` se NPC for inválido ou o tipo de habilidade for inválido
+- Retorna 0 se NPC for inválido ou o tipo de habilidade for inválido
 
 ## Funções Relacionadas
 

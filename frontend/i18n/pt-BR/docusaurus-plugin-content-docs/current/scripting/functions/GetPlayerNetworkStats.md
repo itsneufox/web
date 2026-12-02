@@ -18,7 +18,9 @@ Obtém as estatísticas de rede de um jogador e as salva em uma string.
 
 ## Retornos
 
-Esta função sempre retorna **1**.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador especificado não existe.
 
 ## Exemplos
 

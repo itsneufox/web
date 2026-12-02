@@ -23,7 +23,9 @@ Obtenha a posição de uma gangzone, representada pelas coordenadas minX, minY, 
 
 ## Retornos
 
-Esta função sempre retorna **true**.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador não está conectado ou a gangzone do jogador não existe.
 
 ## Exemplos
 

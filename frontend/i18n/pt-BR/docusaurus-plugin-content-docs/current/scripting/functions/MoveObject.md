@@ -24,6 +24,8 @@ Mova um [objeto](CreateObject) para uma nova posição com uma velocidade defini
 
 O tempo que o objeto levará para se mover em milissegundos.
 
+**0** se o objeto não existir.
+
 ## Exemplos
 
 ```pawn

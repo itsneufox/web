@@ -19,7 +19,9 @@ Defina a rotação de um objeto nos três eixos (X, Y e Z).
 
 ## Retornos
 
-Esta função sempre retorna **1**, mesmo que o objeto não exista.
+**1** - A função foi executada com sucesso.
+
+**0** - Falha na execução da função. O objeto especificado não existe.
 
 ## Exemplos
 

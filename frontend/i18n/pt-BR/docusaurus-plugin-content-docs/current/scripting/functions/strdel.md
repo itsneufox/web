@@ -14,11 +14,13 @@ Exclua parte de uma string.
 | -------- | ---------------------------------------------- |
 | string[] | A string da qual excluir parte.                  |
 | start | A posição do primeiro caractere a ser excluído. |
-| end | A posição do último caractere a ser excluído.  |
+| end | A posição após o último caractere a ser excluído.  |
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. `start` está além do fim da string; nada é excluído.
 
 ## Exemplos
 

@@ -10,6 +10,8 @@ tags: ["player", "administration"]
 
 Obtenha o CI de um usuário, ele está vinculado ao SAMP/GTA em seu computador.
 
+`GPCI` é a mesma função com outro nome.
+
 :::warning
 
 O CI de um jogador é não é único, alguns jogadores podem ter CI semelhante ou igual, não banir apenas devido a uma partida CI.
@@ -26,7 +28,9 @@ O CI de um jogador é não é único, alguns jogadores podem ter CI semelhante o
 
 ## Valores de retorno
 
-Esta função retornará o valor da string do CI de um usuário.
+O comprimento do CI, que é armazenado em `serial[]`.
+
+**0** se o jogador não existir.
 
 ## Exemplo de uso
 

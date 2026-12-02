@@ -22,7 +22,9 @@ Anexa um objeto a um jogador.
 
 ## Retorno
 
-Esta função sempre retorna **false**.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O objeto especificado não existe.
 
 ## Exemplos
 

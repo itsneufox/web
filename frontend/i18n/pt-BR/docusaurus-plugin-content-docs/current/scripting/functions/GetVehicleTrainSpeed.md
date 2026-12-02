@@ -17,6 +17,10 @@ Obtém a velocidade do trem.
 | --------- | ---------------- |
 | vehicleid | O ID do veículo. |
 
+## Retornos
+
+A velocidade do trem, como um float.
+
 ## Exemplos
 
 ```pawn

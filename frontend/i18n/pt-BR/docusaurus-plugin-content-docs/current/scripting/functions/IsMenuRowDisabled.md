@@ -20,6 +20,8 @@ Verifica se uma linha de menu está desabilitada.
 
 Retorna **true** se a linha estiver desabilitada, caso contrário **false**.
 
+Uma linha fora de 0-11 retorna **true**. Um menu que não existe retorna **false**.
+
 ## Funções Relacionadas
 
 - [IsValidMenu](IsValidMenu): Verifica se um ID de menu é válido.

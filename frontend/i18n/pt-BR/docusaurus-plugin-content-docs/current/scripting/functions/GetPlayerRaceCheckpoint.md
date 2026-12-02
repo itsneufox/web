@@ -25,7 +25,9 @@ Obtenha a localização do ponto de verificação da corrida atual.
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador não está conectado.
 
 ## Exemplos
 

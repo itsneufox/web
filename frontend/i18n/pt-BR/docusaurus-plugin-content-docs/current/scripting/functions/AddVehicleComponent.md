@@ -18,7 +18,7 @@ Adiciona um 'componente' (frequentemente chamado de 'mod' (modificação)) a um 
 
 **0** - O componente não foi adicionar porque o veículo não existe.
 
-**1** - O componente foi adicionar com sucesso ao veículo.
+**1** - A função foi executada com sucesso. Isso também é retornado para um componente que o modelo do veículo não pode ter, que não é adicionado (verifique [VehicleCanHaveComponent](VehicleCanHaveComponent)).
 
 ## Exemplos
 

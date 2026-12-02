@@ -10,13 +10,13 @@ tags: ["world", "gravity"]
 
 Defina a gravidade para todos os jogadores.
 
-| Nome          | Descrição                                                      |
-| ------------- | -------------------------------------------------------------- |
-| Float:gravity | O valor em que a gravidade deve ser definida (entre -50 e 50). |
+| Nome          | Descrição                                     |
+| ------------- | --------------------------------------------- |
+| Float:gravity | O valor em que a gravidade deve ser definida. |
 
 ## Retornos
 
-Esta função sempre retorna **1**, mesmo quando falha na execução se a gravidade estiver fora dos limites (menor que -50.0 ou maior que +50.0).
+Esta função sempre retorna **1**. Valores fora de -50.0 a 50.0 também são definidos.
 
 ## Exemplos
 

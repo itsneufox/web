@@ -21,7 +21,9 @@ Obtenha o texto no cabeçalho da coluna especificada.
 
 ## Retornos
 
-Esta função sempre retorna **true**.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O menu não existe.
 
 ## Exemplos
 

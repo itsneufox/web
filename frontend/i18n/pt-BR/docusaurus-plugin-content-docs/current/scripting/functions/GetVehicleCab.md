@@ -17,7 +17,7 @@ Obtém o ID do cavalo mecânico anexado a um veículo.
 
 ## Retorno
 
-O ID do veículo do cavalo mecânico ou **0** se nenhum estiver anexado.
+O ID do veículo do cavalo mecânico ou **INVALID_VEHICLE_ID** se nenhum estiver anexado.
 
 ## Exemplos
 

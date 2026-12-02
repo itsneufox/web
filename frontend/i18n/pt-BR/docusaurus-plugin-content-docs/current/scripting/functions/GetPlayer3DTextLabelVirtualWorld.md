@@ -19,7 +19,9 @@ Obtém o ID do mundo virtual do rótulo de texto 3D do jogador.
 
 ## Retornos
 
-Retorna o ID do mundo virtual do rótulo de texto 3D do jogador.
+Retorna o mundo virtual do jogador (veja o aviso abaixo).
+
+**0** se o rótulo de texto 3D do jogador não existir.
 
 ## Exemplos
 

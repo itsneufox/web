@@ -20,7 +20,7 @@ Define o nível de habilidade com arma para um NPC.
 
 ## Retornos
 
-Retorna `true` em caso de sucesso, `false` em caso de falha.
+Retorna `true` em caso de sucesso, `false` se o NPC for inválido.
 
 ## Exemplos
 

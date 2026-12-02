@@ -19,7 +19,9 @@ Salva uma string em uma variável do jogador.
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador especificado não está conectado.
 
 ## Exemplos
 

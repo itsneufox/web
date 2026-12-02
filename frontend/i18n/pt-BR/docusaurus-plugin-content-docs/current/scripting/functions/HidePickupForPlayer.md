@@ -19,7 +19,9 @@ Oculta um pickup para um jogador específico.
 
 ## Retornos
 
-Esta função sempre retorna **true**.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador ou o pickup não existe.
 
 ## Exemplos
 

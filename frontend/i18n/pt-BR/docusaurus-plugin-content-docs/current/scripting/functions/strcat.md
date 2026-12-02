@@ -17,7 +17,7 @@ Esta função [concatena](https://en.wikipedia.org/wiki/Concatenation) (junta) d
 
 ## Retorno
 
-O comprimento da nova string de destino.
+O número de caracteres anexados a `dest[]`.
 
 ## Exemplos
 

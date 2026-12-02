@@ -19,6 +19,8 @@ Divida um carro alegórico por outro. Redundante, pois o operador de divisão (/
 
 O quociente dos dois carros alegóricos fornecidos.
 
+Dividir por 0.0 resulta em infinito, que [format](format) imprime como `0.000000`.
+
 ## Exemplos
 
 ```pawn

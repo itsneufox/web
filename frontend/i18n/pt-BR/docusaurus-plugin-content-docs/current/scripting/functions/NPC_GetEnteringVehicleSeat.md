@@ -20,6 +20,8 @@ Obtém o assento que um NPC está entrando em um veículo.
 
 Retorna o número do assento que NPC está inserindo ou -1 se não estiver inserindo.
 
+**0** se o NPC for inválido (0 também é o assento do motorista: verifique [NPC_IsValid](NPC_IsValid) primeiro).
+
 ## Exemplos
 
 ```pawn

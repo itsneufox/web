@@ -19,7 +19,9 @@ Cria um textdraw para um único jogador. Isso pode ser usado como uma alternativ
 
 ## Retorno
 
-O ID do textdraw criado
+O ID do textdraw criado.
+
+`INVALID_PLAYER_TEXT_DRAW` se o conjunto de textdraws do jogador estiver cheio.
 
 ## Exemplos
 

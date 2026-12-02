@@ -20,9 +20,11 @@ Compara duas strings para ver se são iguais.
 
 **0** se as strings combinam entre si em determinado comprimento;
 
-**1** ou **-1** se algum caractere não combina: string1[i] - string2[i] ('i' representa o índice de caracteres começando em 0);
+**-1** se `string1` vem antes de `string2`: o primeiro caractere diferente é menor em `string1`, ou `string1` é o início de `string2`.
 
-**Diferença no número de caracteres** se uma string corresponde apenas a parte de outra string.
+**1** se `string1` vem depois de `string2`.
+
+Apenas **-1**, **0** e **1** são retornados, não a diferença entre os caracteres ou comprimentos.
 
 ## Exemplos
 
@@ -52,6 +54,12 @@ if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
 :::warning
 
 Se você comparar strings de um arquivo de texto, você deve levar em consideração os caracteres especiais 'carriage return' e 'new line' (\r \n), conforme eles são incluídos, ao usar [fread](fread).
+
+:::
+
+:::note
+
+No open.mp uma string vazia só corresponde a outra string vazia: `strcmp("", "abc")` é **-1**. No SA-MP, strcmp retorna **0** se qualquer uma das strings estiver vazia.
 
 :::
 

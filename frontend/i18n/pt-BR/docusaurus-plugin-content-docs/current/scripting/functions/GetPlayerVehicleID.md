@@ -17,7 +17,9 @@ Esta função obtém o ID do veículo em que o jogador está atualmente.
 
 ## Retornos
 
-ID do veículo ou **0** se não estiver em um veículo
+ID do veículo ou **0** se não estiver em um veículo.
+
+**INVALID_VEHICLE_ID** se o jogador não estiver conectado.
 
 ## Exemplos
 

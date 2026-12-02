@@ -17,7 +17,7 @@ Retorna a data atual do servidor, que será armazenada nas variáveis &ano, &mes
 
 ## Retorno
 
-O número de dias desde o início do ano.
+O dia do ano: 1º de janeiro é o dia **1**.
 
 ## Exemplos
 

@@ -18,7 +18,7 @@ Altere a posição atual no arquivo. Você pode avançar ou retroceder no arquiv
 
 ## Retornos
 
-A nova posição; em relação ao início do arquivo.
+**0** em caso de sucesso, **-1** em caso de falha (a posição não muda). Use [ftell](ftell) para obter a nova posição.
 
 ## Exemplos
 
@@ -53,7 +53,7 @@ else
 
 :::warning
 
-Usar um **identificador inválido** irá travar seu servidor! Obtenha um **identificador válido** usando [fopen](fopen) ou [ftemp](ftemp).
+Usar um **identificador inválido** irá travar seu servidor! (Corrigido em open.mp) Obtenha um **identificador válido** usando [fopen](fopen) ou [ftemp](ftemp).
 
 :::
 

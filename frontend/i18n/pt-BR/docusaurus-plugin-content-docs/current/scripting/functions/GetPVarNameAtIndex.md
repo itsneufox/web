@@ -18,7 +18,7 @@ Recupera o nome de uma pVar de jogador pelo índice.
 
 ## Retorno
 
-Esta função não retorna valores específicos.
+O comprimento do nome da pVar.
 
 ## Funções Relacionadas
 

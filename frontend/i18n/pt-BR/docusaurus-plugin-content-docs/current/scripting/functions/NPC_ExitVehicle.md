@@ -18,7 +18,7 @@ Faz um NPC sair de seu veículo atual.
 
 ## Retornos
 
-Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+Retorna `true` se a operação foi bem-sucedida (também quando o NPC está a pé), `false` se o NPC for inválido.
 
 ## Exemplos
 

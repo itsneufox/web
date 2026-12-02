@@ -55,7 +55,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- Isso não retornará dados se usado com [NPC_SetAnimation](NPC_SetAnimation)
+- Isso retorna apenas a animação definida com [NPC_SetAnimation](NPC_SetAnimation), não uma aplicada com [NPC_ApplyAnimation](NPC_ApplyAnimation)
 - Todos os parâmetros exceto npcid são passados por referência e serão modificados
 - Se NPC não tiver animação ativa, animationId será 0
 

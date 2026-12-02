@@ -49,7 +49,7 @@ public OneSecondTimer()
 :::note
 
 - O temporizador IDs nunca é usado duas vezes. Você pode usar [KillTimer](KillTimer) em um timer ID e não importa se ele está funcionando ou não.
-- A função que deve ser chamada deve ser [pública](../language/reference/Functions#-funções-public-e-main), ou seja, deve ser [encaminhada](../language/reference/Functions#-declarações-antecipadas).
+- A função que deve ser chamada deve ser [pública](../language/reference/Functions#-funções-public-e-main), ou seja, deve ser [encaminhada](../language/reference/Functions#-declarações-antecipadas). Um temporizador ainda é criado (e um ID de temporizador retornado) se a função pública não existir.
 
 :::
 

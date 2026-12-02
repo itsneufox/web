@@ -16,7 +16,9 @@ Bloqueia um endereço de IP de comunicar com o servidor por um determinado perí
 
 ## Retorno
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O endereço de IP está vazio.
 
 ## Exemplos
 
@@ -36,6 +38,12 @@ public OnRconLoginAttempt(ip[], password[], success)
 :::tip
 
 Globs podem ser usados nesta função, por exemplo bloquear o IP `6.9.*.*` bloqueará todos os IPs onde os primeiros dois octetos são **6** e **9** respectivamente. Qualquer número pode estar no lugar do asterisco.
+
+:::
+
+:::note
+
+Um endereço de IP bloqueado não é adicionado à lista de banimentos: [IsBanned](IsBanned) continua **false** para ele.
 
 :::
 

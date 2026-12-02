@@ -16,7 +16,9 @@ Desbloqueie um endereço IP que foi bloqueado anteriormente usando [BlockIpAddre
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O endereço IP está vazio.
 
 ## Exemplos
 

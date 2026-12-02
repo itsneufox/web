@@ -18,7 +18,9 @@ Obtenha o endereço Raw IP do jogador especificado (v4).
 
 ## Retornos
 
-Retorna o endereço Raw IP do jogador como número inteiro.
+Retorna o endereço Raw IP do jogador como número inteiro, na ordem de bytes de rede: `127.0.0.1` é `0x0100007F`.
+
+**0** se o jogador não existir.
 
 ## Exemplos
 

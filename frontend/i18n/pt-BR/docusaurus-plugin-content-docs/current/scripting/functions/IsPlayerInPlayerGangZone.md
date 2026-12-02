@@ -52,6 +52,16 @@ public OnPlayerCommandText(playerid, cmdtext[])
     return 0;
 }
 ```
+
+## Bom saber
+
+:::warning
+
+- Esta função não pode ser usada sem que [UsePlayerGangZoneCheck](UsePlayerGangZoneCheck) seja chamado primeiro.
+- Apenas zonas mostradas ao jogador ([PlayerGangZoneShow](PlayerGangZoneShow)) são verificadas: para uma zona escondida esta função retorna **false** mesmo quando o jogador está dentro dela.
+
+:::
+
 ## Funções Relacionadas
 
 - [CreatePlayerGangZone](CreatePlayerGangZone): Criar gangzone de jogador.

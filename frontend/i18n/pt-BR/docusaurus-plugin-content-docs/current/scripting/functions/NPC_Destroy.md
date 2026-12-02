@@ -54,7 +54,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-- Isso removerá completamente o NPC do servidor e o ID se tornará inválido após a destruição.
+- Isso removerá completamente o NPC do servidor. O ID se tornará inválido no próximo tick do servidor: [NPC_IsValid](NPC_IsValid) ainda é `true` logo após esta chamada.
 
 :::
 

@@ -32,7 +32,9 @@ Obtém os dados do objeto de anexo do jogador por índice.
 
 ## Retornos
 
-Sempre retorna true.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador não está conectado.
 
 ## Exemplos
 

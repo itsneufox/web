@@ -29,6 +29,8 @@ Verifique se o jogador está na gangzone.
 
 - Esta função é para open.mp, não para SA-MP. Para usar com SA-MP, você precisa do plugin [YSF](https://github.com/IS4Code/YSF/releases).
 - Esta função não pode ser usada sem que [UseGangZoneCheck](UseGangZoneCheck) seja chamado primeiro.
+- Apenas zonas mostradas ao jogador ([GangZoneShowForPlayer](GangZoneShowForPlayer) / [GangZoneShowForAll](GangZoneShowForAll)) são verificadas: para uma zona escondida esta função retorna **false** mesmo quando o jogador está dentro dela.
+- Após `UseGangZoneCheck(zoneid, false)`, esta função continua retornando o último valor em vez de **false**.
 
 :::
 

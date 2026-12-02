@@ -19,7 +19,7 @@ Obtém uma variável de jogador como uma string.
 
 ## Retornos
 
-O comprimento da string.
+O comprimento da string. Este é o comprimento total, mesmo quando `output` é pequeno demais e o texto foi cortado para caber.
 
 ## Exemplos
 

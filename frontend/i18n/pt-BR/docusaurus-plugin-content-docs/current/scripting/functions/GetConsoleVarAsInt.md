@@ -16,7 +16,7 @@ Obtenha o valor inteiro de uma variável de console.
 
 ## Retornos
 
-O valor da variável de console especificada. 0 se a variável de console especificada não for um número inteiro ou não existir.
+O valor da variável de console especificada. Uma variável booleana retorna **1** ou **0**. 0 se a variável de console especificada não for um número inteiro nem booleana, ou não existir.
 
 ## Exemplos
 

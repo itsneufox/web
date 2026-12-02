@@ -18,7 +18,9 @@ Ativar/Desativar armas para um jogador.
 
 ## Retorno
 
-Esta função sempre retorna true.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. Isso significa que o jogador especificado não existe.
 
 ## Exemplos
 

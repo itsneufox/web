@@ -1,43 +1,32 @@
 ---
 title: GetSVarsUpperIndex
 sidebar_label: GetSVarsUpperIndex
-description: "Cada SVar (variável de servidor) possui seu próprio número de identificação exclusivo para pesquisa, esta função retorna o ID mais alto."
+description: "Obtém o número de SVars (variáveis de servidor) que estão definidas."
 tags: ["server variable", "svar"]
 ---
 
 
 ## Descrição
 
-Cada SVar (variável de servidor) possui seu próprio número de identificação exclusivo para pesquisa, esta função retorna o ID mais alto.
+Obtém o número de SVars (variáveis de servidor) que estão definidas. Os índices válidos para [GetSVarNameAtIndex](GetSVarNameAtIndex) são de 0 até este número - 1.
 
 ## Retornos
 
-O conjunto mais alto SVar ID.
+O número de SVars que estão definidas.
 
 ## Exemplos
 
 ```pawn
-// Armazene o índice superior na variável 'SVarUpperIndex' + 1
-new sVarUpperIndex = GetSVarsUpperIndex() + 1;
-
-// Esta variável sVarCount armazenará quantos sVars são definidos à medida que os contamos.
-new sVarCount;
-
+new sVarUpperIndex = GetSVarsUpperIndex();
 new sVarName[128];
 
-for (new i = 0; i != sVarUpperIndex; i++) // Percorra todos os IDs sVar no índice superior
+for (new i = 0; i < sVarUpperIndex; i++) // Os índices válidos são de 0 a sVarUpperIndex - 1
 {
-    // Primeiramente, precisamos obter o nome SVar
     GetSVarNameAtIndex(i, sVarName, sizeof(sVarName));
-
-    // Se var estiver definido (tipo diferente de 0), aumente sVarCount.
-    if (GetSVarType(sVarName) != 0)
-    {
-        sVarCount ++;
-    }
+    printf("%i: %s", i, sVarName);
 }
 
-printf("There are %i server-variables set. Upper index (highest ID): %i.", sVarCount, SVarUpperIndex - 1);
+printf("There are %i server-variables set.", sVarUpperIndex);
 ```
 ## Funções Relacionadas
 

@@ -22,7 +22,9 @@ Obtenha o texto na célula especificada - endereçado por coluna e linha.
 
 ## Retornos
 
-Esta função sempre retorna true.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O menu não existe.
 
 ## Exemplos
 

@@ -16,7 +16,7 @@ Verifica se existe um arquivo específico no diretório scriptfiles.
 
 ## Retornos
 
-O número de arquivos que correspondem ao padrão.
+**1** se o arquivo (ou pasta) existir, **0** se não existir. Curingas não são correspondidos: use [fmatch](fmatch) para encontrar arquivos por padrão.
 
 ## Exemplos
 

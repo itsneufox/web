@@ -19,13 +19,9 @@ Verifica se um slot de material do objeto é usado.
 
 ## Retornos
 
-A função retorna o tipo de uso do slot de material.
+`1` - O slot está em uso, por um material ou um texto de material.
 
-`0` - Nenhum
-
-`1` - Material
-
-`2` - Texto
+`0` - O slot não está em uso, ou o objeto não existe.
 
 ## Exemplos
 
@@ -43,7 +39,7 @@ new objectid = CreateObject(19174, 986.42767, -983.14850, 40.95220,   0.00000, 0
 SetObjectMaterialText(objectid, "OPEN.MP", 0, OBJECT_MATERIAL_SIZE_256x128, "Arial", 38, true, 0xFF0000FF, 0x00000000, OBJECT_MATERIAL_TEXT_ALIGN_LEFT);
 
 new type = IsObjectMaterialSlotUsed(objectid, 0);
-// tipo = 2
+// tipo = 1 (um slot de texto de material também retorna 1)
 ```
 ## Funções Relacionadas
 

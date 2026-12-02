@@ -43,6 +43,13 @@ Esta função funciona no servidor open.mp, mas não no servidor SA:MP.
 
 :::
 
+:::note
+
+- O nome é retornado sem a pasta.
+- Um padrão como `*` também corresponde às entradas de pasta `.` e `..`.
+
+:::
+
 ## Funções Relacionadas
 
 - [fopen](fopen): Abra um arquivo.

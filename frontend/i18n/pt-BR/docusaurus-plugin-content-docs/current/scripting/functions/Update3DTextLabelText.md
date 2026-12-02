@@ -19,7 +19,9 @@ Atualiza o texto e a cor do rótulo de texto 3D.
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O rótulo de texto 3D não existe.
 
 ## Exemplos
 

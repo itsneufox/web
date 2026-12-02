@@ -19,7 +19,7 @@ Obtém o tamanho real (padrão) do clipe para uma arma NPC a partir dos dados do
 
 ## Retornos
 
-Retorna o tamanho padrão do clipe ou -1 em caso de erro.
+Retorna o tamanho do clipe em uso, ou **0** em caso de erro.
 
 ## Exemplos
 
@@ -46,8 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- Retorna o tamanho original do clipe do jogo para a arma
-- Isso é diferente dos tamanhos de clipe personalizados definidos com `NPC_SetWeaponClipSize`
+- Retorna o tamanho do clipe que o NPC realmente usa: o tamanho definido com `NPC_SetWeaponClipSize` (ou o padrão), dobrado quando o NPC segura uma arma em cada mão, e limitado pela munição do NPC
 
 ## Funções Relacionadas
 

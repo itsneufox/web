@@ -19,7 +19,9 @@ Define a legenda de uma coluna em um menu.
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O menu não existe.
 
 ## Exemplos
 
@@ -40,7 +42,7 @@ AddMenuItem(gTestMenu, 1, "Row2 Item1");
 :::warning
 
 - Trava ao passar por um menu inválido ID. (Corrigido em open.mp)
-- Observe que você pode adicionar apenas 12 itens com [AddMenuItem](AddMenuItem). O 13º objeto de um menu substituiria o cabeçalho da coluna que está corretamente configurada com esta função.
+- Observe que você pode adicionar apenas 12 itens com [AddMenuItem](AddMenuItem). No SA-MP, o 13º objeto de um menu substituiria o cabeçalho da coluna que está corretamente configurada com esta função (o open.mp recusa um 13º item).
 
 :::
 

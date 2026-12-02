@@ -19,6 +19,12 @@ Força um valor a estar dentro de um intervalo.
 
 **value**, se estiver no intervalo min–max, **min**, se value for menor que min ou **max**, se value for maior que max.
 
+:::warning
+
+`min` maior que `max` é um erro em tempo de execução.
+
+:::
+
 ## Exemplos
 
 ```pawn

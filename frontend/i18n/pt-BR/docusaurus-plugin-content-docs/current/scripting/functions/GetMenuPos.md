@@ -20,7 +20,9 @@ Obtenha a posição x/y da tela do menu.
 
 ## Retornos
 
-Esta função sempre retorna true.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O menu não existe.
 
 ## Exemplos
 

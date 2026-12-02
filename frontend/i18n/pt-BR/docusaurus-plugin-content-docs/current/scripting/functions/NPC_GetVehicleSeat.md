@@ -20,6 +20,8 @@ Obtém o assento ID de um NPC em um veículo.
 
 Retorna o assento ID ou -1 se não estiver em um veículo.
 
+**0** se o NPC for inválido (0 também é o assento do motorista: verifique [NPC_IsValid](NPC_IsValid) primeiro).
+
 ## Exemplos
 
 ```pawn

@@ -20,6 +20,8 @@ Obtém o modelo ID de uma picape.
 
 Retorna o modelo ID do captador.
 
+**0** se a picape não existir.
+
 ## Exemplos
 
 ```pawn

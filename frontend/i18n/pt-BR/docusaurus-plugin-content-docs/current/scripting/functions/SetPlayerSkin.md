@@ -20,7 +20,7 @@ Defina a skin de um jogador. A pele de um jogador é o modelo de seu personagem.
 
 **false** - Falha na execução da função. Isso significa que o jogador especificado não existe.
 
-Observe que o 'sucesso' é relatado mesmo quando o skin ID é inválido (não 0-311 ou 74), mas o skin será definido como ID 0 (CJ).
+O sucesso é relatado mesmo quando o skin ID é inválido (não 0-311). O ID é armazenado como foi passado: [GetPlayerSkin](GetPlayerSkin) o retorna.
 
 ## Exemplos
 

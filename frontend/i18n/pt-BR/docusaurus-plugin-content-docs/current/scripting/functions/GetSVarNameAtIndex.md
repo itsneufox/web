@@ -17,7 +17,7 @@ Recupera o nome de uma sVar pelo índice.
 
 ## Retorno
 
-Esta função não retorna valores específicos.
+O comprimento do nome da sVar.
 
 ## Funções Relacionadas
 

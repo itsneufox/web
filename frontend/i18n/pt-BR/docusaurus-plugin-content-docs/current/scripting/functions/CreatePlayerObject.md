@@ -46,6 +46,14 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
+## Bom saber
+
+:::note
+
+Objetos de jogador e objetos globais ([CreateObject](CreateObject)) compartilham o mesmo conjunto de IDs `MAX_OBJECTS`: um objeto de jogador nunca recebe um ID usado por um objeto global, e quando o conjunto está cheio de objetos globais, esta função retorna `INVALID_OBJECT_ID`.
+
+:::
+
 ## Funções Relacionadas
 
 - [DestroyPlayerObject](DestroyPlayerObject): Destrói um objeto de jogador.

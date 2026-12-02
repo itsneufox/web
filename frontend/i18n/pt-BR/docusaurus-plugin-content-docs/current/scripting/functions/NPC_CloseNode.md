@@ -18,7 +18,7 @@ Fecha um nó NPC, tornando-o indisponível para uso por NPCs.
 
 ## Retornos
 
-Retorna `true` se a operação foi bem-sucedida, caso contrário, `false`.
+Retorna `true`, mesmo para um ID de nó inválido.
 
 ## Exemplos
 

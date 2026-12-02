@@ -18,7 +18,7 @@ Obtém o índice do ponto do caminho atual para o qual um NPC está se movendo.
 
 ## Retornos
 
-Retorna o índice do ponto do caminho atual para o qual NPC está se movendo.
+Retorna o índice do ponto do caminho atual para o qual NPC está se movendo, ou **0** se o NPC não estiver seguindo um caminho ou for inválido.
 
 ## Exemplos
 
@@ -86,7 +86,7 @@ public CheckPathProgress(playerid)
 ```
 ## Bom saber
 
-- Retorna -1 se NPC não estiver seguindo um caminho
+- Retorna 0 se NPC não estiver seguindo um caminho, que também é o índice do primeiro ponto
 - Isso indica o ponto em que NPC está se movendo atualmente
 
 ## Funções Relacionadas

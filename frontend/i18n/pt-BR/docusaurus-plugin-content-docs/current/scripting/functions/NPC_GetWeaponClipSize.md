@@ -19,7 +19,7 @@ Obtém a configuração de tamanho do clipe para uma arma NPC.
 
 ## Retornos
 
-Retorna o tamanho do clipe da arma ou -1 em caso de erro.
+Retorna o tamanho do clipe da arma ou **0** em caso de erro.
 
 ## Exemplos
 

@@ -18,6 +18,8 @@ Obtenha o [ping](https://en.wikipedia.org/wiki/Ping_(networking_utility)) de um 
 
 O ping atual do jogador (expresso em milissegundos).
 
+**-1** se o jogador não existir.
+
 ## Exemplos
 
 ```pawn

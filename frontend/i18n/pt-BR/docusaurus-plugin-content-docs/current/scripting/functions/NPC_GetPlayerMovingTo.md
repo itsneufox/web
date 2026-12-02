@@ -20,6 +20,8 @@ Obtém o ID do jogador para o qual um NPC está se movendo no momento.
 
 Retorna o ID do jogador que está sendo movido ou `INVALID_PLAYER_ID` se não estiver se movendo em direção a ninguém.
 
+**0** se o NPC for inválido (0 também é um ID de jogador válido: verifique [NPC_IsValid](NPC_IsValid) primeiro).
+
 ## Exemplos
 
 ```pawn

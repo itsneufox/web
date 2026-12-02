@@ -16,7 +16,9 @@ Anexa um veículo a outro veículo como reboque.
 
 ## Retorno
 
-Esta função sempre retorna **true**, mesmo que nenhum dos IDs de veículo passados seja válido.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. Um dos veículos não existe.
 
 ## Exemplos
 

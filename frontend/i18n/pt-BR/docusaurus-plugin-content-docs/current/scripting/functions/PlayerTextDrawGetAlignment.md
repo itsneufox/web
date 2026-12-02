@@ -21,6 +21,8 @@ Obtém o alinhamento do texto de um player-textdraw.
 
 Retorna o alinhamento do texto player-textdraw.
 
+Um player-textdraw novo retorna **0** até que [PlayerTextDrawAlignment](PlayerTextDrawAlignment) seja chamado. **0** também é retornado se o player-textdraw não existir.
+
 ## Exemplos
 
 ```pawn

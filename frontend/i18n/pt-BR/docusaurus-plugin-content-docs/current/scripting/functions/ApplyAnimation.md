@@ -24,7 +24,9 @@ Aplica uma animação a um jogador.
 
 ## Retorno
 
-Esta função sempre retorna **1**, mesmo que o player especificado não exista, ou qualquer um dos parâmetros seja inválido (por exemplo, biblioteca inválida).
+**1** - A função foi executada com sucesso, mesmo que qualquer um dos parâmetros seja inválido (por exemplo, biblioteca inválida).
+
+**0** - Falha na execução da função. Isso significa que o jogador especificado não existe.
 
 ## Exemplos
 

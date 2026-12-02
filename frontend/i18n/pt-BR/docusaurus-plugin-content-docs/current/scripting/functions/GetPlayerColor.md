@@ -16,7 +16,7 @@ Obtém a cor do nome do jogador e do marcador de radar. Só funciona após [SetP
 
 ## Retornos
 
-A cor do jogador. 0 se nenhuma cor estiver definida ou o jogador não estiver conectado.
+A cor do jogador. Se nenhuma cor foi definida, a cor padrão do jogador ([GetDefaultPlayerColour](GetDefaultPlayerColour)). 0 se o jogador não estiver conectado.
 
 ## Exemplos
 
@@ -28,14 +28,6 @@ format(output, sizeof(output), "You can also use the player's color for {%06x}co
 SendClientMessage(playerid, -1, output);
 // irá exibir uma mensagem em branco, com incorporação de cores na cor do jogador
 ```
-## Bom saber
-
-:::warning
-
-GetPlayerColor não retornará nada (0), a menos que [SetPlayerColor](SetPlayerColor) tenha sido usado primeiro. Clique em [HERE](../../tutorials/colorfix) para obter uma correção.
-
-:::
-
 ## Funções Relacionadas
 
 - [SetPlayerColor](SetPlayerColor): Defina a cor de um jogador.

@@ -20,6 +20,8 @@ Obtém o mundo virtual ID de uma picape.
 
 Retorna o mundo virtual ID do captador.
 
+**0** se a picape não existir. 0 também é um mundo virtual válido: verifique [IsValidPickup](IsValidPickup) primeiro.
+
 ## Exemplos
 
 ```pawn

@@ -15,7 +15,9 @@ Bane um jogador que está atualmente online no servidor. Ele não poderá mais e
 
 ## Retorno
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador especificado não existe.
 
 ## Exemplos
 

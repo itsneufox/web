@@ -20,7 +20,7 @@ Defina uma variável de jogador inteira.
 
 **true** - A função foi executada com sucesso.
 
-**false** - Falha na execução da função. O jogador especificado não está conectado ou o nome da variável é nulo ou tem mais de 40 caracteres.
+**false** - Falha na execução da função. O jogador especificado não está conectado ou o nome da variável está vazio.
 
 ## Exemplos
 

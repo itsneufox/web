@@ -20,7 +20,7 @@ Obtém o valor de uma variável de servidor de string.
 
 ## Retornos
 
-O comprimento da string.
+O comprimento da string. Este é o comprimento total, mesmo quando `output` é pequeno demais e o texto foi cortado para caber.
 
 ## Exemplos
 

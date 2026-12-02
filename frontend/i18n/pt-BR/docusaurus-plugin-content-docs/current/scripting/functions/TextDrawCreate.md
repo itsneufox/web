@@ -23,6 +23,8 @@ O ID do textdraw criado.
 
 Textdraw IDs começa em **0**.
 
+`INVALID_TEXT_DRAW` se o textdraw não puder ser criado (o conjunto está cheio).
+
 ## Exemplos
 
 ```pawn

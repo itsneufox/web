@@ -27,6 +27,8 @@ Coloque um ícone/marcador no mapa de um jogador. Pode ser usado para marcar loc
 
 **false** - Falha na execução da função. O jogador não está conectado.
 
+Um ícone ID fora de 0-99 ainda retorna **true**.
+
 ## Exemplos
 
 ```pawn

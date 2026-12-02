@@ -16,7 +16,9 @@ Pare uma Gangzone de piscar para um jogador.
 
 ## Retorno
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso, mesmo que a gangzone não estivesse piscando.
+
+**false** - Falha na execução da função. O jogador não está conectado ou a gangzone não existe.
 
 ## Exemplos
 

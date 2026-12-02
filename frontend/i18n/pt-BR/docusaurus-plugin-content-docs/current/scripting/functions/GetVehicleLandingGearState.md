@@ -17,6 +17,10 @@ Obtém o [estado do trem de pouso](../resources/landinggearstate) atual do veíc
 | --------- | ---------------- |
 | vehicleid | O ID do veículo. |
 
+## Retornos
+
+O [estado do trem de pouso](../resources/landinggearstate) do veículo. **LANDING_GEAR_STATE_UP** se o veículo nunca teve um motorista.
+
 ## Exemplos
 
 ```pawn

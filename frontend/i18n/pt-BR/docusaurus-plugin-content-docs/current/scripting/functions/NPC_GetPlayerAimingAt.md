@@ -20,6 +20,8 @@ Obtém o ID do jogador que um NPC está visando atualmente.
 
 Retorna o ID do jogador alvo, ou `INVALID_PLAYER_ID` se não estiver mirando em ninguém.
 
+**0** se o NPC for inválido (0 também é um ID de jogador válido: verifique [NPC_IsValid](NPC_IsValid) primeiro).
+
 ## Exemplos
 
 ```pawn

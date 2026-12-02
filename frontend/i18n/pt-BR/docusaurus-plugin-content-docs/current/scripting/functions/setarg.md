@@ -19,6 +19,12 @@ Define um argumento que foi passado para uma função.
 
 **1** em caso de sucesso e **0** se o argumento ou o índice forem inválidos.
 
+:::warning
+
+O número do argumento não é verificado em relação a [numargs](numargs): `arg` além do último argumento escreve onde quer que esse slot da pilha aponte. Apenas um endereço fora dos dados do script é recusado.
+
+:::
+
 ## Funções Relacionadas
 
 - [getarg](getarg): Recupera um argumento de uma lista de argumentos variáveis.

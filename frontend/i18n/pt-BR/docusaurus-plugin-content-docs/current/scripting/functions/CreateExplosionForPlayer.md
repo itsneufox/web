@@ -20,7 +20,9 @@ Cria uma explosão que é visível apenas para um único jogador. Isso pode ser 
 
 ## Retorno
 
-Esta função sempre retorna **true**, mesmo se a função falhar ao executar (jogador não existe, raio inválido, ou tipo de explosão inválido).
+**true** - A função foi executada com sucesso, mesmo que o raio ou o tipo de explosão seja inválido.
+
+**false** - Falha na execução da função. Isso significa que o jogador especificado não existe.
 
 ## Exemplos
 

@@ -149,7 +149,7 @@ public OnGameModeExit()
 
 :::warning
 
-Usar um handle inválido diferente de zero irá crashar o seu servidor! Obtenha um handle de conexão de banco de dados válido usando [DB_ExecuteQuery](DB_ExecuteQuery).
+Usar um handle inválido diferente de zero irá crashar o seu servidor! (Corrigido em open.mp) Obtenha um handle de conexão de banco de dados válido usando [DB_ExecuteQuery](DB_ExecuteQuery).
 
 :::
 

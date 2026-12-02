@@ -16,7 +16,9 @@ Bane um jogador com um motivo específico.
 
 ## Retorno
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador especificado não existe.
 
 ## Exemplos
 

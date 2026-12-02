@@ -18,7 +18,7 @@ Remove um NPC do veículo atual.
 
 ## Retornos
 
-Retorna `true` se NPC foi removido do veículo, caso contrário, `false`.
+Retorna `true` se a operação foi bem-sucedida (também quando o NPC está a pé), `false` se o NPC for inválido.
 
 ## Exemplos
 
@@ -46,7 +46,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - NPC aparecerá instantaneamente fora do veículo sem animação de saída
 - Use NPC_ExitVehicle para saída animada
-- Retorna false se NPC não estiver em um veículo
 - A posição NPC será definida perto do veículo
 
 ## Funções Relacionadas

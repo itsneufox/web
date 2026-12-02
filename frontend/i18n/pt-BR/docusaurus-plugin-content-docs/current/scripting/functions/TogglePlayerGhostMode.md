@@ -20,7 +20,9 @@ O modo fantasma desativa a colisão entre modelos de jogadores.
 
 ## Retornos
 
-Esta função sempre retorna true.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. Isso significa que o jogador especificado não existe.
 
 ## Exemplos
 

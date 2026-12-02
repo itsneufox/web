@@ -18,7 +18,7 @@ Impede que um NPC reproduza seu nó atual.
 
 ## Retornos
 
-Retorna `true` se NPC foi interrompido com sucesso, caso contrário, `false`.
+Retorna `true` se a operação foi bem-sucedida (também quando o NPC não está reproduzindo um nó), `false` se o NPC for inválido.
 
 ## Exemplos
 
@@ -45,7 +45,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## Bom saber
 
 - O NPC irá parar em sua posição atual no nó
-- Se NPC não estiver reproduzindo um nó, esta função retorna `false`
 - O nó permanece aberto e pode ser usado por outro NPCs
 - Use `NPC_IsPlayingNode` para verificar se um NPC está reproduzindo um nó
 

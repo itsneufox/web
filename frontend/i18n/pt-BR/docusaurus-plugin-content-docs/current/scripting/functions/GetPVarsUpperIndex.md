@@ -1,14 +1,14 @@
 ---
 title: GetPVarsUpperIndex
 sidebar_label: GetPVarsUpperIndex
-description: "Cada PVar (variável do jogador) possui seu próprio número de identificação exclusivo para pesquisa, esta função retorna o conjunto ID mais alto para um jogador."
+description: "Obtém o número de PVars (variáveis do jogador) definidas para um jogador."
 tags: ["player variable", "pvar"]
 ---
 
 
 ## Descrição
 
-Cada PVar (variável do jogador) possui seu próprio número de identificação exclusivo para pesquisa, esta função retorna o conjunto ID mais alto para um jogador.
+Obtém o número de PVars (variáveis do jogador) definidas para um jogador. Os índices válidos para [GetPVarNameAtIndex](GetPVarNameAtIndex) são de 0 até este número - 1.
 
 | Nome     | Descrição                                          |
 | -------- | -------------------------------------------------- |
@@ -16,34 +16,21 @@ Cada PVar (variável do jogador) possui seu próprio número de identificação 
 
 ## Retornos
 
-O conjunto mais alto PVar ID.
+O número de PVars definidas para o jogador.
 
 ## Exemplos
 
 ```pawn
-// Armazene o índice superior na variável 'PVarUpperIndex' + 1
-new PVarUpperIndex = GetPVarsUpperIndex(playerid) + 1;
-
-// Esta variável pVarCount armazenará quantos pVars um jogador definiu enquanto os contamos.
-new pVarCount;
-
+new PVarUpperIndex = GetPVarsUpperIndex(playerid);
 new pVarName[128];
 
-for (new i = 0; i != PVarUpperIndex; i++) // Percorra todos os IDs pVar no índice superior
+for (new i = 0; i < PVarUpperIndex; i++) // Os índices válidos são de 0 a PVarUpperIndex - 1
 {
-    // Primeiramente, precisamos obter o nome do PVar
     GetPVarNameAtIndex(playerid, i, pVarName, sizeof(pVarName));
-
-    // Se var estiver definido (tipo diferente de 0), aumente pVarCount.
-    if (GetPVarType(playerid, pVarName) != 0)
-    {
-        pVarCount++;
-    }
+    SendClientMessage(playerid, -1, pVarName);
 }
 
-new szString[128];
-format(szString, sizeof(szString), "You have %i player-variables set. Upper index (highest ID): %i.", pVarCount, PVarUpperIndex - 1);
-SendClientMessage(playerid, -1, szString);
+SendClientMessage(playerid, -1, "You have %i player-variables set.", PVarUpperIndex);
 ```
 ## Funções Relacionadas
 

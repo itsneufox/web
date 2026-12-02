@@ -5,6 +5,12 @@ description: A função é usada para abrir uma conexão com um arquivo de banco
 tags: ["sqlite"]
 ---
 
+:::warning
+
+Esta função está obsoleta. Consulte [DB_Open](DB_Open_Modern).
+
+:::
+
 ## Descrição
 
 A função é usada para abrir uma conexão com um arquivo de banco de dados SQLite, que está dentro da pasta `../scriptfiles`.
@@ -16,6 +22,8 @@ A função é usada para abrir uma conexão com um arquivo de banco de dados SQL
 ## Retorno
 
 Retorna o índice (**começando em 1**) da conexão com o banco de dados.
+
+**0** se o banco de dados não puder ser aberto (por exemplo, com `SQLITE_OPEN_READONLY` em um arquivo que não existe).
 
 ## Exemplos
 

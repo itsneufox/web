@@ -16,7 +16,9 @@ Limpa todas as animações para o jogador especificado (também cancela todas as
 
 ## Retorno
 
-Esta função sempre retorna **true**, mesmo quando o jogador especificado não está conectado.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. Isso significa que o jogador especificado não está conectado.
 
 ## Exemplos
 

@@ -16,7 +16,9 @@ Altere o paintjob de um veículo (para cores normais, consulte [ChangeVehicleCol
 
 ## Retorno
 
-Esta função sempre retorna **1** (sucesso), mesmo que o veículo não exista.
+**1** - A função foi executada com sucesso.
+
+**0** - Falha na execução da função. O veículo não existe.
 
 :::warning
 

@@ -18,7 +18,7 @@ Obtenha o valor da string de uma variável de console.
 
 ## Retornos
 
-O comprimento da string retornada.
+O comprimento do valor, mesmo que `buffer` seja pequeno demais para todo ele.
 
 0 se a variável de console especificada não for uma string ou não existir.
 

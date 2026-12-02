@@ -17,7 +17,9 @@ Exibe o cursor e permite que o jogador selecione um textdraw
 
 ## Retornos
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador não está conectado.
 
 ## Exemplos
 

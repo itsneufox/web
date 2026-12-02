@@ -19,7 +19,7 @@ Obtém todos os NPC IDs e os armazena em uma matriz.
 
 ## Retornos
 
-Retorna o número de NPCs encontrado.
+Retorna o número de NPCs armazenados na matriz.
 
 ## Exemplos
 
@@ -44,7 +44,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - A matriz deve ser grande o suficiente para conter todos os NPC IDs.
 - Somente NPCs válidos estão incluídos na matriz.
-- A função retorna o número real de NPCs encontrados.
 
 :::
 

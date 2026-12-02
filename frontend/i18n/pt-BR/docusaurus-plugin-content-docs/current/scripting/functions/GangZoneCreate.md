@@ -51,7 +51,7 @@ Esta função apenas CRIA a gangzone, você deve usar [GangZoneShowForPlayer](Ga
 :::warning
 
 - Existe um limite de 1024 gangzones.
-- Colocar parâmetros na ordem errada resulta em glitches.
+- Colocar parâmetros na ordem errada resulta em glitches no SA-MP. O open.mp ordena os cantos, então `minX`/`maxX` e `minY`/`maxY` podem ser trocados.
 
 :::
 

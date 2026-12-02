@@ -20,7 +20,9 @@ Define o mundo virtual ID de um player-pickup.
 
 ## Retornos
 
-Esta função sempre retorna **true**.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. O jogador ou o player-pickup não existe.
 
 ## Exemplos
 

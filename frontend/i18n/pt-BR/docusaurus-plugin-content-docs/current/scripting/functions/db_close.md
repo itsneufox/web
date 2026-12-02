@@ -5,6 +5,12 @@ description: Fecha uma conexão de banco de dados SQLite que foi aberta com `db_
 tags: ["sqlite"]
 ---
 
+:::warning
+
+Esta função está obsoleta. Consulte [DB_Close](DB_Close_Modern).
+
+:::
+
 ## Descrição
 
 Fecha uma conexão de banco de dados SQLite que foi aberta com [db_open](db_open).
@@ -63,7 +69,7 @@ public OnGameModeExit()
 
 :::warning
 
-Usar um **identificador inválido** diferente de zero irá travar seu servidor! Obtenha um identificador de conexão de banco de dados válido usando [db_open](db_open).
+Usar um **identificador inválido** diferente de zero irá travar seu servidor! (Corrigido em open.mp) Obtenha um identificador de conexão de banco de dados válido usando [db_open](db_open).
 
 :::
 

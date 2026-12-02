@@ -15,7 +15,9 @@ Esconde uma gangzone de todos os jogadores.
 
 ## Retorno
 
-Esta função não retorna nenhum valor específico.
+**true** - A função foi executada com sucesso.
+
+**false** - Falha na execução da função. A gangzone especificada não existe.
 
 ## Exemplos
 

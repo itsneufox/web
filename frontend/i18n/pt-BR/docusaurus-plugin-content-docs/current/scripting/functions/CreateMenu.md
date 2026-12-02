@@ -21,7 +21,7 @@ Cria um menu.
 
 ## Retorno
 
-O ID do novo menu ou **-1** em caso de falha.
+O ID do novo menu ou **-1** em caso de falha (o limite de menus foi atingido, ou `columns` é maior que 2).
 
 ## Exemplos
 
@@ -47,7 +47,7 @@ public OnGameModeInit()
 
 :::warning
 
-Há um limite de 12 itens por menu, e um limite de 128 menus no total.
+Há um limite de 12 itens por menu, e um limite de 128 menus no total. No open.mp o limite é de 127 menus (IDs 1-127, o ID de menu 0 nunca é usado).
 
 :::
 

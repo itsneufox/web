@@ -18,7 +18,7 @@ Obtém o tipo de um nó NPC.
 
 ## Retornos
 
-Retorna o tipo de nó ID ou -1 se o nó for inválido.
+Retorna o tipo de nó ID ou **0** se o nó for inválido.
 
 ## Exemplos
 
@@ -42,7 +42,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ```
 ## Bom saber
 
-- Retorna -1 se o nó for inválido ou não estiver aberto
+- Retorna 0 se o nó for inválido ou não estiver aberto
 - Diferentes tipos de nós são projetados para diferentes tipos de movimento
 - Os nós de pedestres são para caminhar NPCs
 - Os nós do veículo são para dirigir NPCs
