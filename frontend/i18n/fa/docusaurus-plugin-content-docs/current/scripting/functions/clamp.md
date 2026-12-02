@@ -19,6 +19,12 @@ tags: ["core"]
 
 **value**، اگر در محدوده min–max باشد، **min**، اگر value کمتر از min باشد یا **max**، اگر value بیشتر از max باشد.
 
+:::warning
+
+`min` بزرگتر از `max` یک خطای runtime است.
+
+:::
+
 ## مثال‌ها
 
 ```pawn

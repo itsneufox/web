@@ -21,7 +21,9 @@ tags: ["pickup"]
 
 ## مقادیر بازگشتی
 
-این function همیشه **true** بر می‌گردونه.
+**true** - function با موفقیت اجرا شد.
+
+**false** - function اجرا نشد. pickup وجود نداره.
 
 ## مثال‌ها
 

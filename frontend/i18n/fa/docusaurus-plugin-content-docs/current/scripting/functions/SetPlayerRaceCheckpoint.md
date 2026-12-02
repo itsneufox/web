@@ -25,7 +25,7 @@ tags: ["player", "checkpoint", "racecheckpoint"]
 
 **true** - تابع با موفقیت اجرا شد.
 
-**false** - تابع نتونست اجرا بشه. یعنی پلیر مشخص شده وجود نداره.
+**false** - تابع نتونست اجرا بشه. پلیر مشخص شده وجود نداره، یا type یه [نوع race checkpoint](../resources/race-checkpoint-types) معتبر (0-8) نیست.
 
 ## مثال‌ها
 

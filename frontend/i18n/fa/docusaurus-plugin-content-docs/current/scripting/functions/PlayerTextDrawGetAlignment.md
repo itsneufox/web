@@ -20,6 +20,8 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 تراز متن player-textdraw رو برمی‌گردونه.
 
+یه player-textdraw جدید تا وقتی [PlayerTextDrawAlignment](PlayerTextDrawAlignment) صدا زده نشه **0** برمی‌گردونه. اگه player-textdraw وجود نداشته باشه هم **0** برگردونده می‌شه.
+
 ## مثال‌ها
 
 ```pawn

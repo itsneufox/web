@@ -21,6 +21,8 @@ tags: ["pickup"]
 
 شناسه virtual world pickup رو برمی‌گردونه.
 
+**0** اگه pickup وجود نداشته باشه. 0 همچنین یه virtual world معتبره: اول با [IsValidPickup](IsValidPickup) چک کن.
+
 ## مثال‌ها
 
 </div>

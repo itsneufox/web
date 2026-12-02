@@ -149,7 +149,7 @@ public OnGameModeExit()
 
 :::warning
 
-استفاده از یک handle نامعتبر غیر از صفر سرور شما رو کرش می‌کنه! یک handle اتصال پایگاه داده معتبر رو با استفاده از [DB_ExecuteQuery](DB_ExecuteQuery) دریافت کنید.
+استفاده از یک handle نامعتبر غیر از صفر سرور شما رو کرش می‌کنه! (در open.mp رفع شده) یک handle اتصال پایگاه داده معتبر رو با استفاده از [DB_ExecuteQuery](DB_ExecuteQuery) دریافت کنید.
 
 :::
 

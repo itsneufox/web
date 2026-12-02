@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, text[])
 
 :::note
 
-همیشه فضای داخلی 0 را برای NPCها برمی‌گرداند.
+برای NPCها، این تابع فضای داخلی تنظیم شده با [NPC_SetInterior](NPC_SetInterior) را برمی‌گرداند.
 
 :::
 

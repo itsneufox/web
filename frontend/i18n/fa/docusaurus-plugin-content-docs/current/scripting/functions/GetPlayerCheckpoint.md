@@ -21,7 +21,9 @@ tags: ["player", "checkpoint"]
 
 ## مقدار بازگشتی
 
-این تابع هیچ مقدار خاصی برنمی‌گرداند.
+**true** - تابع با موفقیت اجرا شد.
+
+**false** - تابع اجرا نشد. بازیکن متصل نیست.
 
 ## مثال‌ها
 
@@ -35,6 +37,14 @@ new Float:centreX,
 
 GetPlayerCheckpoint(playerid, centreX, centreY, centreZ, radius);
 ```
+
+## خوب است بدانید
+
+:::tip
+
+بعد از [DisablePlayerCheckpoint](DisablePlayerCheckpoint)، این تابع همچنان آخرین چک‌پوینتی که تنظیم شده بود را می‌دهد. از [IsPlayerCheckpointActive](IsPlayerCheckpointActive) برای بررسی اینکه آیا چک‌پوینتی نمایش داده می‌شود استفاده کنید.
+
+:::
 
 ## تابع‌های مرتبط
 

@@ -20,7 +20,9 @@ tags: ["player", "3dtextlabel"]
 
 ## مقادیر برگشتی
 
-شناسه virtual world 3D text label بازیکن رو برمی‌گردونه.
+virtual world بازیکن رو برمی‌گردونه (هشدار پایین رو ببین).
+
+**0** اگه 3D text label بازیکن وجود نداشته باشه.
 
 ## مثال‌ها
 

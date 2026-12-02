@@ -52,6 +52,15 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
+## خوب است بدانید
+
+:::warning
+
+- این تابع بدون فراخوانی [UsePlayerGangZoneCheck](UsePlayerGangZoneCheck) در ابتدا نمی‌تونه استفاده بشه.
+- فقط zoneهایی که به بازیکن نشون داده شدن ([PlayerGangZoneShow](PlayerGangZoneShow)) بررسی می‌شن: برای یه zone مخفی این تابع **false** برمی‌گردونه حتی وقتی بازیکن داخلش هست.
+
+:::
+
 ## توابع مرتبط
 
 - [CreatePlayerGangZone](CreatePlayerGangZone): ساخت player gangzone.

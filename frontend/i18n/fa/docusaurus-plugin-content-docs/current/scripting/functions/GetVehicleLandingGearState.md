@@ -17,6 +17,10 @@ tags: ["vehicle"]
 | --------- | --------------- |
 | vehicleid | ID وسیله نقلیه. |
 
+## مقادیر برگشتی
+
+[وضعیت landing gear](../resources/landinggearstate) وسیله نقلیه. **LANDING_GEAR_STATE_UP** اگه وسیله نقلیه هیچ‌وقت راننده نداشته.
+
 ## مثال‌ها
 
 ```pawn

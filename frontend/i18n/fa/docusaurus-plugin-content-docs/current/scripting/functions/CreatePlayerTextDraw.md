@@ -19,7 +19,9 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## مقادیر بازگشتی
 
-ID textdraw ایجاد شده
+ID textdraw ایجاد شده.
+
+`INVALID_PLAYER_TEXT_DRAW` اگر مجموعه textdrawهای بازیکن پر باشد.
 
 ## مثال‌ها
 

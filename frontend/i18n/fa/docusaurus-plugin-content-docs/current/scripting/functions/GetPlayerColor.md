@@ -15,7 +15,7 @@ tags: ["player"]
 
 ## مقدار بازگشتی
 
-رنگ بازیکن. اگر رنگی تنظیم نشده یا بازیکن متصل نباشد، 0 برمی‌گرداند.
+رنگ بازیکن. اگر رنگی تنظیم نشده باشد، رنگ پیش‌فرض بازیکن ([GetDefaultPlayerColour](GetDefaultPlayerColour)). اگر بازیکن متصل نباشد، 0 برمی‌گرداند.
 
 ## مثال‌ها
 
@@ -27,14 +27,6 @@ format(output, sizeof(output), "You can also use the player's color for {%06x}co
 SendClientMessage(playerid, -1, output);
 // will output the message in white, with ''color embedding'' in the player's color
 ```
-
-## خوب است بدانید
-
-:::warning
-
-GetPlayerColor چیزی برنمی‌گرداند (0) مگر اینکه قبلاً [SetPlayerColor](SetPlayerColor) استفاده شده باشد. برای حل این مشکل [اینجا](../../tutorials/colorfix) کلیک کنید.
-
-:::
 
 ## تابع‌های مرتبط
 

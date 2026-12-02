@@ -20,6 +20,8 @@ tags: ["player", "pickup", "playerpickup"]
 
 ID دنیای مجازی player-pickup را برمی‌گرداند.
 
+**0** اگر بازیکن یا player-pickup وجود نداشته باشد. 0 همچنین یک دنیای مجازی معتبر است: ابتدا با [IsValidPlayerPickup](IsValidPlayerPickup) بررسی کنید.
+
 ## مثال‌ها
 
 ```pawn

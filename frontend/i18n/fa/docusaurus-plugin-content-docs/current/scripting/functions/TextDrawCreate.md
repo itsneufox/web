@@ -22,6 +22,8 @@ tags: ["textdraw"]
 
 شناسه‌های Textdraw از **0** شروع می‌شوند.
 
+`INVALID_TEXT_DRAW` اگر textdraw ایجاد نشود (مجموعه پر باشد).
+
 ## مثال‌ها
 
 ```pawn

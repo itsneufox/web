@@ -1,42 +1,31 @@
 ---
 title: GetSVarsUpperIndex
 sidebar_label: GetSVarsUpperIndex
-description: هر SVar (متغیر سرور) یه شناسه منحصر به فرد برای lookup داره، این تابع بالاترین ID رو برمی‌گردونه.
+description: تعداد SVarهای (متغیرهای سرور) تنظیم شده رو می‌گیره.
 tags: ["server variable", "svar"]
 ---
 
 ## توضیحات
 
-هر SVar (متغیر سرور) یه شناسه منحصر به فرد برای lookup داره، این تابع بالاترین ID رو برمی‌گردونه.
+تعداد SVarهای (متغیرهای سرور) تنظیم شده رو می‌گیره. indexهای معتبر برای [GetSVarNameAtIndex](GetSVarNameAtIndex) از 0 تا این عدد - 1 هستن.
 
 ## مقادیر برگشتی
 
-بالاترین ID تنظیم شده SVar.
+تعداد SVarهای تنظیم شده.
 
 ## مثال‌ها
 
 ```pawn
-// Store the upper index in the variable 'SVarUpperIndex' + 1
-new sVarUpperIndex = GetSVarsUpperIndex() + 1;
-
-// This sVarCount variable will store how many sVars are set as we count them.
-new sVarCount;
-
+new sVarUpperIndex = GetSVarsUpperIndex();
 new sVarName[128];
 
-for (new i = 0; i != sVarUpperIndex; i++) // Loop through all sVar IDs under the upper index
+for (new i = 0; i < sVarUpperIndex; i++) // Valid indexes are 0 to sVarUpperIndex - 1
 {
-    // At first, we need to get SVar name
     GetSVarNameAtIndex(i, sVarName, sizeof(sVarName));
-
-    // If the var is set (type not 0), increment sVarCount.
-    if (GetSVarType(sVarName) != 0)
-    {
-        sVarCount ++;
-    }
+    printf("%i: %s", i, sVarName);
 }
 
-printf("There are %i server-variables set. Upper index (highest ID): %i.", sVarCount, SVarUpperIndex - 1);
+printf("There are %i server-variables set.", sVarUpperIndex);
 ```
 
 ## توابع مرتبط

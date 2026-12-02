@@ -20,6 +20,8 @@ tags: ["player", "pickup", "playerpickup"]
 
 ID مدل player-pickup را برمی‌گرداند.
 
+**0** اگر بازیکن یا player-pickup وجود نداشته باشد.
+
 ## مثال‌ها
 
 ```pawn

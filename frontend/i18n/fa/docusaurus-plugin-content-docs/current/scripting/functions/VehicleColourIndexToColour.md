@@ -18,6 +18,10 @@ tags: ["vehicle"]
 | index        | [رنگ وسیله نقلیه](../resources/vehiclecolorid). |
 | alpha = 0xFF | کانال آلفا.                                     |
 
+## مقادیر بازگشتی
+
+رنگ به صورت RGBA، یا **0** اگر index نامعتبر باشد.
+
 ## مثال‌ها
 
 ```pawn

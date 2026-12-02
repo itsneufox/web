@@ -28,6 +28,8 @@ tags: ["player", "gangzone"]
 
 - این تابع برای open.mp هست، نه SA-MP. برای استفاده با SA-MP، نیاز به پلاگین [YSF](https://github.com/IS4Code/YSF/releases) داری.
 - این تابع بدون فراخوانی [UseGangZoneCheck](UseGangZoneCheck) در ابتدا نمی‌تونه استفاده بشه.
+- فقط zoneهایی که به بازیکن نشون داده شدن ([GangZoneShowForPlayer](GangZoneShowForPlayer) / [GangZoneShowForAll](GangZoneShowForAll)) بررسی می‌شن: برای یه zone مخفی این تابع **false** برمی‌گردونه حتی وقتی بازیکن داخلش هست.
+- بعد از `UseGangZoneCheck(zoneid, false)`، این تابع به جای **false** همون آخرین مقدار رو برمی‌گردونه.
 
 :::
 

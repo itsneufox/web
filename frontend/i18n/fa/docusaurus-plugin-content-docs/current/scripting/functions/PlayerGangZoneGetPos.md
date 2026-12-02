@@ -22,7 +22,9 @@ tags: ["player", "gangzone", "playergangzone"]
 
 ## مقادیر بازگشتی
 
-این function همیشه **true** بر می‌گردونه.
+**true** - function با موفقیت اجرا شد.
+
+**false** - function اجرا نشد. بازیکن متصل نیست یا player gangzone وجود نداره.
 
 ## مثال‌ها
 

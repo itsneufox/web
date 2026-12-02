@@ -19,13 +19,9 @@ tags: ["player", "object", "playerobject"]
 
 ## مقادیر برگشتی
 
-این تابع نوع استفاده اسلات material رو برمی‌گردونه.
+`1` - اسلات استفاده شده، توسط یه material یا یه material text.
 
-`0` - هیچی
-
-`1` - Material
-
-`2` - Text
+`0` - اسلات استفاده نشده، یا آبجکت وجود نداره.
 
 ## مثال‌ها
 
@@ -44,7 +40,7 @@ new playerobjectid = CreatePlayerObject(playerid, 19174, 986.42767, -983.14850, 
 SetPlayerObjectMaterialText(playerid, playerobjectid, "OPEN.MP", 0, OBJECT_MATERIAL_SIZE_256x128, "Arial", 38, true, 0xFF0000FF, 0x00000000, OBJECT_MATERIAL_TEXT_ALIGN_LEFT);
 
 new type = IsPlayerObjectMaterialSlotUsed(playerid, playerobjectid, 0);
-// type = 2
+// type = 1 (a material text slot also gives 1)
 ```
 
 ## توابع مرتبط

@@ -46,6 +46,14 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
+## خوب است بدانید
+
+:::note
+
+اشیاء بازیکن و اشیاء عمومی ([CreateObject](CreateObject)) از یک مجموعه مشترک از IDهای `MAX_OBJECTS` استفاده می‌کنند: یک شیء بازیکن هرگز IDای که توسط یک شیء عمومی استفاده شده را دریافت نمی‌کند، و زمانی که مجموعه از اشیاء عمومی پر باشد، این تابع `INVALID_OBJECT_ID` برمی‌گرداند.
+
+:::
+
 ## توابع مرتبط
 
 - [DestroyPlayerObject](DestroyPlayerObject): حذف شیء بازیکن.
