@@ -18,7 +18,7 @@ Retrieve the name of a player's pVar via the index.
 
 ## Returns
 
-This function does not return any specific values.
+The length of the pVar's name.
 
 ## Related Functions
 

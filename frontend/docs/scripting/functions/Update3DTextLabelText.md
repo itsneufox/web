@@ -18,7 +18,9 @@ Updates a 3D Text Label text and color.
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The 3D text label doesn't exist.
 
 ## Examples
 

@@ -25,7 +25,7 @@ Creates a race checkpoint. When the player enters it, the [OnPlayerEnterRaceChec
 
 **true** - The function executed successfully.
 
-**false** - The function failed to execute. This means the player specified does not exist.
+**false** - The function failed to execute. The player specified does not exist, or the type isn't a valid [race checkpoint type](../resources/race-checkpoint-types) (0-8).
 
 ## Examples
 

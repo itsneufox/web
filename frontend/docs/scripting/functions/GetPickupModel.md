@@ -19,6 +19,8 @@ Gets the model ID of a pickup.
 
 Returns the model ID of the pickup.
 
+**0** if the pickup doesn't exist.
+
 ## Examples
 
 ```pawn

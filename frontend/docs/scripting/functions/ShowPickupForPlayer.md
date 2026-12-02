@@ -18,7 +18,9 @@ Shows a pickup for a specific player.
 
 ## Returns
 
-This function always returns **true**.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The player or the pickup doesn't exist.
 
 ## Examples
 

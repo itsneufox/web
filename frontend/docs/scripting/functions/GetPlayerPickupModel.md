@@ -20,6 +20,8 @@ Gets the model ID of a player-pickup.
 
 Returns the model ID of the player-pickup.
 
+**0** if the player or the player-pickup doesn't exist.
+
 ## Examples
 
 ```pawn

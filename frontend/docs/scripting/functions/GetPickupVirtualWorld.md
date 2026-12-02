@@ -19,6 +19,8 @@ Gets the virtual world ID of a pickup.
 
 Returns the virtual world ID of the pickup.
 
+**0** if the pickup doesn't exist. 0 is also a valid virtual world: check [IsValidPickup](IsValidPickup) first.
+
 ## Examples
 
 ```pawn

@@ -19,7 +19,9 @@ Attaches a 3D Text Label to a specific vehicle.
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The 3D text label or the vehicle doesn't exist.
 
 ## Examples
 

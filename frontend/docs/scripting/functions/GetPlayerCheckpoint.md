@@ -21,7 +21,9 @@ Get the location of the current checkpoint.
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The player isn't connected.
 
 ## Examples
 
@@ -35,6 +37,14 @@ new Float:centreX,
 
 GetPlayerCheckpoint(playerid, centreX, centreY, centreZ, radius);
 ```
+
+## Good to know
+
+:::tip
+
+After [DisablePlayerCheckpoint](DisablePlayerCheckpoint), this function still gives the last checkpoint that was set. Use [IsPlayerCheckpointActive](IsPlayerCheckpointActive) to check if one is shown.
+
+:::
 
 ## Related Functions
 

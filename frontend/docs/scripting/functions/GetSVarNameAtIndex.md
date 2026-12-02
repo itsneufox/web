@@ -17,7 +17,7 @@ Retrieve the name of a sVar via the index.
 
 ## Returns
 
-This function does not return any specific values.
+The length of the sVar's name.
 
 ## Related Functions
 

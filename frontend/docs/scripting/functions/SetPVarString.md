@@ -18,7 +18,9 @@ Saves a string into a player variable.
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The player specified is not connected.
 
 ## Examples
 

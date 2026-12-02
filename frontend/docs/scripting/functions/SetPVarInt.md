@@ -19,7 +19,7 @@ Set an integer player variable.
 
 **true** - The function was executed successfully.
 
-**false** - The function failed to execute. Either the player specified is not connected, or the variable name is null or over 40 characters.
+**false** - The function failed to execute. Either the player specified is not connected, or the variable name is empty.
 
 ## Examples
 

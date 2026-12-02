@@ -21,7 +21,9 @@ Sets the position of a pickup.
 
 ## Returns
 
-This function always returns **true**.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The pickup doesn't exist.
 
 ## Examples
 

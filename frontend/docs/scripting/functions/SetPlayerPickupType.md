@@ -20,7 +20,9 @@ Sets the type of a player-pickup.
 
 ## Returns
 
-This function always returns **true**.
+**true** - The function executed successfully.
+
+**false** - The function failed to execute. The player or the player-pickup doesn't exist.
 
 ## Examples
 

@@ -21,7 +21,7 @@ Set a string server variable.
 
 **true** - The function executed successfully.
 
-**false** - The function failed to execute. The variable name is null or over 40 characters.
+**false** - The function failed to execute. The variable name is empty.
 
 ## Examples
 

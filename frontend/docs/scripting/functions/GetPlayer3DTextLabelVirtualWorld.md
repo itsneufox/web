@@ -18,7 +18,9 @@ Gets the player's 3D text label virtual world id.
 
 ## Returns
 
-Returns the virtual world id of the player's 3D text label.
+Returns the player's virtual world (see the warning below).
+
+**0** if the player's 3D text label doesn't exist.
 
 ## Examples
 
