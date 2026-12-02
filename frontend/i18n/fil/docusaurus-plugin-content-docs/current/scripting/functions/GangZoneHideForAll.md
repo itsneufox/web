@@ -15,7 +15,9 @@ Ang GangZoneHideForAll ay nagtatago ng gangzone mula sa lahat ng mga manlalaro.
 
 ## Returns
 
-Ang function na ito ay hindi nagbabalik ng anumang value.
+**1**: Matagumpay na naisakatuparan ang function.
+
+**0**: Nabigo ang function na isagawa. Ang tinukoy na gangzone ay hindi umiiral.
 
 ## Examples
 

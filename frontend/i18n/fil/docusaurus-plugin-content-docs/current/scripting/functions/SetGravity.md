@@ -9,13 +9,13 @@ tags: ["world", "gravity"]
 
 I-set ang gravity para sa lahat ng player.
 
-| Name          | Description                                              |
-| ------------- | -------------------------------------------------------- |
-| Float:gravity | Ang value ng gravity na i-seset (pagitan ng -50 and 50). |
+| Name          | Description                      |
+| ------------- | -------------------------------- |
+| Float:gravity | Ang value ng gravity na i-seset. |
 
 ## Returns
 
-Ang function na ito ay palaging rereturn ng **1**, kahit na nabigo itong isagawa kung ang gravity ay wala sa mga limitasyon (mas mababa sa -50 o mataas sa +50).
+Ang function na ito ay palaging rereturn ng **1**. Ang mga value na wala sa -50.0 hanggang 50.0 ay ini-seset din.
 
 ## Examples
 

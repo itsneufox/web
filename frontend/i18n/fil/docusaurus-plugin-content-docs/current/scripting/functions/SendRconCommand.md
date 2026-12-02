@@ -15,7 +15,9 @@ Nagpapadala ng command na RCON (Remote Console).
 
 ## Returns
 
-Ang function na ito ay palaging rereturn ng **1**.
+**1**: Matagumpay na naisakatuparan ang function.
+
+**0**: Nabigo ang function na isagawa. Walang laman ang command.
 
 ## Mabuting malaman
 

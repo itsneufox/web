@@ -19,6 +19,12 @@ Magtakda ng argument na naipasa sa isang function.
 
 [edit]
 
+:::warning
+
+Ang numero ng argument ay hindi sinusuri laban sa [numargs](numargs): ang `arg` na lampas sa huling argument ay magsusulat kung saan man tumuturo ang stack slot na iyon. Ang address lamang na nasa labas ng data ng script ang tinatanggihan.
+
+:::
+
 ## Related Functions
 
 - [getarg](getarg): Kumuha ng argument mula sa isang variable na listahan ng argument.

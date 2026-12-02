@@ -15,7 +15,9 @@ I-kick ang isang manlalaro mula sa server. Kakailanganin nilang umalis sa laro a
 
 ## Returns
 
-Ang function na ito ay palaging nagbabalik ng **1**, kahit na ang function ay nabigong isagawa (ang tinukoy ng player ay hindi umiiral).
+**1**: Matagumpay na naisakatuparan ang function.
+
+**0**: Nabigo ang function na isagawa. Ang tinukoy na player ay hindi umiiral.
 
 ## Mabuting malaman
 

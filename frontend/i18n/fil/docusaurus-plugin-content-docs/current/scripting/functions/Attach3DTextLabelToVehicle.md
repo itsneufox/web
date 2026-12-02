@@ -19,7 +19,9 @@ Naglalagay ng 3D Text Label sa isang partikular na sasakyan.
 
 ## Returns
 
-Ang function na ito ay hindi nagbabalik ng anumang value.
+**1**: Matagumpay na naisakatuparan ang function.
+
+**0**: Nabigo ang function na isagawa. Ang 3D text label o ang sasakyan ay hindi umiiral.
 
 ## Examples
 

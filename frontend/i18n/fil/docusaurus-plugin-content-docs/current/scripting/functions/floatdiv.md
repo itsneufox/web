@@ -18,6 +18,8 @@ Hatiin ang isang float sa isa pa. Redundant bilang ang operator ng dibisyon (/) 
 
 Ang quotient ng dalawang binigay na floats.
 
+Ang paghahati sa 0.0 ay nagbibigay ng infinity, na ipinapakita ng [format](format) bilang `0.000000`.
+
 ## Examples
 
 ```pawn

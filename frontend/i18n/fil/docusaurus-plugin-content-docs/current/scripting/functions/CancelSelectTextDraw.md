@@ -15,7 +15,9 @@ Kanselahin ang pagpili ng textdraw gamit ang mouse.
 
 ## Returns
 
-Ang function na ito ay hindi nagbabalik ng anumang value.
+**1**: Matagumpay na naisakatuparan ang function.
+
+**0**: Nabigo ang function na isagawa. Hindi konektado ang player.
 
 ## Examples
 

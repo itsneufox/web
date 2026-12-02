@@ -18,7 +18,7 @@ Nagdaragdag ng 'bahagi' (madalas na tinutukoy bilang 'mod' (pagbabago)) sa isang
 
 **0** - Hindi naidagdag ang component dahil wala ang sasakyan.
 
-**1** - Ang bahagi ay matagumpay na naidagdag sa sasakyan.
+**1** - Matagumpay na naisakatuparan ang function. Ibinabalik din ito para sa component na hindi maaaring magkaroon ang modelo ng sasakyan, at hindi ito idinadagdag (suriin gamit ang [VehicleCanHaveComponent](VehicleCanHaveComponent)).
 
 ## Examples
 

@@ -16,7 +16,9 @@ Change a vehicle's paintjob (for plain colors see ChangeVehicleColor).
 
 ## Returns
 
-Ang function na ito ay palaging nagbabalik ng **1** (tagumpay), kahit na ang sasakyang dumaan ay hindi nilikha.
+**1**: Matagumpay na naisakatuparan ang function.
+
+**0**: Nabigo ang function na isagawa. Ang sasakyan ay hindi umiiral.
 
 :::warning
 

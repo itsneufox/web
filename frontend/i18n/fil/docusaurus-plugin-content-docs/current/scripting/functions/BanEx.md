@@ -16,7 +16,9 @@ Ipagbawal ang isang manlalaro na may dahilan.
 
 ## Returns
 
-Ang function na ito ay hindi nagbabalik ng anumang partikular na halaga.
+**1**: Matagumpay na naisakatuparan ang function.
+
+**0**: Nabigo ang function na isagawa. Ang tinukoy na player ay hindi umiiral.
 
 ## Examples
 

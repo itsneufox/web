@@ -16,7 +16,9 @@ Bina-block ang isang IP address mula sa karagdagang komunikasyon sa server para 
 
 ## Returns
 
-Ang function na ito ay hindi nagbabalik ng anumang value.
+**1**: Matagumpay na naisakatuparan ang function.
+
+**0**: Nabigo ang function na isagawa. Walang laman ang IP address.
 
 ## Examples
 
@@ -36,6 +38,12 @@ public OnRconLoginAttempt(ip[], password[], success)
 :::tip
 
 Maaaring gamitin ang mga wildcard sa function na ito, halimbawa, ang pagharang sa IP `6.9.*.*` ay haharangan ang lahat ng IP kung saan ang unang dalawang octet ay **6** at **9** ayon sa pagkakabanggit. Anumang numero ay maaaring maging kapalit ng isang asterisk.
+
+:::
+
+:::note
+
+Ang naka-block na IP address ay hindi idinadagdag sa ban list: ang [IsBanned](IsBanned) ay mananatiling **false** para dito.
 
 :::
 

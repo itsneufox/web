@@ -24,7 +24,9 @@ Mag-apply ng animation sa isang player.
 
 ## Returns
 
-Ang function na ito ay palaging nagbabalik ng **1**, kahit na ang tinukoy na player ay hindi umiiral, o alinman sa mga parameter ay hindi wasto (hal. di-wastong library).
+**1**: Matagumpay na naisakatuparan ang function, kahit na alinman sa mga parameter ay hindi wasto (hal. di-wastong library).
+
+**0**: Nabigo ang function na isagawa. Nangangahulugan ito na ang tinukoy na player ay hindi umiiral.
 
 ## Examples
 
