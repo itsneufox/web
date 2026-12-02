@@ -19,7 +19,9 @@ tags: ["player", "textdraw", "playertextdraw"]
 
 ## Враћа
 
-ID креираног TextDraw-a
+ID креираног TextDraw-a.
+
+`INVALID_PLAYER_TEXT_DRAW` ако је пул textdraw-ова играча пун.
 
 ## Примери
 
