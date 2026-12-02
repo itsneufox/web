@@ -18,7 +18,7 @@ tags: ["npc"]
 
 ## 返回值
 
-返回找到的 NPC 数量。
+返回存入数组的 NPC 数量。
 
 ## 示例
 
@@ -44,7 +44,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - 数组必须足够大以容纳所有 NPC ID。
 - 只有有效的 NPC 才会包含在数组中。
-- 函数返回实际找到的 NPC 数量。
 
 :::
 

@@ -15,7 +15,7 @@ tags: ["玩家"]
 
 ## 返回值
 
-玩家的颜色值（若未设置颜色或玩家未连接则返回 0）
+玩家的颜色值。若未设置颜色，则返回玩家的默认颜色（[GetDefaultPlayerColour](GetDefaultPlayerColour)）。若玩家未连接则返回 0
 
 ## 示例代码
 
@@ -27,14 +27,6 @@ format(output, sizeof(output), "可通过{%06x}格式代码嵌入玩家颜色！
 SendClientMessage(playerid, -1, output);
 // 消息将以白色显示，其中'嵌入颜色'部分使用玩家颜色
 ```
-
-## 须知
-
-:::warning
-
-若未预先调用 [SetPlayerColor](SetPlayerColor) 设置颜色，此函数将返回 0。点击[此处](../../tutorials/colorfix)查看修复方法
-
-:::
 
 ## 相关函数
 

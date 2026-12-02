@@ -61,7 +61,7 @@ public OnGameModeExit()
 
 :::warning
 
-使用非法的数据库连接句柄将导致服务器崩溃！请始终通过[DB_Open](DB_Open_Modern)获取有效句柄
+使用非法的数据库连接句柄将导致服务器崩溃！（该问题已在 open.mp 中修复）请始终通过[DB_Open](DB_Open_Modern)获取有效句柄
 
 :::
 

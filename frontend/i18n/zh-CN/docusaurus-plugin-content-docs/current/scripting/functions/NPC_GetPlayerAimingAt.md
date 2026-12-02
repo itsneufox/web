@@ -19,6 +19,8 @@ tags: ["npc", "玩家", "瞄准", "武器"]
 
 返回被瞄准的玩家 ID，若未瞄准任何玩家则返回 `INVALID_PLAYER_ID`。
 
+若 NPC 无效，返回 **0**（0 同时也是有效的玩家 ID：请先使用 [NPC_IsValid](NPC_IsValid) 进行检查）。
+
 ## 示例
 
 ```pawn

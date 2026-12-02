@@ -18,13 +18,9 @@ tags: ["物体"]
 
 ## 返回值
 
-返回材质槽位使用类型：
+`1` - 槽位已被使用（材质贴图或文本贴图）
 
-`0` - 未使用
-
-`1` - 材质贴图
-
-`2` - 文本贴图
+`0` - 槽位未被使用，或物体不存在
 
 ## 示例
 
@@ -41,7 +37,7 @@ new type = IsObjectMaterialSlotUsed(objectid, 0); // 返回1
 new objectid = CreateObject(19174, 986.42767, -983.14850, 40.95220, 0.0, 0.0, 186.0);
 SetObjectMaterialText(objectid, "OPEN.MP", 0, OBJECT_MATERIAL_SIZE_256x128, "Arial", 38, true, 0xFF0000FF, 0x00000000, OBJECT_MATERIAL_TEXT_ALIGN_LEFT);
 
-new type = IsObjectMaterialSlotUsed(objectid, 0); // 返回2
+new type = IsObjectMaterialSlotUsed(objectid, 0); // 返回1（文本材质槽位同样返回1）
 ```
 
 ## 相关函数

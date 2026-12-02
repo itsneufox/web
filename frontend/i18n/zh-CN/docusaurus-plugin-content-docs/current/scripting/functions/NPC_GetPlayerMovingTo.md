@@ -19,6 +19,8 @@ tags: ["npc", "玩家", "移动"]
 
 返回正移向的玩家 ID，若未向任何玩家移动则返回 `INVALID_PLAYER_ID`。
 
+若 NPC 无效，返回 **0**（0 同时也是有效的玩家 ID：请先使用 [NPC_IsValid](NPC_IsValid) 进行检查）。
+
 ## 示例
 
 ```pawn

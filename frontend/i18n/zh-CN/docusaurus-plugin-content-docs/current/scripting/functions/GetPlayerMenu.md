@@ -15,7 +15,7 @@ tags: ["玩家", "菜单"]
 
 ## 返回值
 
-玩家当前显示的菜单 ID，若未显示菜单则返回`INVALID_MENU`（255）
+玩家当前显示的菜单 ID，若未显示菜单则返回 **255**
 
 返回值带有 **Menu:** 标签
 
@@ -29,7 +29,8 @@ new Menu:currentMenu = GetPlayerMenu(playerid); // 将玩家当前菜单存入'c
 
 :::note
 
-当没有显示菜单时，会返回上一次显示的菜单 ID
+- 当没有显示菜单时，会返回上一次显示的菜单 ID
+- 对玩家正在查看的菜单调用 [DestroyMenu](DestroyMenu) 后，此函数仍会返回该菜单的 ID
 
 :::
 

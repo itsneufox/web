@@ -48,7 +48,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 须知
 
 - NPC 必须当前正在播放节点
-- 点 ID 必须存在于当前节点中
+- 点 ID 必须存在于当前节点中（即使不存在，函数也会返回`true`）
 - 使用此函数跳转到导航中的特定路径点
 - 用于在当前路径内传送 NPC
 

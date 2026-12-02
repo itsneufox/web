@@ -21,7 +21,9 @@ tags: ["玩家", "检查点"]
 
 ## 返回值
 
-此函数不直接返回值，数据将通过引用参数返回
+**true** - 函数执行成功
+
+**false** - 函数执行失败（玩家未连接）
 
 ## 示例代码
 
@@ -35,6 +37,14 @@ new Float:centreX,
 
 GetPlayerCheckpoint(playerid, centreX, centreY, centreZ, radius);
 ```
+
+## 须知
+
+:::tip
+
+调用 [DisablePlayerCheckpoint](DisablePlayerCheckpoint) 后，此函数仍会返回最后一次设置的检查点。请使用 [IsPlayerCheckpointActive](IsPlayerCheckpointActive) 检测当前是否显示检查点。
+
+:::
 
 ## 相关函数
 

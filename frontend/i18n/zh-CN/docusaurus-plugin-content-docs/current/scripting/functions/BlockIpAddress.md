@@ -16,7 +16,9 @@ tags: ["ip地址"]
 
 ## 返回值
 
-此函数不返回特定值。
+**true** - 函数执行成功
+
+**false** - 函数执行失败（IP 地址为空）
 
 ## 示例代码
 
@@ -36,6 +38,12 @@ public OnRconLoginAttempt(ip[], password[], success)
 :::tip
 
 此函数支持通配符使用，例如封锁`6.9.*.*`将匹配前两组为 **6** 和 **9** 的所有 IP 地址。星号可替代任意数字组合
+
+:::
+
+:::note
+
+被封锁的 IP 地址不会加入封禁列表：对该 IP 调用 [IsBanned](IsBanned) 仍返回 **false**
 
 :::
 

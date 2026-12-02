@@ -12,12 +12,11 @@ tags: ["文件管理"]
 | 参数        | 说明                                                                         |
 | ----------- | ---------------------------------------------------------------------------- |
 | File:handle | 文件句柄（由 [fopen](fopen) 返回）                                           |
-| value       | 此参数无实际作用，保持为 "0" 即可                                            |
 | bool:utf8   | 若为 `true` 以 UTF-8 编码读取字符，否则以扩展 ASCII 编码读取（默认：`true`） |
 
 ## 返回值
 
-成功时返回字符的扩展 ASCII 或 UTF-8 值，否则返回 EOF（文件末尾标识）。
+成功时返回字符的扩展 ASCII 或 UTF-8 值，否则返回 EOF（文件末尾标识）。对于无效句柄返回 **0**。
 
 ## 示例
 
@@ -32,7 +31,7 @@ new g_char;
 if (handle)
 {
     // 读取所有字符（忽略UTF-8编码）
-    while ((g_char = fgetchar(handle, 0, false)) != EOF)
+    while ((g_char = fgetchar(handle, false)) != EOF)
     {
         // 输出字符
         printf("[ \"file.txt\" ] 0x%x", g_char);
@@ -52,7 +51,7 @@ else
 
 :::warning
 
-使用**无效句柄**将导致服务器崩溃！请通过 [fopen](fopen) 或 [ftemp](ftemp) 获取**有效句柄**。
+使用**无效句柄**将导致服务器崩溃！（该问题已在 open.mp 中修复）请通过 [fopen](fopen) 或 [ftemp](ftemp) 获取**有效句柄**。
 
 :::
 

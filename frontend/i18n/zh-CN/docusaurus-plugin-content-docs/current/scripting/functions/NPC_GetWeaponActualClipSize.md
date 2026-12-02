@@ -18,7 +18,7 @@ tags: ["npc", "武器"]
 
 ## 返回值
 
-返回默认弹夹容量，出错时返回-1。
+返回当前实际使用的弹夹容量，出错时返回 **0**。
 
 ## 示例
 
@@ -46,8 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 须知
 
-- 返回武器的原始游戏弹夹容量
-- 这与使用`NPC_SetWeaponClipSize`设置的自定义弹夹容量不同
+- 返回 NPC 实际使用的弹夹容量：即使用`NPC_SetWeaponClipSize`设置的容量（或默认值），NPC 双手持枪时翻倍，且不超过 NPC 的弹药量
 
 ## 相关函数
 

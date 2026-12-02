@@ -5,6 +5,12 @@ description: 关闭通过`db_open`打开的SQLite数据库连接。
 tags: ["sqlite"]
 ---
 
+:::warning
+
+此函数已弃用，请使用 [DB_Close](DB_Close_Modern)。
+
+:::
+
 ## 描述
 
 关闭通过[db_open](db_open)建立的 SQLite 数据库连接。
@@ -69,7 +75,7 @@ public OnGameModeExit()
 
 :::warning
 
-使用非零的**无效句柄**将导致服务器崩溃！请始终使用[db_open](db_open)获取有效数据库连接句柄
+使用非零的**无效句柄**将导致服务器崩溃！（该问题已在 open.mp 中修复）请始终使用[db_open](db_open)获取有效数据库连接句柄
 
 :::
 

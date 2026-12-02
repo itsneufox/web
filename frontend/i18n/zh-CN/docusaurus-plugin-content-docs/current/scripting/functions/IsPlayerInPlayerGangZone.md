@@ -52,6 +52,15 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
+## 须知
+
+:::warning
+
+- 必须预先调用[UsePlayerGangZoneCheck](UsePlayerGangZoneCheck)函数方可使用本检测功能
+- 仅检测已向玩家显示的区域（[PlayerGangZoneShow](PlayerGangZoneShow)）：对于隐藏的区域，即使玩家位于区域内也返回 **false**
+
+:::
+
 ## 相关函数
 
 - [CreatePlayerGangZone](CreatePlayerGangZone): 创建玩家专属帮派区域

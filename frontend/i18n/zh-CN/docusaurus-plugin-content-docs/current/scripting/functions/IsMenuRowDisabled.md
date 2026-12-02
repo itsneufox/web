@@ -21,6 +21,8 @@ tags: ["菜单"]
 **true** - 菜单行已被禁用  
 **false** - 菜单行未被禁用
 
+超出 0-11 范围的行返回 **true**。菜单不存在时返回 **false**。
+
 ## 相关函数
 
 - [IsValidMenu](IsValidMenu): 验证菜单 ID 有效性

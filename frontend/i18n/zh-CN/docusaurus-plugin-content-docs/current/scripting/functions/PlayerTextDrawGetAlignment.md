@@ -20,6 +20,8 @@ tags: ["玩家", "文本绘图", "玩家文本绘图"]
 
 返回玩家文本绘图的文本对齐方式。
 
+新建的玩家文本绘图在调用 [PlayerTextDrawAlignment](PlayerTextDrawAlignment) 之前返回 **0**。若玩家文本绘图不存在，同样返回 **0**。
+
 ## 示例
 
 ```pawn

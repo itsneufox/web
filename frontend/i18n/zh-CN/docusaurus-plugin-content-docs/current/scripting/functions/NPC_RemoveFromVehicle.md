@@ -17,7 +17,7 @@ tags: ["npc", "车辆"]
 
 ## 返回值
 
-如果 NPC 成功从车辆中移出则返回`true`，否则返回`false`。
+操作成功时返回`true`（NPC 处于步行状态时同样如此），NPC 无效时返回`false`。
 
 ## 示例
 
@@ -46,7 +46,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - NPC 会立即出现在车辆外，没有退出动画
 - 使用 NPC_ExitVehicle 进行带动画的退出
-- 如果 NPC 不在车辆中则返回 false
 - NPC 位置将设置在车辆附近
 
 ## 相关函数

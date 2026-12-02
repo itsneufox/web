@@ -17,7 +17,7 @@ tags: ["npc", "节点"]
 
 ## 返回值
 
-如果 NPC 成功停止则返回`true`，否则返回`false`。
+操作成功时返回`true`（NPC 未在播放节点时同样如此），NPC 无效时返回`false`。
 
 ## 示例
 
@@ -45,7 +45,6 @@ public OnPlayerCommandText(playerid, cmdtext[])
 ## 须知
 
 - NPC 将在节点中的当前位置停止
-- 如果 NPC 没有在播放节点，此函数返回`false`
 - 节点保持打开状态，可以被其他 NPC 使用
 - 使用 `NPC_IsPlayingNode` 检查 NPC 是否在播放节点
 

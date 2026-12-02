@@ -1,38 +1,31 @@
 ---
 title: GetSVarsUpperIndex
 sidebar_label: GetSVarsUpperIndex
-description: 获取服务器变量的最大索引值（每个服务器变量都有唯一的标识号用于查找，此函数返回当前最大索引值）。
+description: 获取已设置的服务器变量(SVar)数量。
 tags: ["服务器变量"]
 ---
 
 ## 描述
 
-每个服务器变量(SVar)都有唯一的标识号用于查找，此函数返回当前已存在的最大索引值。
+获取已设置的服务器变量(SVar)数量。[GetSVarNameAtIndex](GetSVarNameAtIndex) 的有效索引范围为 0 至该数量 - 1。
+
+## 返回值
+
+已设置的服务器变量数量。
 
 ## 示例
 
 ```pawn
-// 将最大索引值存入变量'SVarUpperIndex'并加1
-new sVarUpperIndex = GetSVarsUpperIndex() + 1;
-
-// 该变量用于统计已设置的服务器变量数量
-new sVarCount;
-
+new sVarUpperIndex = GetSVarsUpperIndex();
 new sVarName[128];
 
-for (new i = 0; i != sVarUpperIndex; i++) // 遍历所有在最大索引值以下的服务器变量ID
+for (new i = 0; i < sVarUpperIndex; i++) // 有效索引范围为 0 至 sVarUpperIndex - 1
 {
-    // 首先获取服务器变量名称
     GetSVarNameAtIndex(i, sVarName, sizeof(sVarName));
-
-    // 若变量已设置（类型非0），则计数加1
-    if (GetSVarType(sVarName) != 0)
-    {
-        sVarCount ++;
-    }
+    printf("%i: %s", i, sVarName);
 }
 
-printf("当前共设置了 %i 个服务器变量。最大索引值（最高ID）: %i.", sVarCount, SVarUpperIndex - 1);
+printf("当前共设置了 %i 个服务器变量。", sVarUpperIndex);
 ```
 
 ## 相关函数

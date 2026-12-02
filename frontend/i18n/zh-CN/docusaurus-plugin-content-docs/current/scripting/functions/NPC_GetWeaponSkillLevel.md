@@ -18,7 +18,7 @@ tags: ["npc", "武器", "技能"]
 
 ## 返回值
 
-返回武器技能等级（0-999），失败时返回 `UNKNOWN_WEAPONSKILL`。
+返回武器技能等级（0-999），失败时返回 **0**。
 
 ## 示例
 
@@ -57,7 +57,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 - 武器技能影响准确度和射击行为
 - 技能等级范围从 0（差）到 999（杀手级）
-- 若 NPC 无效或技能类型无效，则返回 `UNKNOWN_WEAPONSKILL`
+- 若 NPC 无效或技能类型无效，则返回 0
 
 ## 相关函数
 

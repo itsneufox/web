@@ -16,7 +16,7 @@ tags: ["车辆"]
 
 ## 返回值
 
-**true** - 组件添加成功
+**true** - 函数执行成功。对于该车辆模型无法安装的组件，也会返回此值，但组件不会被添加（请使用 [VehicleCanHaveComponent](VehicleCanHaveComponent) 检查）
 
 **false** - 车辆不存在导致添加失败
 

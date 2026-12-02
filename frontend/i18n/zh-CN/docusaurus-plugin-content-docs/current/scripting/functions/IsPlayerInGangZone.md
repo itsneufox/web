@@ -28,6 +28,8 @@ tags: ["玩家", "帮派区域"]
 
 - 此函数仅适用于 open.mp 平台，SA-MP 需使用[YSF 插件](https://github.com/IS4Code/YSF/releases)
 - 必须预先调用[UseGangZoneCheck](UseGangZoneCheck)函数方可使用本检测功能
+- 仅检测已向玩家显示的区域（[GangZoneShowForPlayer](GangZoneShowForPlayer) / [GangZoneShowForAll](GangZoneShowForAll)）：对于隐藏的区域，即使玩家位于区域内也返回 **false**
+- 调用 `UseGangZoneCheck(zoneid, false)` 后，此函数会持续返回最后一次的值，而不是 **false**
 
 :::
 

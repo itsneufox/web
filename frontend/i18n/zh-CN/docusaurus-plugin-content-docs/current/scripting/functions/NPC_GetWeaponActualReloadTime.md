@@ -18,7 +18,7 @@ tags: ["npc", "武器"]
 
 ## 返回值
 
-返回默认换弹时间（毫秒），出错时返回-1。
+返回当前实际使用的换弹时间（毫秒），出错时返回 **0**。
 
 ## 示例
 
@@ -46,8 +46,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 ## 须知
 
-- 返回武器的原始游戏换弹时间
-- 这与使用`NPC_SetWeaponReloadTime`设置的自定义换弹时间不同
+- 返回 NPC 实际使用的换弹时间：即使用`NPC_SetWeaponReloadTime`设置的时间（或默认值），NPC 双手持枪时额外增加 700 毫秒
 
 ## 相关函数
 

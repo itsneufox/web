@@ -5,6 +5,12 @@ description: 此函数用于建立与`/scriptfiles`目录下的SQLite数据库�
 tags: ["sqlite"]
 ---
 
+:::warning
+
+此函数已弃用，请使用 [DB_Open](DB_Open_Modern)。
+
+:::
+
 ## 描述
 
 此函数用于建立与`/scriptfiles`目录下的 SQLite 数据库文件的连接。
@@ -17,6 +23,8 @@ tags: ["sqlite"]
 ## 返回值
 
 返回数据库连接句柄索引（**从 1 开始**）。
+
+若无法打开数据库（例如使用 `SQLITE_OPEN_READONLY` 打开不存在的文件），返回 **0**。
 
 ## 示例
 

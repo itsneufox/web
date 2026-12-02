@@ -17,7 +17,7 @@ tags: ["npc"]
 
 ## 返回值
 
-返回创建的 NPC 的 ID，失败时返回 `INVALID_NPC_ID`。
+返回创建的 NPC 的 ID，失败时（例如服务器已满）返回 `INVALID_PLAYER_ID` (65535)。注意这不是 `INVALID_NPC_ID` (-1)：请使用 [NPC_IsValid](NPC_IsValid) 检查结果。
 
 ## 示例
 

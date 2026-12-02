@@ -37,7 +37,7 @@ public OnPlayerCommandText(playerid, text[])
 
 :::note
 
-NPC 玩家将始终返回室内场景 0
+对于 NPC，此函数返回通过 [NPC_SetInterior](NPC_SetInterior) 设置的室内场景
 
 :::
 

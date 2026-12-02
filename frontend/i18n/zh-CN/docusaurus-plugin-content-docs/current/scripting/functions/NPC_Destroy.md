@@ -54,7 +54,7 @@ public OnPlayerCommandText(playerid, cmdtext[])
 
 :::note
 
-- 这将从服务器中完全移除 NPC，ID 在销毁后变为无效。
+- 这将从服务器中完全移除 NPC。ID 将在下一个服务器 tick 变为无效：调用此函数后，[NPC_IsValid](NPC_IsValid) 仍会立即返回 `true`。
 
 :::
 

@@ -50,7 +50,7 @@ public OnGameModeInit()
 :::warning
 
 - 最多支持创建 1024 个帮派区域
-- 参数顺序错误会导致区域显示异常
+- 在 SA-MP 中，参数顺序错误会导致区域显示异常。open.mp 会自动对角点排序，因此 `minX`/`maxX` 与 `minY`/`maxY` 可以互换
 
 :::
 

@@ -140,7 +140,7 @@ public OnGameModeExit()
 
 :::warning
 
-使用**非法的结果集句柄**将导致服务器崩溃！请始终通过[db_query](db_query)获取有效的查询结果
+使用**非法的结果集句柄**将导致服务器崩溃！（该问题已在 open.mp 中修复）请始终通过[db_query](db_query)获取有效的查询结果
 
 :::
 

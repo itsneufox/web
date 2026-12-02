@@ -46,6 +46,14 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
+## 须知
+
+:::note
+
+玩家物体与全局物体（[CreateObject](CreateObject)）共用同一个 `MAX_OBJECTS` ID 池：玩家物体永远不会获得已被全局物体占用的 ID，当 ID 池被全局物体占满时，此函数返回 `INVALID_OBJECT_ID`。
+
+:::
+
 ## 相关函数
 
 - [DestroyPlayerObject](DestroyPlayerObject): 销毁玩家物体

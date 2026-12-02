@@ -19,13 +19,9 @@ tags: ["玩家", "物体", "玩家物体"]
 
 ## 返回值
 
-返回材质槽位使用类型：
+`1` - 槽位已被使用（材质贴图或文本贴图）
 
-`0` - 未使用
-
-`1` - 材质贴图
-
-`2` - 文本贴图
+`0` - 槽位未被使用，或物体不存在
 
 ## 示例代码
 
@@ -46,7 +42,7 @@ SetPlayerObjectMaterialText(playerid, playerobjectid, "OPEN.MP", 0,
     OBJECT_MATERIAL_TEXT_ALIGN_LEFT);
 
 new type = IsPlayerObjectMaterialSlotUsed(playerid, playerobjectid, 0);
-// type值为2
+// type值为1（文本材质槽位同样返回1）
 ```
 
 ## 相关函数

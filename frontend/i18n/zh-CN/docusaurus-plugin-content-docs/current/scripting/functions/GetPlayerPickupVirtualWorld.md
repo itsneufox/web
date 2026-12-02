@@ -20,6 +20,8 @@ tags: ["玩家", "拾取物", "玩家拾取物"]
 
 返回玩家拾取物所在的虚拟世界 ID
 
+若玩家或玩家拾取物不存在，返回 **0**。0 同时也是有效的虚拟世界：请先使用 [IsValidPlayerPickup](IsValidPlayerPickup) 进行检查
+
 ## 示例代码
 
 ```pawn

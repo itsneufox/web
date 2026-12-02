@@ -17,6 +17,10 @@ tags: ["车辆"]
 | --------- | --------------- |
 | vehicleid | 目标飞机的 ID。 |
 
+## 返回值
+
+车辆的[起落架状态](../resources/landinggearstate)。若该车辆从未有过驾驶员，返回 **LANDING_GEAR_STATE_UP**。
+
 ## 示例代码
 
 ```pawn

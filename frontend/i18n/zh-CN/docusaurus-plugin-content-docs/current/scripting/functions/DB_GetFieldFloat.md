@@ -132,7 +132,7 @@ public OnGameModeExit()
 
 :::warning
 
-使用非法的结果集句柄将导致服务器崩溃！请始终通过[DB_ExecuteQuery](DB_ExecuteQuery)获取有效的查询结果
+使用非法的结果集句柄将导致服务器崩溃！（该问题已在 open.mp 中修复）请始终通过[DB_ExecuteQuery](DB_ExecuteQuery)获取有效的查询结果
 
 :::
 
