@@ -21,7 +21,6 @@ tags: ["community", "resources"]
 - **[Prineside's Weather Gallery](https://dev.prineside.com/en/gtasa_weather_id/)** - Interactive online gallery for every available weather in the game for every ingame hour.
 - **[Prineside's Gangzone Editor](https://dev.prineside.com/en/gtasa_gangzone_editor/)** - Interactive online gangzone creator
 
-
 ## Libraries
 
 - **[samp-stdlib](https://github.com/pawn-lang/samp-stdlib)** - Updated versions of the default includes. `const`-correct, documented, and complete.

@@ -172,20 +172,20 @@ Put column names in the header row, not in the first row of data:
 **Don't:**
 
 ```md
-|         |                 |
-| ------- | --------------- |
-| Health  | Engine Status   |
-| 650     | Undamaged       |
-| 650-550 | White Smoke     |
+|         |               |
+| ------- | ------------- |
+| Health  | Engine Status |
+| 650     | Undamaged     |
+| 650-550 | White Smoke   |
 ```
 
 **Do:**
 
 ```md
-| Health  | Engine Status   |
-| ------- | --------------- |
-| 650     | Undamaged       |
-| 650-550 | White Smoke     |
+| Health  | Engine Status |
+| ------- | ------------- |
+| 650     | Undamaged     |
+| 650-550 | White Smoke   |
 ```
 
 ### Images

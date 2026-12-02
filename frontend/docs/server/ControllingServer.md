@@ -23,11 +23,9 @@ The same as running a custom gamemode, except:
 
 ```json
 {
-    "pawn": {
-        "side_scripts": [
-            "filterscripts/scriptname"
-        ]
-    }
+  "pawn": {
+    "side_scripts": ["filterscripts/scriptname"]
+  }
 }
 ```
 
@@ -37,7 +35,7 @@ The same as running a custom gamemode, except:
 
 ```json
 {
-    "password": "whatever"
+  "password": "whatever"
 }
 ```
 
@@ -69,7 +67,12 @@ To add a ban, simply add an object to the JSON array like so:
 
 ```json
 [
-    {"address": "IP_HERE", "player": "PLAYER", "reason": "BAN REASON", "time": "2009-05-28T13:37:00+0000"}
+  {
+    "address": "IP_HERE",
+    "player": "PLAYER",
+    "reason": "BAN REASON",
+    "time": "2009-05-28T13:37:00+0000"
+  }
 ]
 ```
 
@@ -81,7 +84,12 @@ The [Ban](../scripting/functions/Ban) function can be used to ban a player from 
 
 ```json
 [
-    {"address": "13.37.13.37", "player": "Cheater", "reason": "INGAME BAN", "time": "2009-05-28T13:37:00+0000"}
+  {
+    "address": "13.37.13.37",
+    "player": "Cheater",
+    "reason": "INGAME BAN",
+    "time": "2009-05-28T13:37:00+0000"
+  }
 ]
 ```
 
@@ -134,8 +142,18 @@ Examples:
 
 ```json
 [
-    {"address": "127.8.57.32", "player": "NONE", "reason": "IP BAN", "time": "2009-06-13T13:37:00+0000"},
-    {"address": "13.37.13.37", "player": "Kyeman", "reason": "INGAME BAN", "time": "2009-05-28T13:37:00+0000"}
+  {
+    "address": "127.8.57.32",
+    "player": "NONE",
+    "reason": "IP BAN",
+    "time": "2009-06-13T13:37:00+0000"
+  },
+  {
+    "address": "13.37.13.37",
+    "player": "Kyeman",
+    "reason": "INGAME BAN",
+    "time": "2009-05-28T13:37:00+0000"
+  }
 ]
 ```
 
@@ -149,7 +167,12 @@ Example:
 
 ```json
 [
-    {"address": "13.37.13.37", "player": "Kyeman", "reason": "INGAME BAN", "time": "2009-05-28T13:37:00+0000"}
+  {
+    "address": "13.37.13.37",
+    "player": "Kyeman",
+    "reason": "INGAME BAN",
+    "time": "2009-05-28T13:37:00+0000"
+  }
 ]
 ```
 

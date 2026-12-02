@@ -286,7 +286,6 @@ omp-server --default-config
     "dark": "${BANNER_DARK}:-", // this defaults to no image on the banner
     "light": "${BANNER_LIGHT}"
   }
-
 }
 ```
 
