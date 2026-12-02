@@ -20,9 +20,11 @@ Fungsi ini membandingkan kedua string untuk mengecek apakah mereka sama.
 
 **0** jika stringnya sama dengan lainnya pada panjang tertentu;
 
-**1** atau **-1** jika sebuah karakter tidak sama: string1[i] - string2[i] ('i' mewakili indeks karakter dimulai dari 0);
+**-1** jika `string1` berada sebelum `string2`: karakter pertama yang berbeda lebih rendah di `string1`, atau `string1` adalah awal dari `string2`.
 
-**perbedaan jumlah karakter** jika satu string cocok dengan bagian dari string lain.
+**1** jika `string1` berada setelah `string2`.
+
+Hanya **-1**, **0** dan **1** yang dikembalikan, bukan selisih antara karakter atau panjangnya.
 
 ## Contoh
 
@@ -52,6 +54,12 @@ if (!strcmp(string1, string2) && !isnull(string1) && !isnull(string2))
 :::warning
 
 Jika anda bandingkan strings dari sebuah file teks, anda harus mempertimbangkan karakter khusus seperti 'carriage return' dan 'new line' (\r \n), seperti yang telah disertakan, saat menggunakan fread.
+
+:::
+
+:::note
+
+Di open.mp string kosong hanya sama dengan string kosong lainnya: `strcmp("", "abc")` adalah **-1**. Di SA-MP, strcmp mengembalikan **0** jika salah satu string kosong.
 
 :::
 

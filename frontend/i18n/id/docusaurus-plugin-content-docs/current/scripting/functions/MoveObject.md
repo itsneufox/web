@@ -24,6 +24,8 @@ Memindahkan [Object](CreateObject) ke posisi baru dengan kecepatan yang ditentuk
 
 Waktu yang diperlukan benda untuk bergerak dalam milidetik.
 
+**0** jika Object tidak ada.
+
 ## Contoh
 
 ```pawn

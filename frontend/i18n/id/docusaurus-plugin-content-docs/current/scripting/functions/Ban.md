@@ -15,7 +15,9 @@ Melarang player yang sedang berada di dalam server. Player tersebut tidak bisa b
 
 ## Returns
 
-Fungsi ini tidak me-return value yang spesifik.
+**1**: Fungsi berhasil dijalankan.
+
+**0**: Fungsi gagal dijalankan. Player yang ditentukan tidak ada.
 
 ## Contoh
 

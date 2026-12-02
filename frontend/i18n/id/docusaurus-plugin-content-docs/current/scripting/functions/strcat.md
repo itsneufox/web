@@ -17,7 +17,7 @@ Fungsi ini [menggabungkan](https://en.wikipedia.org/wiki/Concatenation) dua buah
 
 ## Returns
 
-Panjang dari Hasil string yang telah digabungkan.
+Jumlah karakter yang ditambahkan ke `dest[]`.
 
 ## Contoh
 

@@ -24,7 +24,9 @@ Mengaplikasikan animasi ke pemain.
 
 ## Returns
 
-Fungsi ini selalu mengembalikan **1**, bahkan jika pemain yang ditentukan tidak ada, atau salah satu parameter tidak valid (misalkan library tidak valid).
+**1**: Fungsi berhasil dijalankan, bahkan jika salah satu parameter tidak valid (misalkan library tidak valid).
+
+**0**: Fungsi gagal dijalankan. Ini berarti pemain yang ditentukan tidak ada.
 
 ## Contoh
 

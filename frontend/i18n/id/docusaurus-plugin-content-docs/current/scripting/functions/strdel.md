@@ -9,15 +9,17 @@ tags: ["string"]
 
 Menghapus bagian dari sebuah string.
 
-| Nama     | Deskripsi                                |
-| -------- | ---------------------------------------- |
-| string[] | Bagian string yang akan dihapus.         |
-| start    | Posisi karakter awal yang akan dihapus.  |
-| end      | Posisi karakter akhir yang akan dihapus. |
+| Nama     | Deskripsi                                        |
+| -------- | ------------------------------------------------ |
+| string[] | Bagian string yang akan dihapus.                 |
+| start    | Posisi karakter awal yang akan dihapus.          |
+| end      | Posisi setelah karakter akhir yang akan dihapus. |
 
 ## Returns
 
-Fungsi ini tidak me-return value yang spesifik.
+**1**: Fungsi berhasil dijalankan.
+
+**0**: Fungsi gagal dijalankan. `start` melewati akhir string; tidak ada yang dihapus.
 
 ## Contoh
 

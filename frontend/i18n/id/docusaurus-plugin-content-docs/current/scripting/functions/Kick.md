@@ -15,7 +15,9 @@ Tendang player dari server. Player harus keluar dari game dan re-connect jika me
 
 ## Returns
 
-Fungsi ini selalu me-return **1**, walaupun fungsi gagal di eksekusi (tidak ada player tersebut didalam server).
+**1**: Fungsi berhasil dijalankan.
+
+**0**: Fungsi gagal dijalankan. Player yang ditentukan tidak ada.
 
 ## Perlu diketahui
 
