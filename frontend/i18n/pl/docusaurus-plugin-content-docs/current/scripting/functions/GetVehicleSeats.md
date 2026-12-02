@@ -1,7 +1,7 @@
 ---
 title: GetVehicleSeats
 sidebar_label: GetVehicleSeats
-description: Pobiera liczbę miejsc w pojeździe.
+description: Pobiera liczbę miejsc pasażerskich w pojeździe.
 tags: ["vehicle"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["vehicle"]
 
 ## Opis
 
-Pobiera najwyższe seatid w pojeździe.
+Pobiera liczbę miejsc pasażerskich w pojeździe (miejsce kierowcy nie jest liczone).
 
 | Name    | Description        |
 | ------- | ------------------ |
@@ -17,7 +17,7 @@ Pobiera najwyższe seatid w pojeździe.
 
 ## Wartości zwrotne
 
-Najwyższe seatid pojazdu.
+Liczba miejsc pasażerskich (np. 1 dla Infernusa, 3 dla Landstalkera).
 
 **255** gdy model jest niepoprawny.
 

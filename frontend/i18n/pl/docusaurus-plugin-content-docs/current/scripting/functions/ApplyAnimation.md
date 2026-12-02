@@ -24,7 +24,9 @@ Włącza animację graczowi.
 
 ## Zwracane wartości
 
-Ta funkcja zawsze zwraca **1**, nawet jeśli podany gracz nie istnieje lub którykolwiek z parametrów jest nieprawidłowy (np. nieprawidłowa biblioteka).
+**1**: Funkcja wykonała się prawidłowo, nawet jeśli którykolwiek z parametrów jest nieprawidłowy (np. nieprawidłowa biblioteka).
+
+**0**: Funkcja nie wykonała się prawidłowo. Oznacza to, że podany gracz nie istnieje.
 
 ## Przykłady
 

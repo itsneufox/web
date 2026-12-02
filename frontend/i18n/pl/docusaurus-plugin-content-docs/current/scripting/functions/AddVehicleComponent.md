@@ -18,7 +18,7 @@ Dodaje „komponent” (część tuningową) do pojazdu. Listę komponentów zna
 
 **0** - Komponent nie został zamontowany, ponieważ pojazd nie istnieje.
 
-**1** - Komponent został pomyślnie zamontowany w pojeździe.
+**1** - Funkcja wykonała się prawidłowo. Ta wartość jest zwracana również dla komponentu, którego model pojazdu nie może mieć, i który nie zostaje zamontowany (sprawdź [VehicleCanHaveComponent](VehicleCanHaveComponent)).
 
 ## Przykłady
 

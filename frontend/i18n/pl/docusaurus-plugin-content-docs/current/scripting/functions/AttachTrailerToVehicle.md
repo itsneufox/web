@@ -16,7 +16,9 @@ Przyczepia jeden pojazd do drugiego jako przyczepa.
 
 ## Zwracane wartości
 
-Ta funkcja zawsze zwraca **1**, nawet jeśli żadne z podanych ID pojazdów nie jest prawidłowe.
+**1**: Funkcja wykonała się prawidłowo.
+
+**0**: Funkcja nie wykonała się prawidłowo. Jeden z pojazdów nie istnieje.
 
 ## Przykłady
 

@@ -19,7 +19,9 @@ Przyczepia tekst 3D do konkretnego pojazdu.
 
 ## Zwracane wartości
 
-Ta funkcja nie zwraca żadnych konkretnych wartości.
+**1**: Funkcja wykonała się prawidłowo.
+
+**0**: Funkcja nie wykonała się prawidłowo. Tekst 3D lub pojazd nie istnieje.
 
 ## Przykłady
 

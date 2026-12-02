@@ -22,7 +22,9 @@ Przyczepia obiekt do gracza.
 
 ## Zwracane wartości
 
-Ta funkcja zawsze zwraca **0**.
+**1**: Funkcja wykonała się prawidłowo.
+
+**0**: Funkcja nie wykonała się prawidłowo. Podany obiekt nie istnieje.
 
 ## Przykłady
 

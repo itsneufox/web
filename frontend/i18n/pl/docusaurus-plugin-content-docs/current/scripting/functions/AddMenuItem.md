@@ -19,6 +19,10 @@ Dodaje element do konkretnego menu.
 
 Indeks rzędu, do którego element został dodany.
 
+**-1**, jeśli kolumna ma już 12 elementów.
+
+**0**, jeśli menu nie istnieje. 0 jest również prawidłowym indeksem rzędu: najpierw sprawdź [IsValidMenu](IsValidMenu).
+
 ## Przykłady
 
 ```pawn
@@ -43,7 +47,7 @@ Podanie nieprawidłowego ID menu powoduje crash.
 
 :::note
 
-- Możesz mieć tylko 12 elementów w każdym menu (13 przechodzi na prawą stronę nagłówka nazwy kolumny (pokolorowany), 14 i większe nie są wyświetlane wcale.
+- Możesz mieć tylko 12 elementów w każdym menu (w SA-MP 13 przechodzi na prawą stronę nagłówka nazwy kolumny (pokolorowany), 14 i większe nie są wyświetlane wcale. open.mp odrzuca 13 element i zwraca -1.
 - Możesz używać tylko 2 kolumn (0 i 1).
 - Możesz dodać tylko 8 kolorów do jednego elementu (`~r~`, `~g~`, itd.).
 - Maksymalna długość elementu menu to 31 znaków.
