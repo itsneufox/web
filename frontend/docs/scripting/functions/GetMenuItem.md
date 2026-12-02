@@ -21,7 +21,9 @@ Get the text in the specified cell - addressed by column and row.
 
 ## Returns
 
-This function always returns true.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. The menu does not exist.
 
 ## Examples
 

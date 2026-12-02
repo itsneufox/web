@@ -21,7 +21,9 @@ Get the position of a gangzone, represented by minX, minY, maxX, maxY coordinate
 
 ## Returns
 
-This function always returns **true**.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. The gangzone specified does not exist.
 
 ## Examples
 

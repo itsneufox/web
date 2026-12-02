@@ -15,7 +15,9 @@ Cancel textdraw selection with the mouse
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. The player is not connected.
 
 ## Examples
 

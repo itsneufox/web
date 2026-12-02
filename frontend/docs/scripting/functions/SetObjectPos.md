@@ -18,7 +18,9 @@ Change the position of an [object](CreateObject).
 
 ## Returns
 
-This function always returns **true**, even if the object specified does not exist.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. The object specified does not exist.
 
 ## Examples
 

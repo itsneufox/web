@@ -16,7 +16,9 @@ Stops a gangzone flashing for a player.
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function was executed successfully, even if the gangzone wasn't flashing.
+
+**false** - The function failed to execute. The player is not connected or the gangzone does not exist.
 
 ## Examples
 

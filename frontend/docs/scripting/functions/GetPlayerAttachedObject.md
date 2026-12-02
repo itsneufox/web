@@ -31,7 +31,9 @@ Gets the player attachment object data by index.
 
 ## Returns
 
-Always returns true.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. The player is not connected.
 
 ## Examples
 

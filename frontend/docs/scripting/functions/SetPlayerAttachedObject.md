@@ -29,7 +29,7 @@ Attach an object to a specific bone on a player.
 
 ## Returns
 
-**1** on success, **0** on failure.
+**1** on success, **0** on failure (the player is not connected).
 
 ## Examples
 

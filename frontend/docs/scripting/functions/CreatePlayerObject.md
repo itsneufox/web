@@ -46,6 +46,14 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
+## Good to know
+
+:::note
+
+Player objects and global objects ([CreateObject](CreateObject)) share the same pool of `MAX_OBJECTS` IDs: a player object never gets an ID used by a global object, and when the pool is full of global objects, this function returns `INVALID_OBJECT_ID`.
+
+:::
+
 ## Related Functions
 
 - [DestroyPlayerObject](DestroyPlayerObject): Destroy a player object.

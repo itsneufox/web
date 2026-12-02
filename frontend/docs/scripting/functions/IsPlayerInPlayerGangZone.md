@@ -52,6 +52,15 @@ public OnPlayerCommandText(playerid, cmdtext[])
 }
 ```
 
+## Good to know
+
+:::warning
+
+- This function cannot be used without [UsePlayerGangZoneCheck](UsePlayerGangZoneCheck) being called first.
+- Only zones shown to the player ([PlayerGangZoneShow](PlayerGangZoneShow)) are checked: for a hidden zone this returns **false** even when the player is inside it.
+
+:::
+
 ## Related Functions
 
 - [CreatePlayerGangZone](CreatePlayerGangZone): Create player gangzone.

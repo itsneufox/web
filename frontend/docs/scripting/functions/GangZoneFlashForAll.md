@@ -16,7 +16,9 @@ Flashes a gangzone for all players.
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. The gangzone specified does not exist.
 
 ## Examples
 

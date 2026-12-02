@@ -24,6 +24,8 @@ Move an [object](CreateObject) to a new position with a set speed. Players/vehic
 
 The time it will take for the object to move in milliseconds.
 
+**0** if the object does not exist.
+
 ## Examples
 
 ```pawn

@@ -19,7 +19,9 @@ Get the width of the one or two columns.
 
 ## Returns
 
-This function always returns **true**.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. The menu does not exist.
 
 ## Examples
 

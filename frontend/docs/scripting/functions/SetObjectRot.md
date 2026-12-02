@@ -18,7 +18,9 @@ Set the rotation of an object on the three axes (X, Y and Z).
 
 ## Returns
 
-This function always returns **1**, even if the object doesn't exist.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. The object specified does not exist.
 
 ## Examples
 

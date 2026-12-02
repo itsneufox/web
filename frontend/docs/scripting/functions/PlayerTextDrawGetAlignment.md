@@ -20,6 +20,8 @@ Gets the text alignment of a player-textdraw.
 
 Returns the player-textdraw text alignment.
 
+A new player-textdraw returns **0** until [PlayerTextDrawAlignment](PlayerTextDrawAlignment) is called. **0** is also returned if the player-textdraw does not exist.
+
 ## Examples
 
 ```pawn

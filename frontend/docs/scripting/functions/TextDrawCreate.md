@@ -22,6 +22,8 @@ The ID of the created textdraw.
 
 Textdraw IDs start at **0**.
 
+`INVALID_TEXT_DRAW` if the textdraw could not be created (the pool is full).
+
 ## Examples
 
 ```pawn

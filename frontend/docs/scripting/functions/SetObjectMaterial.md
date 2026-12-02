@@ -22,7 +22,7 @@ Replace the texture of an object with the texture from another model in the game
 
 **true** - The function was executed successfully.
 
-**false** - The function failed to execute.
+**false** - The function failed to execute. The object specified does not exist.
 
 ## Examples
 

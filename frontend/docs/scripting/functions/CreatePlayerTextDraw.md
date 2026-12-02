@@ -19,7 +19,9 @@ Creates a textdraw for a single player. This can be used as a way around the [gl
 
 ## Returns
 
-The ID of the created textdraw
+The ID of the created textdraw.
+
+`INVALID_PLAYER_TEXT_DRAW` if the player's textdraw pool is full.
 
 ## Examples
 

@@ -28,6 +28,8 @@ Check if the player in gangzone.
 
 - This function is for open.mp, not SA-MP. To use with SA-MP, you need the [YSF](https://github.com/IS4Code/YSF/releases) plugin.
 - This function cannot be used without [UseGangZoneCheck](UseGangZoneCheck) being called first.
+- Only zones shown to the player ([GangZoneShowForPlayer](GangZoneShowForPlayer) / [GangZoneShowForAll](GangZoneShowForAll)) are checked: for a hidden zone this returns **false** even when the player is inside it.
+- After `UseGangZoneCheck(zoneid, false)`, this keeps returning the last value instead of **false**.
 
 :::
 

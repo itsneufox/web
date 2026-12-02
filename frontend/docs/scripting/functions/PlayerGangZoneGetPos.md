@@ -22,7 +22,9 @@ Get the position of a gangzone, represented by minX, minY, maxX, maxY coordinate
 
 ## Returns
 
-This function always returns **true**.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. The player is not connected or the player gangzone does not exist.
 
 ## Examples
 

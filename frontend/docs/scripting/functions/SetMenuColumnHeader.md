@@ -18,7 +18,9 @@ Sets the caption of a column in a menu.
 
 ## Returns
 
-This function does not return any specific values.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. The menu does not exist.
 
 ## Examples
 
@@ -40,7 +42,7 @@ AddMenuItem(gTestMenu, 1, "Row2 Item1");
 :::warning
 
 - Crashes when passed an invalid menu ID. (Fixed in open.mp)
-- Note that you can add only 12 items with [AddMenuItem](AddMenuItem). The 13th object of a menu would replace the header of the column which is correctly set with this function.
+- Note that you can add only 12 items with [AddMenuItem](AddMenuItem). In SA-MP, the 13th object of a menu would replace the header of the column which is correctly set with this function (open.mp refuses a 13th item).
 
 :::
 

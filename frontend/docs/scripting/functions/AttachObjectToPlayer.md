@@ -22,7 +22,9 @@ Attach an object to a player.
 
 ## Returns
 
-This function always returns **false**.
+**true** - The function was executed successfully.
+
+**false** - The function failed to execute. The object specified does not exist.
 
 ## Examples
 

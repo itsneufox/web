@@ -19,13 +19,9 @@ Checks if a slot of player-object material is used.
 
 ## Returns
 
-The function returns the type of material slot usage.
+`1` - The slot is used, by a material or a material text.
 
-`0` - None
-
-`1` - Material
-
-`2` - Text
+`0` - The slot is not used, or the object does not exist.
 
 ## Examples
 
@@ -44,7 +40,7 @@ new playerobjectid = CreatePlayerObject(playerid, 19174, 986.42767, -983.14850, 
 SetPlayerObjectMaterialText(playerid, playerobjectid, "OPEN.MP", 0, OBJECT_MATERIAL_SIZE_256x128, "Arial", 38, true, 0xFF0000FF, 0x00000000, OBJECT_MATERIAL_TEXT_ALIGN_LEFT);
 
 new type = IsPlayerObjectMaterialSlotUsed(playerid, playerobjectid, 0);
-// type = 2
+// type = 1 (a material text slot also gives 1)
 ```
 
 ## Related Functions

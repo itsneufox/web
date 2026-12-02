@@ -16,7 +16,9 @@ Remove an attached object from a player.
 
 ## Returns
 
-**1** on success, **0** on failure.
+**1** on success, **0** on failure (the player is not connected).
+
+It also returns **1** for an index with no object attached.
 
 ## Examples
 

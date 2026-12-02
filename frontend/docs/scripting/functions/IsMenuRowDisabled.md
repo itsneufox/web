@@ -20,6 +20,8 @@ Checks if a menu row is disabled.
 
 Returns **true** if the row is disabled, otherwise **false**.
 
+A row outside 0-11 returns **true**. A menu that does not exist returns **false**.
+
 ## Related Functions
 
 - [IsValidMenu](IsValidMenu): Checks if a menu ID is valid.
