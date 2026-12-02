@@ -16,7 +16,9 @@ tags: ["player", "animation"]
 
 ## Returns
 
-Ova funkcija uvijek returna/vraća **1**, bilo da odabrani igrač nije konektovan.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač nije konektovan.
 
 ## Primjeri
 

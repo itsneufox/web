@@ -9,13 +9,13 @@ tags: ["world", "gravity"]
 
 Postavi gravitaciju za sve igrače.
 
-| Ime           | Deskripcija                                                                   |
-| ------------- | ----------------------------------------------------------------------------- |
-| Float:gravity | Vrijednost na koju bi gravitacija trebala biti postavljena (između -50 i 50). |
+| Ime           | Deskripcija                                                 |
+| ------------- | ----------------------------------------------------------- |
+| Float:gravity | Vrijednost na koju bi gravitacija trebala biti postavljena. |
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) **1**, čak i kada se neuspješno izvrši ako je gravitacija iznad limita (manja od -50 ili veća od +50).
+Ova funkcija uvijek returna (vraća) **1**. Vrijednosti izvan -50.0 do 50.0 se također postavljaju.
 
 ## Primjeri
 

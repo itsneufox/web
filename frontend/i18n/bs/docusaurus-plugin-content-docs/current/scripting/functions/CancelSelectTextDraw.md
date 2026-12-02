@@ -15,7 +15,9 @@ Cancel textdraw selection with the mouse
 
 ## Returns
 
-Ova funkcija ne vraća nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Igrač nije konektovan.
 
 ## Primjeri
 

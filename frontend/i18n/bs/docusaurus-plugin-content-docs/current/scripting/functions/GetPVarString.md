@@ -18,7 +18,7 @@ Dobija igračevu varijablu kao string.
 
 ## Returns
 
-Dužina stringa.
+Dužina stringa. Ovo je puna dužina, čak i kada je `output` premalen i tekst je skraćen.
 
 ## Primjeri
 

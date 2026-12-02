@@ -51,7 +51,7 @@ Ova funkcija samo STVARA gangzonu, za prikaz morate koristiti [GangZoneShowForPl
 :::warning
 
 - Postoji ograničenje od 1024 gangzone.
-- Stavljanje parametara u pogrešan redoslijed rezultira glitchy ponašanjem.
+- Stavljanje parametara u pogrešan redoslijed rezultira glitchy ponašanjem u SA-MP-u. open.mp sortira uglove, tako da se `minX`/`maxX` i `minY`/`maxY` mogu zamijeniti.
 
 :::
 

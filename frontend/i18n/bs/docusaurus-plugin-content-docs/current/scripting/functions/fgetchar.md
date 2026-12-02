@@ -12,12 +12,11 @@ tags: ["file management"]
 | Ime    | Deskripcija                                                      |
 | ------ | ---------------------------------------------------------------- |
 | handle | Upravitelj datoteke za upotrebu, otvorila je [fopen](fopen).     |
-| value  | Ovaj parametar nema koristi, samo ga ostavite na "0".            |
 | utf8   | Ako je tačno, čitajte znak kao UTF-8, inače kao prošireni ASCII. |
 
 ## Returns
 
-Ako uspije, vraća proširenu ASCII ili UTF-8 vrijednost znaka na trenutnoj poziciji u datoteci, inače EOF (kraj datoteke).
+Ako uspije, vraća proširenu ASCII ili UTF-8 vrijednost znaka na trenutnoj poziciji u datoteci, inače EOF (kraj datoteke). Za nevaljani upravitelj vraća **0**.
 
 ## Primjeri
 
@@ -32,7 +31,7 @@ new File:handle = fopen("file.txt", io_read),
 if (handle)
 {
     // Pročitajte sve znakove, zanemarujući UTF-8.
-    while ((g_char = fgetchar(handle, 0, false)) != EOF)
+    while ((g_char = fgetchar(handle, false)) != EOF)
     {
         // Ispiši karakter
         printf("[ \"file.txt\" ] 0x%x", g_char);
@@ -52,7 +51,7 @@ else
 
 :::warning
 
-Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
+Korištenje **nevaljanog upravitelja** srušit će vaš server! (Popravljeno u open.mp) Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

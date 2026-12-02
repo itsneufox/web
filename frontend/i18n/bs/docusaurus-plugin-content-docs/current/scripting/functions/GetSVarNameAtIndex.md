@@ -17,7 +17,7 @@ Dohvatite ime sVar putem indeksa.
 
 ## Returns
 
-Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+Dužina imena sVar-a.
 
 ## Srodne Funkcije
 

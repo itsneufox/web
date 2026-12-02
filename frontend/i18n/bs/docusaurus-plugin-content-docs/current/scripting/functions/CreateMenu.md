@@ -20,7 +20,7 @@ Kreiraj meni.
 
 ## Returns
 
-ID novog menija ili -1 ako je greška.
+ID novog menija ili -1 ako je greška (dostignut je limit menija, ili je `columns` veći od 2).
 
 ## Primjeri
 
@@ -46,7 +46,7 @@ public OnGameModeInit()
 
 :::warning
 
-Postoji ograničenje od 12 stavki po meniju i ukupno 128 menija.
+Postoji ograničenje od 12 stavki po meniju i ukupno 128 menija. U open.mp-u limit je 127 menija (ID-evi 1-127, ID menija 0 se nikad ne koristi).
 
 :::
 

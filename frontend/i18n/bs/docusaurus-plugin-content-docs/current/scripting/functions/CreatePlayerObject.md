@@ -46,6 +46,14 @@ public OnPlayerDisconnect(playerid, reason)
 }
 ```
 
+## Dobro je znati
+
+:::note
+
+Player objekti i globalni objekti ([CreateObject](CreateObject)) dijele isti skup od `MAX_OBJECTS` ID-eva: player objekat nikad ne dobije ID koji koristi globalni objekat, a kada je skup pun globalnih objekata, ova funkcija vraća `INVALID_OBJECT_ID`.
+
+:::
+
 ## Srodne Funkcije
 
 - [DestroyPlayerObject](DestroyPlayerObject): Destroy a player object.

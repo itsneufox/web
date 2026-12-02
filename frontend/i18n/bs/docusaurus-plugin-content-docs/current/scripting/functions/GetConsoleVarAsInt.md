@@ -15,7 +15,7 @@ Dobij cjelobrojnu (integer) vrijednost varijable iz konzole.
 
 ## Returns
 
-Vrijednost navedene console varijable. 0 ako navedena console varijabla nije cijeli broj (integer) ili ne postoji.
+Vrijednost navedene console varijable. Boolean varijabla daje **1** ili **0**. 0 ako navedena console varijabla nije cijeli broj (integer) ili boolean, ili ne postoji.
 
 ## Primjeri
 

@@ -18,6 +18,8 @@ Divide one float by another one. Redundant as the division operator (/) does the
 
 The quotient of the two given floats.
 
+Dijeljenje sa 0.0 daje beskonačnost, koju [format](format) ispisuje kao `0.000000`.
+
 ## Primjeri
 
 ```pawn

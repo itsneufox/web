@@ -25,7 +25,7 @@ Kreira race (trkački) checkpoint. Kada igrač uđe u njega, callback [OnPlayerE
 
 **1**: Funkcija uspješno izvršena.
 
-**0**: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač ne postoji.
+**0**: Funkcija neuspješno izvršena. Navedeni igrač ne postoji, ili tip nije važeći [tip race checkpointa](../resources/race-checkpoint-types) (0-8).
 
 ## Primjeri
 

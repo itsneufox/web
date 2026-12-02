@@ -17,6 +17,8 @@ Ova funkcija dobija ID vozila u kojem je igrač trenutno. **Zabilješka:** **NE*
 
 ID vozila ili **0** ako nije u vozilu.
 
+**INVALID_VEHICLE_ID** ako igrač nije konektovan.
+
 ## Primjeri
 
 ```pawn

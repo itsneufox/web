@@ -105,7 +105,7 @@ Ova funkcija zapisuje u datoteku u [UTF-8](https://en.wikipedia.org/wiki/UTF-8),
 
 :::warning
 
-Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
+Korištenje **nevaljanog upravitelja** srušit će vaš server! (Popravljeno u open.mp) Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

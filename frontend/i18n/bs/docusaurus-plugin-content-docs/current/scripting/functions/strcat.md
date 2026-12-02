@@ -17,7 +17,7 @@ Ova funkcija [spaja](https://en.wikipedia.org/wiki/Concatenation) dva stringa u 
 
 ## Returns
 
-Dužina novog odredišnog stringa.
+Broj karaktera dodanih u `dest[]`.
 
 ## Primjeri
 

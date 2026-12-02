@@ -20,6 +20,8 @@ Kreira textdraw za jednog igrača. Ovo se može koristiti za zaobići limit glob
 
 ID kreiranog textdraw-a.
 
+`INVALID_PLAYER_TEXT_DRAW` ako je skup textdraw-ova igrača pun.
+
 ## Primjeri
 
 ```pawn

@@ -26,6 +26,8 @@ Postavi ikonu/marker na mapu igrača. Može se koristiti da označite lokacije k
 
 **0**: Funkcija neuspješno izvršena. Igrač nije konektovan.
 
+ID ikone izvan 0-99 i dalje vraća **1**.
+
 ## Primjeri
 
 ```pawn

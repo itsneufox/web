@@ -133,6 +133,8 @@ io_append     Dodaje (dodaje) u datoteku, samo za pisanje. Ako datoteka ne posto
 
 Ako koristite io_read, a datoteka ne postoji, vratit će _NULL_ referencu. Korištenje **nevažećih referenci** na funkcijama datoteka **srušit** će vaš server!
 
+Prazno ime datoteke (`""`) otvara sam folder `scriptfiles`.
+
 :::
 
 ## Srodne Funkcije

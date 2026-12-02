@@ -22,7 +22,9 @@ Prikvači objekat za igrača.
 
 ## Returns
 
-Ova funkcija uvijek returna(vraća) **0**.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Navedeni objekat ne postoji.
 
 ## Primjeri
 

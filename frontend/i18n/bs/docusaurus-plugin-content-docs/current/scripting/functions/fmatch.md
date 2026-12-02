@@ -28,6 +28,13 @@ Ova funkcija ne radi u trenutnoj verziji SA:MP-a!
 
 :::
 
+:::note
+
+- Ime se vraća bez foldera.
+- Uzorak poput `*` također odgovara unosima foldera `.` i `..`.
+
+:::
+
 ## Srodne Funkcije
 
 - [fopen](fopen): Otvori fajl/datoteku.

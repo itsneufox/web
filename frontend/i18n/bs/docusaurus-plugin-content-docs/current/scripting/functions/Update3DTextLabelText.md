@@ -17,7 +17,9 @@ Ažurira text i boju 3D Text Labela.
 
 ## Returns
 
-Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. 3D text label ne postoji.
 
 ## Primjeri
 

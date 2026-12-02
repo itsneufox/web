@@ -16,7 +16,9 @@ Banuj igrača uz prilagođeni razlog.
 
 ## Returns
 
-Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
 
 ## Primjeri
 

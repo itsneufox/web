@@ -17,11 +17,9 @@ Dobij ime oružja.
 
 ## Returns
 
-**1**: Funkcija uspješno izvršena.
+Dužina imena oružja, koje je pohranjeno u navedenom nizu.
 
-**0**: Funkcija neuspješno izvršena. Navedeno oružje ne postoji.
-
-Ime oružja pohranjeno je u navedenom nizu.
+Za oružje koje ne postoji ime je `Invalid` (i funkcija vraća **7**).
 
 ## Primjeri
 

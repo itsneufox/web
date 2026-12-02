@@ -15,7 +15,9 @@ Izbacuje igrača sa servera. Morati će napustiti igru i ponovno se konektovati 
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) **1**, bilo da funckija ne uspije da se izvrši (navedeni igrač ne postoji).
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
 
 ## Dobro je znati
 

@@ -16,7 +16,9 @@ Onemogućite određeni red u meniju **za sve igrače**. Bit će zasjenjeno i igr
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) 1, bilo i da funkcija ne uspije. Ako je naveden nevaljani redak, ništa se neće dogoditi.
+**1**: Funkcija uspješno izvršena. Također vraća **1** za nevaljani redak, ali ništa se neće dogoditi.
+
+**0**: Funkcija neuspješno izvršena. Meni ne postoji.
 
 ## Primjeri
 

@@ -15,7 +15,9 @@ tags: ["administration"]
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) **1**.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Komanda je prazna.
 
 ## Dobro je znati
 

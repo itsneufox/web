@@ -5,6 +5,12 @@ description: Zatvara SQLite konekciju databaze kreirane sa `db_open`.
 tags: ["sqlite"]
 ---
 
+:::warning
+
+Ova funkcija je zastarjela. Molim vas pogledajte [DB_Close](DB_Close_Modern).
+
+:::
+
 ## Deskripcija
 
 Zatvara SQLite konekciju databaze kreirane sa [db_open](db_open).
@@ -69,7 +75,7 @@ public OnGameModeExit()
 
 :::warning
 
-Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš server! Nabavite važeći upravitelj databazom pomoću [db_open](db_open).
+Upotreba **nevaljanog upravitelja** databaze koja nije nula srušit će vaš server! (Popravljeno u open.mp) Nabavite važeći upravitelj databazom pomoću [db_open](db_open).
 
 :::
 

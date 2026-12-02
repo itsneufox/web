@@ -24,7 +24,9 @@ Primijeni animaciju igraču.
 
 ## Returns
 
-Ova funkcija će uvijek return-ovati **1**, bilo da označeni igrač ne postoji ili da je neki od parametara nevažeći (npr. nevažeća biblioteka (library)).
+**1**: Funkcija uspješno izvršena, čak i ako je neki od parametara nevažeći (npr. nevažeća biblioteka (library)).
+
+**0**: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač ne postoji.
 
 ## Primjeri
 

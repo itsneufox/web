@@ -19,6 +19,8 @@ Kreira textdraw. Textdraw-ovi su, kako samo ime implicira, tekst (uglavnom - ovd
 
 ID kreiranog textdraw-a. Textdraw IDs start at 0.
 
+`INVALID_TEXT_DRAW` ako textdraw nije mogao biti kreiran (skup je pun).
+
 ## Primjeri
 
 ```pawn

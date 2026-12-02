@@ -19,6 +19,12 @@ Postavite argument koji je proslijeđen funkciji.
 
 [edit]
 
+:::warning
+
+Broj argumenta se ne provjerava u odnosu na [numargs](numargs): `arg` iza posljednjeg argumenta piše gdje god pokazuje taj slot stacka. Odbija se samo adresa izvan podataka skripte.
+
+:::
+
 ## Srodne Funkcije
 
 - [getarg](getarg): Dohvaćanje argumenta iz liste argumenata varijable.

@@ -9,6 +9,8 @@ tags: ["player", "administration"]
 
 Dohvatite CI (računarska/klijentska identifikacija) korisnika, ovo je povezano s njihovim SAMP/GTA-om na njegovom računaru.
 
+`GPCI` je ista funkcija pod drugim imenom.
+
 :::warning
 
 CI igrač NIJE JEDINSTVEN, neki igrači mogu imati sličan ili isti CI, nemojte banovati samo zbog toga pto im je isti CI.
@@ -25,7 +27,9 @@ CI igrač NIJE JEDINSTVEN, neki igrači mogu imati sličan ili isti CI, nemojte 
 
 ## Return Values
 
-Ova funkcija će vratiti vrijednost stringa korisničkog CI.
+Dužina CI-a, koji je pohranjen u `serial[]`.
+
+**0** ako igrač ne postoji.
 
 :::warning
 

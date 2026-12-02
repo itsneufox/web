@@ -19,6 +19,12 @@ Forsira vrijednost da bude unutar raspona.
 
 **Vrijednost**, ukoliko se nalazi u rasponu min-max, **min**, ako je vrijednost manja od min ili **max**, ako je vrijednost veća od max.
 
+:::warning
+
+`min` veći od `max` je runtime greška.
+
+:::
+
 ## Primjeri
 
 ```pawn

@@ -20,7 +20,7 @@ Promijenite trenutni položaj u datoteci. Kroz datoteku možete tražiti unaprij
 
 ## Returns
 
-Nova pozicija; u odnosu na početak datoteke.
+**0** pri uspjehu, **-1** pri neuspjehu (pozicija se ne mijenja). Koristite [ftell](ftell) da dobijete novu poziciju.
 
 ## Primjeri
 
@@ -56,7 +56,7 @@ else
 
 :::warning
 
-Korištenje **nevaljanog upravitelja** srušit će vaš server! Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
+Korištenje **nevaljanog upravitelja** srušit će vaš server! (Popravljeno u open.mp) Nabavite **važeći upravitelj** pomoću [fopen](fopen) ili [ftemp](ftemp).
 
 :::
 

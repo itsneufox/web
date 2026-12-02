@@ -22,7 +22,7 @@ Zamijeni teksturu objekta sa teksturom drugog modela iz igre.
 
 **1**: Funkcija uspješno izvršena.
 
-**0**: Funkcija neuspješno izvršena.
+**0**: Funkcija neuspješno izvršena. Navedeni objekat ne postoji.
 
 ## Primjeri
 

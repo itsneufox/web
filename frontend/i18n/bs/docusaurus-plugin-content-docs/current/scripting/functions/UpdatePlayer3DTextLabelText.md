@@ -18,7 +18,9 @@ Ažurira igračevom 3D Text Labelu text i boju.
 
 ## Returns
 
-Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Igrač ili igračev 3D text label ne postoji.
 
 ## Dobro je znati
 

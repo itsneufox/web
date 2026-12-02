@@ -16,7 +16,9 @@ Zaustavlja treptanje gangzone za igrača.
 
 ## Returns
 
-Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena, čak i ako gangzona nije bljeskala.
+
+**0**: Funkcija neuspješno izvršena. Igrač nije konektovan ili gangzona ne postoji.
 
 ## Primjeri
 

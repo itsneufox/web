@@ -16,7 +16,9 @@ Blokira IP adresu iz daljnje komunikacije sa serverom na određeno vrijeme (uz d
 
 ## Returns
 
-Ova funkcija ne vraća nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. IP adresa je prazna.
 
 ## Primjeri
 
@@ -36,6 +38,12 @@ public OnRconLoginAttempt(ip[], password[], success)
 :::tip
 
 Sa ovom funkcijom mogu se koristiti zamjenski znakovi, na primjer, blokiranjem IP-a `6.9.*.*` blokirat će se sve IP-ove gdje su prva dva okteta **6**, odnosno **9**. Bilo koji broj može biti umjesto zvjezdice.
+
+:::
+
+:::note
+
+Blokirana IP adresa se ne dodaje na listu banova: [IsBanned](IsBanned) ostaje **0** za nju.
 
 :::
 

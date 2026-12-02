@@ -16,7 +16,9 @@ Ukloni prikvačeni objekat sa igrača.
 
 ## Returns
 
-1 uspješno, 0 pri grešci.
+1 uspješno, 0 pri grešci (igrač nije konektovan).
+
+Također vraća **1** za indeks na kojem nije prikvačen nijedan objekat.
 
 ## Primjeri
 

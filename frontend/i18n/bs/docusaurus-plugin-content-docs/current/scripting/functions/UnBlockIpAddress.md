@@ -15,7 +15,9 @@ Deblokirajte IP adresu koja je prethodno bila blokirana pomoću [BlockIpAddress]
 
 ## Returns
 
-Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. IP adresa je prazna.
 
 ## Primjeri
 

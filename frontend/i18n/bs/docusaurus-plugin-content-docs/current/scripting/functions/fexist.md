@@ -15,7 +15,7 @@ Provjerava postoji li određena datoteka u direktoriju skripti datoteka.
 
 ## Returns
 
-Broj datoteka koje odgovaraju obrascu.
+**1** ako datoteka (ili folder) postoji, **0** ako ne postoji. Zamjenski znakovi se ne podudaraju: koristite [fmatch](fmatch) da pronađete datoteke po obrascu.
 
 ## Primjeri
 

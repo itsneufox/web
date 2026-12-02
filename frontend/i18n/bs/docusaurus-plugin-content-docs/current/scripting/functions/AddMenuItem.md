@@ -19,6 +19,10 @@ Dodaje stavku/item u određeni meniju.
 
 Indeks reda u koji je dodana ova stavka/item.
 
+**-1** ako rubrika već ima 12 stavki/itema.
+
+**0** ako meni ne postoji. 0 je također važeći indeks reda: prvo provjerite [IsValidMenu](IsValidMenu).
+
 ## Primjeri
 
 ```pawn
@@ -43,7 +47,7 @@ Crashuje kada se proslijedi nevažeći ID menija.
 
 :::note
 
-- Možete imati samo 12 stavki/itema po meniju (13i ide na desnu stranu zaglavlja od imena rubrike (obojeno), 14i i više se neće uopće pojavljivati).
+- Možete imati samo 12 stavki/itema po meniju (u SA-MP-u, 13i ide na desnu stranu zaglavlja od imena rubrike (obojeno), 14i i više se neće uopće pojavljivati). open.mp odbija 13i item i vraća -1.
 - Možete koristiti samo 2 rubrike (0 i 1).
 - Možete dodati samo 8 kodova boja po jednoj stavci/itemu (`~r~`, `~g~` itd.).
 - Maksimalna dužina teksta stavke/itema je 31 simbol.

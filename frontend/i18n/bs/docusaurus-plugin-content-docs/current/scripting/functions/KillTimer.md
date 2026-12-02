@@ -15,7 +15,9 @@ Ubija (stopira) pokrenuti tajmer.
 
 ## Returns
 
-Ova funkcija uvijek returna/vraća **0**.
+**1**: Tajmer je ubijen.
+
+**0**: Tajmer ne postoji (već je ubijen, ili nikad nije postojao).
 
 ## Primjeri
 

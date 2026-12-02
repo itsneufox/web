@@ -20,7 +20,9 @@ Kreira eksploziju koja je vidljiva samo jednom igraču. Ovo se može koristiti d
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) **1**, bilo da funkcija ne uspije da se izvrši (igrač ne postoji, nevažeći radijus, nevažeći tip eksplozije).
+**1**: Funkcija uspješno izvršena, čak i ako je radijus ili tip eksplozije nevažeći.
+
+**0**: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač ne postoji.
 
 ## Primjeri
 

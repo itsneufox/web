@@ -15,7 +15,9 @@ Banuj igrača koji je trenutno na serveru. On se više nikada neće moći pridru
 
 ## Returns
 
-Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Navedeni igrač ne postoji.
 
 ## Examples
 

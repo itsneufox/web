@@ -15,7 +15,9 @@ Onemogućite inicijalizirane race checkpointe za određenog igrača, jer u svako
 
 ## Returns
 
-Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Igrač nije konektovan.
 
 ## Primjeri
 

@@ -9,15 +9,17 @@ tags: ["string"]
 
 Obriši dio stringa.
 
-| Ime      | Deskripcija                                  |
-| -------- | -------------------------------------------- |
-| string[] | Stringa za izbrisati njegov dio.             |
-| start    | Pozicija prvog karaktera za izbrisati.       |
-| end      | Pozicija posljednjeg karaktera za izbrisati. |
+| Ime      | Deskripcija                                        |
+| -------- | -------------------------------------------------- |
+| string[] | Stringa za izbrisati njegov dio.                   |
+| start    | Pozicija prvog karaktera za izbrisati.             |
+| end      | Pozicija nakon posljednjeg karaktera za izbrisati. |
 
 ## Returns
 
-Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. `start` je iza kraja stringa; ništa nije izbrisano.
 
 ## Primjeri
 

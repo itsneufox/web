@@ -19,7 +19,7 @@ Postavi cjelobrojnu player (igračevu) varijablu.
 
 **1**: Funkcija uspješno izvršena.
 
-**0**: Funkcija neuspješno izvršena. Ili navedeni igrač nije konektovan, ili je ime varijable prazno ili preko 40 karaktera.
+**0**: Funkcija neuspješno izvršena. Ili navedeni igrač nije konektovan, ili je ime varijable prazno.
 
 ## Primjeri
 

@@ -18,7 +18,9 @@ Postavi rotaciju objekta na tri ose (X, Y i Z).
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) **1**, bilo da objekat ne postoji.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Navedeni objekat ne postoji.
 
 ## Primjeri
 

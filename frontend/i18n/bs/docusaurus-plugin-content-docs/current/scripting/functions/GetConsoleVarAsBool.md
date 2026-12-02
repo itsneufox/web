@@ -15,7 +15,7 @@ Dobij bool(ean) vrijednost varijable iz konzole.
 
 ## Returns
 
-Vrijednost navedene console varijable. 0 ako navedena console varijabla nije boolean ili ne postoji.
+Vrijednost navedene console varijable. Integer varijabla daje **1** ako nije 0. 0 ako navedena console varijabla nije boolean ili integer, ili ne postoji.
 
 ## Primjeri
 

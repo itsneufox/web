@@ -1,41 +1,31 @@
 ---
 title: GetSVarsUpperIndex
 sidebar_label: GetSVarsUpperIndex
-description: Svaki SVar (server-varijabla) ima svoj jedinstveni identifikacijski broj za traženje, ova funkcija vraća najveći ID.
+description: Dobija broj SVar-ova (server-varijabli) koji su postavljeni.
 tags: ["server variable", "svar"]
 ---
 
 ## Deskripcija
 
-Svaki SVar (server-varijabla) ima svoj jedinstveni identifikacijski broj za traženje, ova funkcija vraća najveći ID.
+Dobija broj SVar-ova (server-varijabli) koji su postavljeni. Važeći indeksi za [GetSVarNameAtIndex](GetSVarNameAtIndex) su od 0 do ovog broja - 1.
 
 ## Returns
 
-Najviši postavljeni SVar ID.
+Broj SVar-ova koji su postavljeni.
 
 ## Primjeri
 
 ```pawn
-// Pohrani gornji index u varijablu 'SVarUpperIndex' + 1
-new sVarUpperIndex = GetSVarsUpperIndex() + 1;
+new sVarUpperIndex = GetSVarsUpperIndex();
+new sVarName[128];
 
-// Ova sVarCount varijabla će pohraniti koliko sVar-ova je postavljeno pa ih brojimo.
-new sVarCount;
-
-for (new i = 0; i != sVarUpperIndex; i++) // Loop through all sVar IDs under the upper index
+for (new i = 0; i < sVarUpperIndex; i++) // Valid indexes are 0 to sVarUpperIndex - 1
 {
-    // Prvo, trebamo dobiti ime SVar-a
-    new sVarName[128];
     GetSVarNameAtIndex(i, sVarName, sizeof(sVarName));
-    // ako je SVar postavljen (tip nije 0), prirasti sVarCount.
-    if (GetSVarType(sVarName) != 0)
-    {
-        sVarCount ++;
-    }
+    printf("%i: %s", i, sVarName);
 }
 
-new szString[66];
-printf("%i server varijabli je postavljeno. Gornji index (najveći ID): %i.", sVarCount, SVarUpperIndex - 1);
+printf("%i server varijabli je postavljeno.", sVarUpperIndex);
 ```
 
 ## Srodne Funkcije

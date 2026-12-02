@@ -17,7 +17,7 @@ Dobij string vrijednost varijable iz konzole.
 
 ## Returns
 
-Dužina returnanog stringa. 0 ako navedena console varijabla nije string ili ne postoji.
+Dužina vrijednosti, čak i ako je `buffer` premalen za cijelu vrijednost. 0 ako navedena console varijabla nije string ili ne postoji.
 
 ## Primjeri
 

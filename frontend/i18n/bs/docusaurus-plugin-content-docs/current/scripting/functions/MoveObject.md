@@ -24,6 +24,8 @@ Premjestite [objekt](CreateObject) na novi položaj zadanom brzinom. Igrači/voz
 
 Vrijeme koje će biti potrebno da se objekt pomakne u milisekundama.
 
+**0** ako objekat ne postoji.
+
 ## Primjeri
 
 ```pawn

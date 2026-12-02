@@ -5,6 +5,12 @@ description: Funkcija se koristi za otvaranje veze s datotekom baze podataka SQL
 tags: ["sqlite"]
 ---
 
+:::warning
+
+Ova funkcija je zastarjela. Molim vas pogledajte [DB_Open](DB_Open_Modern).
+
+:::
+
 ## Deskripcija
 
 Funkcija se koristi za otvaranje veze s datotekom baze podataka SQLite, koja se nalazi u folderu `/scriptfiles`.
@@ -16,6 +22,8 @@ Funkcija se koristi za otvaranje veze s datotekom baze podataka SQLite, koja se 
 ## Returns
 
 Returna/vraća indeks (**počinje sa 1**) konekecije databaze.
+
+**0** ako se databaza nije mogla otvoriti (na primjer sa `SQLITE_OPEN_READONLY` na datoteci koja ne postoji).
 
 ## Primjeri
 

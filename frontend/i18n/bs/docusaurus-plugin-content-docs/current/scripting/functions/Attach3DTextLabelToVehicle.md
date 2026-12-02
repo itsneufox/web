@@ -19,7 +19,9 @@ Prikvači 3D text label za vozilo.
 
 ## Returns
 
-Ova funkcija ne returna(vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. 3D text label ili vozilo ne postoji.
 
 ## Primjeri
 

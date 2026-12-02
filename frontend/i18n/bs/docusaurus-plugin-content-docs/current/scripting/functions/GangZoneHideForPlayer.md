@@ -16,7 +16,9 @@ Skriva gangzonu za igrača.
 
 ## Returns
 
-Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena, čak i ako je gangzona već bila sakrivena.
+
+**0**: Funkcija neuspješno izvršena. Igrač nije konektovan ili gangzona ne postoji.
 
 ## Primjeri
 

@@ -18,7 +18,9 @@ Promijeni poziciju [objekta](CreateObject).
 
 ## Returns
 
-Ova funkcija uvijek returna (vraća) **1**, even if Navedeni objekat ne postoji.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Navedeni objekat ne postoji.
 
 ## Primjeri
 

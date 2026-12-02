@@ -20,7 +20,7 @@ Postavi skin igrača. Igračev skin je njegov model karaktera.
 
 **0**: Funkcija neuspješno izvršena. Ovo znači da navedeni igrač ne postoji.
 
-Zapamti da je 'success' (uspješno) prijavljeno i kada je ID skina nevažeći (nije 0-311, ili 74), ali skin će biti postavljen na ID 0 (CJ).
+'Success' (uspješno) je prijavljeno i kada je ID skina nevažeći (nije 0-311). ID se pohranjuje onakav kakav je dat: [GetPlayerSkin](GetPlayerSkin) ga vraća.
 
 ## Primjeri
 

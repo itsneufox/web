@@ -18,7 +18,7 @@ Dodaje 'komponentu' (često nazvana'mod' (modifikacija)) na vozilo. Validne komp
 
 **0** - Komponenta nije dodana zato što vozilo ne postoji.
 
-**1** - Komponenta je uspješno dodana na vozilo.
+**1** - Funkcija uspješno izvršena. Ovo se vraća i za komponentu koju model vozila ne može imati, koja se ne dodaje (provjerite [VehicleCanHaveComponent](VehicleCanHaveComponent)).
 
 ## Primjeri
 

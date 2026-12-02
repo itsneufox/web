@@ -16,7 +16,9 @@ Prikvačite vozilo za drugo vozilo kao prikolicu.
 
 ## Returns
 
-Ova funkcija uvijek returna(vraća) **1**, bilo da ni jedan od ID-eva vozila koji su proslijeđeni ne budu validni.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Jedno od vozila ne postoji.
 
 ## Primjeri
 

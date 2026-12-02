@@ -18,7 +18,7 @@ Dohvatite ime pVara igrača putem indeksa.
 
 ## Returns
 
-Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+Dužina imena pVar-a.
 
 ## Srodne Funkcije
 

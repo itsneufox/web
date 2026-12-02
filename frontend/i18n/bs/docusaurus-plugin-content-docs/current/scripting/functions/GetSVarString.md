@@ -23,7 +23,7 @@ Dobija string vrijednost server varijable.
 
 ## Returns
 
-Dužina stringa.
+Dužina stringa. Ovo je puna dužina, čak i kada je `output` premalen i tekst je skraćen.
 
 ## Primjeri
 

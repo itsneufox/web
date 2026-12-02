@@ -17,7 +17,9 @@ Postavlja naslov stupca u meniju.
 
 ## Returns
 
-Ova funkcija ne returna (vraća) nikakve posebne vrijednosti.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Meni ne postoji.
 
 ## Primjeri
 
@@ -39,7 +41,7 @@ AddMenuItem(gTestMenu, 1, "Row2 Item1");
 :::warning
 
 - Crashuje kada se proslijedi nevažeći ID menija.
-- Imajte na umu da pomoću AddMenuItem možete dodati samo 12 predmeta/stavki. 13. objekt menija zamijenio bi zaglavlje stupca koje je pravilno postavljeno ovom funkcijom.
+- Imajte na umu da pomoću AddMenuItem možete dodati samo 12 predmeta/stavki. U SA-MP-u, 13. objekt menija zamijenio bi zaglavlje stupca koje je pravilno postavljeno ovom funkcijom (open.mp odbija 13. stavku).
 
 :::
 

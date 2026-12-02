@@ -17,7 +17,7 @@ Dobij trenutni datum servera koji će biti pohranjen u varijablama &year, &month
 
 ## Returns
 
-Broj dana od početka godine.
+Dan u godini: 1. januar je dan **1**.
 
 ## Primjeri
 

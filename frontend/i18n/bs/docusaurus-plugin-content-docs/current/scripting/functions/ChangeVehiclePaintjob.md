@@ -16,7 +16,9 @@ Promjena paintjob-a vozila (za obične boje pogledajte [ChangeVehicleColor](Chan
 
 ## Returns
 
-This function always returns **1** (success), even if the vehicle passed is not created.
+**1**: Funkcija uspješno izvršena.
+
+**0**: Funkcija neuspješno izvršena. Vozilo ne postoji.
 
 :::warning
 
